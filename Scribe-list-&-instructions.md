@@ -16,6 +16,6 @@ To be completed by the facilitator:
 
 ## Instructions for scribing
 Here's a simple list of IRC commands for scribes.
-<dt>scribe+ _your irc handle_</dt><dd>This will add you to the scribe list.</dd>
-<dt>zakim, next item</dt><dd>This command opens the next agenda item.</dd>
+scribe+ _your irc handle_  This will add you to the scribe list.
+zakim, next item  This command opens the next agenda item.
 
