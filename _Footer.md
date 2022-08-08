@@ -1,0 +1,1 @@
+This Wiki page is edited by participants of the Accessibility Guidelines Working Group's WCAG2ICT Task Force. Content in the Wiki shows work in progress by the task force, and does not necessarily represent consensus.
