@@ -1,4 +1,4 @@
-# Logistics & Important Links
+# WCAG2ICT Logistics & Important Links
 ## Meetings
 * Scribe list & instructions
 * Meeting minutes
