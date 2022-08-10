@@ -1,7 +1,9 @@
 # WCAG2ICT Logistics & Important Links
 ## Meetings
-* Scribe list & instructions
-* Meeting minutes
+Meetings will be held weekly at @@ UTF. (@@ Time/day has not yet been determined.)
+* Meeting information and Zoom (@@ Link to be added when available.)
+* [Scribe list & instructions](https://github.com/w3c/wcag2ict/wiki/Scribe-list-&-instructions)
+* [Meeting minutes](https://www.w3.org/WAI/GL/task-forces/wcag2ict/minutes)
 * Agendas
 * Survey for meeting availability
 
