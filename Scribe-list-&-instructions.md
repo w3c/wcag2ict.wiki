@@ -12,7 +12,7 @@ The person at the top of the list will scribe for the next teleconference. If to
 
 ## Instructions to start a meeting
 To be completed by the facilitator:
-1. 
+1. zakim, start meeting
 
 ## Instructions for scribing
 Here's a simple list of IRC commands for scribes.
