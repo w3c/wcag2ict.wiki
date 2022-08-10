@@ -14,6 +14,7 @@ The person at the top of the list will scribe for the next teleconference. If to
 To be completed by the facilitator:
 1. zakim, start meeting
 2. agenda+ &lt; agenda item &gt;
+3. agenda? - This command shows the list of agenda items.
 
 
 ## Instructions for scribing
