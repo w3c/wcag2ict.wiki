@@ -20,14 +20,14 @@ To be completed by the facilitator:
 
 ## Instructions for scribing
 Here's a simple list of IRC commands for scribes.
-* scribe+ **_your irc handle_**  Adds you to the scribe list.
+* scribe+ **_your-irc-nickname_**  Adds you to the scribe list.
 * zakim, next item  Opens the next agenda item.
 
 ## Instructions for queue management
 * q+   Adds yourself to the queue
 * q-   Removes yourself from the queue
 * q?   List who is on the queue
-* ack _handle_  Acknowledges the person using that handle and removes them from the queue
+* ack **_your-irc-nickname_**  Acknowledges the person using that handle and removes them from the queue
 
 ## Instructions for ending a meeting
 1. zakim, bye
