@@ -9,6 +9,7 @@ The person at the top of the list will scribe for the next teleconference. If to
 * Fernanda Bonnin
 * Bryan Trogdon
 * Devanshu Chandra
+* Chris Loiselle
 
 ## Instructions to start a meeting
 To be completed by the facilitator:
@@ -16,14 +17,18 @@ To be completed by the facilitator:
 2. agenda+ &lt; agenda item &gt;
 3. agenda? - This command shows the list of agenda items.
 
-
-
 ## Instructions for scribing
 Here's a simple list of IRC commands for scribes.
 * scribe+ **_your-irc-nickname_**  Adds you to the scribe list.
 * zakim, next item  Opens the next agenda item.
 
 ## Instructions for queue management
+<table>
+<th>
+<dt>q+</dt>
+<dd>Adds yourself to the queue</dd>
+</table>
+
 * q+   Adds yourself to the queue
 * q-   Removes yourself from the queue
 * q?   List who is on the queue
