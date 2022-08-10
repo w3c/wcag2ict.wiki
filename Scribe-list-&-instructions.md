@@ -13,9 +13,14 @@ The person at the top of the list will scribe for the next teleconference. If to
 ## Instructions to start a meeting
 To be completed by the facilitator:
 1. zakim, start meeting
+2. agenda+ <agenda item>
+
 
 ## Instructions for scribing
 Here's a simple list of IRC commands for scribes.
 * scribe+ **_your irc handle_**  This will add you to the scribe list.
 * zakim, next item  This command opens the next agenda item.
 
+## Instructions for ending a meeting
+1. zakim, bye
+2. rrsagent, make minutes
