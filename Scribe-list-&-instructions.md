@@ -13,7 +13,7 @@ The person at the top of the list will scribe for the next teleconference. If to
 ## Instructions to start a meeting
 To be completed by the facilitator:
 1. zakim, start meeting
-2. agenda+ <agenda item>
+2. agenda+ &lt; agenda item &gt;
 
 
 ## Instructions for scribing
