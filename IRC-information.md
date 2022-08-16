@@ -10,4 +10,4 @@ Port: 6665
 * MacOS Chrome plugin: [CIRC](https://chrome.google.com/webstore/detail/circ/bebigdkelppomhhjaaianniiifjbgocn) - free
 * Native Windows application: [mirc](https://www.mirc.com/) - $20 licensing fee
 
-Other IRC tools are available and Mozilla has kept a [list of popular IRC applications](https://wiki.mozilla.org/IRC).
+Other IRC tools are available and Mozilla published a [list of popular IRC applications](https://wiki.mozilla.org/IRC).
