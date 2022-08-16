@@ -4,8 +4,8 @@ Meetings will be held weekly at @@ UTF. (@@ Time/day has not yet been determined
 * Meeting information and Zoom (@@ Link to be added when available.)
 * [Scribe list & instructions](https://github.com/w3c/wcag2ict/wiki/Scribe-list-&-instructions)
 * [Meeting minutes](https://www.w3.org/WAI/GL/task-forces/wcag2ict/minutes)
-* Agendas
-* Survey for meeting availability
+* [Agendas](https://github.com/w3c/wcag2ict/wiki/Agendas)
+* Survey for meeting availability (@@ to be created - a weekly survey on availability through the end of the year)
 
 ## Communication
 Task Force communication should go through the WCAG2ICT list [public-wcag2ict-tf@w3.org](public-wcag2ict-tf@w3.org) and is archived in the [public list server](http://lists.w3.org/Archives/Public/public-wcag2ict-tf/).
