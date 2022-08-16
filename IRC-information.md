@@ -1,7 +1,8 @@
 ## IRC channel information
-Channel for main EOWG: #eo
-for Curricula Task Force: #wai-curricula
+Channel for the WCAG2ICT task force: #wcag2ict
+
 Server: irc.w3.org
+
 Port: 6665
 
 ## IRC tools
