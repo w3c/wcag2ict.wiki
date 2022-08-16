@@ -15,6 +15,8 @@ Task Force communication should go through the WCAG2ICT list [public-wcag2ict-tf
 * Tasks, signup and dates
 
 ## Documents
+### Original WCAG2ICT working group note
+[2013 Guidance on Applying WCAG 2.0 to Non-Web Information and Communications Technologies (WCAG2ICT)](https://www.w3.org/TR/wcag2ict/)
 * [Draft content for new WCAG 2.1 SC](https://github.com/w3c/wcag2ict/wiki/WCAG-2.1-draft-SC-content)
 * Draft content for new WCAG 2.2 SC
 
