@@ -2,7 +2,7 @@
 ## Meetings
 Meetings will be held weekly at @@ UTF. (@@ Time/day has not yet been determined.) Please send any messages of regrets for inability to attend a meeting to the chair, rather than the WCAG2ICT mailing list. An agenda is distributed at least 3 working days prior to each meeting.
 * Meeting link and numbers (Zoom): Teleconference connection info (requires W3C login permission) (@@ Link to be added when available.)
-* IRC Information
+* [IRC Information](https://github.com/w3c/wcag2ict/wiki/IRC-information)
 * [Scribe list & instructions](https://github.com/w3c/wcag2ict/wiki/Scribe-list-&-instructions)
 * [Meeting minutes](https://www.w3.org/WAI/GL/task-forces/wcag2ict/minutes)
 * [Agendas](https://github.com/w3c/wcag2ict/wiki/Agendas)
