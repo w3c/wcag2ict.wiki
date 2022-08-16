@@ -1,4 +1,4 @@
-## Agenda for the first meeting (Date TBD)
+## Agenda for the first meeting (@@Date TBD)
 * Welcome, short-term meeting dates, introductions
 * Identify unfilled roles
 * Getting started with W3C and the WCAG2ICT wiki
@@ -6,4 +6,5 @@
 * Initial priorities for the group 
 * Homework: review the [draft work statement]()
 
-## Agenda for second meeting (Date TBD)
+## Agenda for second meeting (@@Date TBD)
+* Review survey results for the work statement review (@@Link to be added once the survey is available.) 
