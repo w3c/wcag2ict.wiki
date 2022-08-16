@@ -1,5 +1,5 @@
 ## Agenda for the first meeting (Date TBD)
-* Welcome and introductions
+* Welcome, short-term meeting dates, introductions
 * Identify unfilled roles
 * Getting started with W3C and the WCAG2ICT wiki
 * Ways we might work - making sure all have access, can work effectively
