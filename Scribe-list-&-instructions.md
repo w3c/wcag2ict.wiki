@@ -12,18 +12,19 @@ Note: Chairs and AG WG Chair (liaison) are exempt from scribing.
 * Devanshu Chandra
 * Chris Loiselle
 
-## Instructions to start a meeting
+## Instructions
+## Starting a meeting
 To be completed by the facilitator:
 1. zakim, start meeting
 2. agenda+ &lt; agenda item &gt;
 3. agenda? - This command shows the list of agenda items.
 
-## Instructions for scribing
+## Scribing
 Here's a simple list of IRC commands for scribes.
 * scribe+ **_your-irc-nickname_**  Adds you to the scribe list.
 * zakim, next item  Opens the next agenda item.
 
-## Instructions for queue management
+## Queue management
 <table>
 <th>
 <dt>q+</dt>
@@ -35,6 +36,6 @@ Here's a simple list of IRC commands for scribes.
 * q?   List who is on the queue
 * ack **_your-irc-nickname_**  Acknowledges the person using that handle and removes them from the queue
 
-## Instructions for ending a meeting
+## Ending a meeting
 1. zakim, bye
 2. rrsagent, make minutes
