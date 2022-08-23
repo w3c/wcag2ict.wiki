@@ -14,6 +14,7 @@ Task Force communication should go through the WCAG2ICT list [public-wcag2ict-tf
 ## WCAG2ICT Project
 * [Task force decisions](https://github.com/w3c/wcag2ict/wiki/WCAG2ICT-Task-Force-Decisions) 
 * Tasks, signup and dates
+* [Work for the week]()
 
 ## Documents
 ### Original WCAG2ICT working group note
