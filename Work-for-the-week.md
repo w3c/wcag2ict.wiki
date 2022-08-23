@@ -2,4 +2,9 @@ This page lists things the group needs to prepare for and work items for the wee
 
 ## Preparation for first meeting
 * Create GitHub ID (if you don't already have one)
-* 
+* Read/review the following documents:
+    * [W3C code of ethics](https://www.w3.org/Consortium/cepc/)
+    * [Accessibility Guidelines Decision Policy](https://www.w3.org/WAI/GL/decision-policy)
+    * [Draft WCAG2ICT work statement](https://www.w3.org/WAI/GL/task-forces/wcag2ict/work-statement)
+* Complete surveys 
+    * [Weeks you are available]() @@Link will be established once survey created
