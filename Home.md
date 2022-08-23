@@ -11,7 +11,8 @@ Meetings will be held weekly at @@ UTF. (@@ Time/day has not yet been determined
 ## Communication
 Task Force communication should go through the WCAG2ICT list [public-wcag2ict-tf@w3.org](public-wcag2ict-tf@w3.org) and is archived in the [public list server](http://lists.w3.org/Archives/Public/public-wcag2ict-tf/).
 
-## WCAG2ICT Project 
+## WCAG2ICT Project
+* [Task force decisions](https://github.com/w3c/wcag2ict/wiki/WCAG2ICT-Task-Force-Decisions) 
 * Tasks, signup and dates
 
 ## Documents
