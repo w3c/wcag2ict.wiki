@@ -10,5 +10,6 @@ This page lists things the group needs to prepare for and work items for the wee
     * [W3C code of ethics](https://www.w3.org/Consortium/cepc/)
     * [Accessibility Guidelines Decision Policy](https://www.w3.org/WAI/GL/decision-policy)
     * [Draft WCAG2ICT work statement](https://www.w3.org/WAI/GL/task-forces/wcag2ict/work-statement)
+    * Original [2013 Guidance on Applying WCAG 2.0 to Non-Web Information and Communications Technologies (WCAG2ICT)](https://www.w3.org/TR/wcag2ict/)
 * Complete survey:
     * [Survey of WCAG2ICT work statement]() **@@ Link to be created.**
