@@ -1,7 +1,3 @@
-## Preparation for first meeting
-* Create GitHub ID (if you don't already have one)
-* 
-
 ## Agenda for the first meeting (@@Date TBD)
 * Welcome
 * Short-term meeting dates
