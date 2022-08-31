@@ -19,7 +19,7 @@ Note: Chairs and AG WG Chair (liaison) are exempt from scribing.
 ### Tips for Scribing
 When it's your turn to scribe at a meeting:
 * Scribe the gist of what is being said, not word-for-word. 
-* Take down who is speaking by including their IRC nickname. Example: <strong>maryjom: Scribing is easy.</strong>
+* Take down who is speaking by including their IRC nickname. Example: <strong>suzieq: Scribing is easy.</strong>
 * Write down if there's general agreement within the group. Example: <strong>General agreement that scribing is easy.</strong>
 
 ### IRC Commands for Scribing
