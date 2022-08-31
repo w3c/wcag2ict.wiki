@@ -61,8 +61,8 @@ Here's some common scribe commands for you to use.
             <td>Adds yourself to the queue</td>
         </tr>
         <tr>
-            <td>q+ to <strong>add text reminder of what you want to say when called upon</strong></td>
-            <td>Adds yourself to the queue</td>
+            <td>q+ to <strong>Text reminder of your choice</strong></td>
+            <td>Adds yourself to the queue and displays the text reminder when you're acknowledged.</td>
         </tr>
         <tr>
             <td>q-</td>
