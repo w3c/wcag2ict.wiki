@@ -60,7 +60,7 @@ Here's a few of the most common IRC commands for IRC, including scribing.
         </tr>
         <tr>
             <td>ack <strong>irc-nickname</strong></td>
-            <td>Acknowledges the person using that irc nickname and removes them from the queue.  NOTE: You can simply use the first letter or letters of the irc nickname but be sure that those are a unique sequence for the list of people attending.</td>
+            <td>Acknowledges the person using the nickname and removes them from the queue.  SHORTCUT: You can type the first few letters of the irc nickname but be sure that they are a unique sequence for the list of people attending.</td>
         </tr>
     </tbody>
 </table>
