@@ -61,6 +61,10 @@ Here's some common scribe commands for you to use.
             <td>Adds yourself to the queue</td>
         </tr>
         <tr>
+            <td>q+ to <strong>add text reminder of what you want to say when called upon</strong></td>
+            <td>Adds yourself to the queue</td>
+        </tr>
+        <tr>
             <td>q-</td>
             <td>Remove yourself to the queue</td>
         </tr>
@@ -86,7 +90,7 @@ Here's some common scribe commands for you to use.
     <tbody>
         <tr>
             <td>present+</td>
-            <td>Causes meeting minutes to list you as being present.</td>
+            <td>Meeting minutes will list you as present.</td>
         </tr>
         <tr>
             <td>/me <strong>Text you want to show up in IRC</strong></td>
