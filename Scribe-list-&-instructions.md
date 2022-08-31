@@ -27,7 +27,7 @@ Here's a few of the most common IRC commands for scribes.
     </thead>
     <tbody>
         <tr>
-            <td>scribe+ <strong>_your-irc-nickname_</strong></td>
+            <td>scribe+ <strong>your-irc-nickname</strong></td>
             <td>Adds you to the scribe list.</td>
         </tr>
         <tr>
@@ -69,4 +69,4 @@ Here's a few of the most common IRC commands for scribes.
 1. zakim, bye
 2. rrsagent, make minutes
 
-<p>Then send a link to the minutes to the group public list: public-wcag2ict-tf@w3.org</p>
+<p>Then send a link to the minutes to the group public list: <strong>public-wcag2ict-tf@w3.org</strong></p>
