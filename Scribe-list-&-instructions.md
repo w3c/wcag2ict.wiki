@@ -34,4 +34,4 @@ Here's a simple list of IRC commands for scribes.
 1. zakim, bye
 2. rrsagent, make minutes
 
-<p>Then send a link to the minutes to the group public list: [public-wcag2ict-tf@w3.org](public-wcag2ict-tf@w3.org)</p>
+<p>Then send a link to the minutes to the group public list: public-wcag2ict-tf@w3.org</p>
