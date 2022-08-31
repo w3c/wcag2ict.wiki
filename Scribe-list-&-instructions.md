@@ -85,6 +85,10 @@ Here's some common scribe commands for you to use.
     </thead>
     <tbody>
         <tr>
+            <td>present+</td>
+            <td>Causes meeting minutes to list you as being present.</td>
+        </tr>
+        <tr>
             <td>/me <strong>Text you want to show up in IRC</strong></td>
             <td>This text shows in IRC chat, but does not get added to the meeting minutes.</td>
         </tr>
