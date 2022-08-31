@@ -1,6 +1,6 @@
 # WCAG2ICT Logistics & Important Links
 ## Meetings
-Meetings will be held weekly at @@ UTF. (@@ Time/day has not yet been determined.) Please send any messages of regrets for inability to attend a meeting to the chair, rather than the WCAG2ICT mailing list. An agenda is distributed at least 3 working days prior to each meeting.
+Meetings will be held weekly on Thursdays 10 AM Eastern. Please send any messages of regrets for inability to attend a meeting to the chair, rather than the WCAG2ICT mailing list. An agenda is distributed at least 3 working days prior to each meeting.
 * Meeting link and numbers (Zoom): Teleconference connection info (requires W3C login permission) (@@ Link to be added when available.)
 * [IRC Information](https://github.com/w3c/wcag2ict/wiki/IRC-information)
 * [Scribe list & instructions](https://github.com/w3c/wcag2ict/wiki/Scribe-list-&-instructions)
