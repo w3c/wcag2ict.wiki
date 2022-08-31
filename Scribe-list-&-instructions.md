@@ -34,14 +34,20 @@ Here's a simple list of IRC commands for scribes.
             <td>q+</td>
             <td>Adds yourself to the queue</td>
         </tr>
+        <tr>
+            <td>q-</td>
+            <td>Removes yourself to the queue</td>
+        </tr>
+        <tr>
+            <td>q?</td>
+            <td>List who is in the queue</td>
+        </tr>
+        <tr>
+            <td>ack <irc-nickname></td>
+            <td>Acknowledges the person using that irc nickname and removes them from the queue</td>
+        </tr>
     </tbody>
 </table>
-
-
-* q+   Adds yourself to the queue
-* q-   Removes yourself from the queue
-* q?   List who is on the queue
-* ack **_your-irc-nickname_**  Acknowledges the person using that handle and removes them from the queue
 
 ### Ending a meeting
 1. zakim, bye
