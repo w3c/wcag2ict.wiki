@@ -17,7 +17,7 @@ Note: Chairs and AG WG Chair (liaison) are exempt from scribing.
 
 ## Instructions
 ### Scribing
-Here's a few of the most common IRC commands for scribes.
+Here's a few of the most common IRC commands for IRC, including scribing.
 <table>
     <thead>
         <tr>
@@ -61,6 +61,22 @@ Here's a few of the most common IRC commands for scribes.
         <tr>
             <td>ack <strong>irc-nickname</strong></td>
             <td>Acknowledges the person using that irc nickname and removes them from the queue</td>
+        </tr>
+    </tbody>
+</table>
+
+### Other useful commands
+<table>
+    <thead>
+        <tr>
+            <th>Command</th>
+            <th>Usage</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>/me <strong>Text you want to show up in IRC</strong></td>
+            <td>This text shows in IRC chat, but does not get added to the meeting minutes.</td>
         </tr>
     </tbody>
 </table>
