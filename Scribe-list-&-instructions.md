@@ -4,13 +4,15 @@ The person at the top of the list will scribe for the next teleconference. If to
 Note: Chairs and AG WG Chair (liaison) are exempt from scribing.
 * Shadi Abou-Zahra
 * Bruce Bailey
-* Andrew Kirkpatrick
 * Gregg Vanderheiden
 * Shawn Thompson
 * Fernanda Bonnin
 * Bryan Trogdon
 * Devanshu Chandra
 * Chris Loiselle
+* Olivia Hogan-Stark
+* Thorsten Katzmann
+* Anastasia Lanz
 
 ## Instructions
 ### Scribing
