@@ -17,9 +17,25 @@ Note: Chairs and AG WG Chair (liaison) are exempt from scribing.
 
 ## Instructions
 ### Scribing
-Here's a simple list of IRC commands for scribes.
-* scribe+ **_your-irc-nickname_**  Adds you to the scribe list.
-* zakim, next item  Opens the next agenda item.
+Here's a few of the most common IRC commands for scribes.
+<table>
+    <thead>
+        <tr>
+            <th>Command</th>
+            <th>Usage</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>scribe+ <bold>_your-irc-nickname_</bold></td>
+            <td>Adds you to the scribe list.</td>
+        </tr>
+        <tr>
+            <td>zakim, next item</td>
+            <td>Opens the next agenda item.</td>
+        </tr>
+    </tbody>
+</table>
 
 ### Queue management
 <table>
@@ -43,7 +59,7 @@ Here's a simple list of IRC commands for scribes.
             <td>List who is in the queue</td>
         </tr>
         <tr>
-            <td>ack <irc-nickname></td>
+            <td>ack <bold>irc-nickname</bold></td>
             <td>Acknowledges the person using that irc nickname and removes them from the queue</td>
         </tr>
     </tbody>
