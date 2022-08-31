@@ -23,10 +23,20 @@ Here's a simple list of IRC commands for scribes.
 
 ### Queue management
 <table>
-<th>
-<dt>q+</dt>
-<dd>Adds yourself to the queue</dd>
+    <thead>
+        <tr>
+            <th>Command</th>
+            <th>usage</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>q+</td>
+            <td>Adds yourself to the queue</td>
+        </tr>
+    </tbody>
 </table>
+
 
 * q+   Adds yourself to the queue
 * q-   Removes yourself from the queue
