@@ -16,8 +16,15 @@ Note: Chairs and AG WG Chair (liaison) are exempt from scribing.
 * Laura Miller
 
 ## Instructions
-### Scribing
 Here's a few of the most common IRC commands for IRC, including scribing.
+
+### Scribing
+When it's your turn to scribe at a meeting,   Some tips:
+* Scribe the gist of what is being said, not word-for-word. 
+* Take down who is speaking by including their nickname. Example: <strong>maryjom: It's easy to take notes in a meeting.</strong>
+* Write down if there's general agreement within the group. Example: <strong>General agreement that scribing is easy.</strong>
+
+Here's some common scribe commands for you to use.
 <table>
     <thead>
         <tr>
@@ -33,6 +40,10 @@ Here's a few of the most common IRC commands for IRC, including scribing.
         <tr>
             <td>zakim, next item</td>
             <td>Opens the next agenda item.</td>
+        </tr>
+        <tr>
+            <td>RESOLUTION: <strong>Group consensus to be noted in the minutes.</strong></td>
+            <td>Creates a linkable decision to add to our Decisions page.</td>
         </tr>
     </tbody>
 </table>
