@@ -28,7 +28,7 @@ Here's a few of the most common IRC commands for IRC, including scribing.
     <tbody>
         <tr>
             <td>scribe+ <strong>your-irc-nickname</strong></td>
-            <td>Adds you to the scribe list.</td>
+            <td>Adds you as a meeting scribe.</td>
         </tr>
         <tr>
             <td>zakim, next item</td>
