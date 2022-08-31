@@ -13,6 +13,7 @@ Note: Chairs and AG WG Chair (liaison) are exempt from scribing.
 * Olivia Hogan-Stark
 * Thorsten Katzmann
 * Anastasia Lanz
+* Laura Miller
 
 ## Instructions
 ### Scribing
