@@ -3,7 +3,7 @@ This page lists things the group needs to prepare for and work items for the wee
 ## Preparation for first meeting
 * Create GitHub ID (if you don't already have one)
 * Complete survey: 
-    * [Weeks you are available]() @@Link will be established once survey created
+    * [Weeks you are available](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-weeks-available/q/T1/)
 
 ## Preparation for second meeting
 * Read/review the following documents:
