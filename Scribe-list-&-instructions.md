@@ -42,7 +42,7 @@ Here's a few of the most common IRC commands for IRC, including scribing.
     <thead>
         <tr>
             <th>Command</th>
-            <th>usage</th>
+            <th>Usage</th>
         </tr>
     </thead>
     <tbody>
@@ -52,7 +52,7 @@ Here's a few of the most common IRC commands for IRC, including scribing.
         </tr>
         <tr>
             <td>q-</td>
-            <td>Removes yourself to the queue</td>
+            <td>Remove yourself to the queue</td>
         </tr>
         <tr>
             <td>q?</td>
