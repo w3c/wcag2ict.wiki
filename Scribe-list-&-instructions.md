@@ -13,12 +13,6 @@ Note: Chairs and AG WG Chair (liaison) are exempt from scribing.
 * Chris Loiselle
 
 ## Instructions
-### Starting a meeting
-To be completed by the facilitator:
-1. zakim, start meeting
-2. agenda+ &lt; agenda item &gt;
-3. agenda? - This command shows the list of agenda items.
-
 ### Scribing
 Here's a simple list of IRC commands for scribes.
 * scribe+ **_your-irc-nickname_**  Adds you to the scribe list.
@@ -39,3 +33,5 @@ Here's a simple list of IRC commands for scribes.
 ### Ending a meeting
 1. zakim, bye
 2. rrsagent, make minutes
+
+<p>Then send a link to the minutes to the group public list: [public-wcag2ict-tf@w3.org](public-wcag2ict-tf@w3.org)</p>
