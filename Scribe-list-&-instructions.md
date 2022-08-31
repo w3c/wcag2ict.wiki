@@ -34,7 +34,7 @@ Here's some common scribe commands for you to use.
     <tbody>
         <tr>
             <td>scribe+ <strong>your-irc-nickname</strong></td>
-            <td>Adds you as a meeting scribe.</td>
+            <td>Add yourself as a meeting scribe.</td>
         </tr>
         <tr>
             <td>zakim, next item</td>
@@ -58,15 +58,15 @@ Here's some common scribe commands for you to use.
     <tbody>
         <tr>
             <td>q+</td>
-            <td>Adds yourself to the queue</td>
+            <td>Add yourself to the queue</td>
         </tr>
         <tr>
             <td>q+ to <strong>Text reminder of your choice</strong></td>
-            <td>Adds yourself to the queue and displays the text reminder when you're acknowledged.</td>
+            <td>Add yourself to the queue and displays the text reminder when you're acknowledged.</td>
         </tr>
         <tr>
             <td>q-</td>
-            <td>Remove yourself to the queue</td>
+            <td>Remove yourself from the queue</td>
         </tr>
         <tr>
             <td>q?</td>
