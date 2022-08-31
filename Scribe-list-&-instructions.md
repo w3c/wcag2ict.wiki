@@ -82,7 +82,9 @@ Here's a few of the most common IRC commands for IRC, including scribing.
 </table>
 
 ### Ending a meeting
+To end the meeting, use the following commands.
+
 1. zakim, bye
-2. rrsagent, make minutes
+1. rrsagent, make minutes
 
 <p>Then send a link to the minutes to the group public list: <strong>public-wcag2ict-tf@w3.org</strong></p>
