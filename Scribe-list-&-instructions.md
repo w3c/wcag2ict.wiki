@@ -27,7 +27,7 @@ Here's a few of the most common IRC commands for scribes.
     </thead>
     <tbody>
         <tr>
-            <td>scribe+ <bold>_your-irc-nickname_</bold></td>
+            <td>scribe+ <strong>_your-irc-nickname_</strong></td>
             <td>Adds you to the scribe list.</td>
         </tr>
         <tr>
@@ -59,7 +59,7 @@ Here's a few of the most common IRC commands for scribes.
             <td>List who is in the queue</td>
         </tr>
         <tr>
-            <td>ack <bold>irc-nickname</bold></td>
+            <td>ack <strong>irc-nickname</strong></td>
             <td>Acknowledges the person using that irc nickname and removes them from the queue</td>
         </tr>
     </tbody>
