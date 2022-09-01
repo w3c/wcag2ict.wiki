@@ -1,4 +1,4 @@
-## Agenda for the first meeting (@@Date TBD)
+## Agenda for the first meeting (8 September)
 * Welcome
 * Short-term meeting dates
 * Introductions
