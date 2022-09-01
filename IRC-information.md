@@ -1,3 +1,4 @@
+IRC is the communication channel used for all meeting conversations. IRC is there for us to record meeting attendance, manage the speaker queue, share links, and create minutes of in-meeting conversations, actions, and decisions. 
 ## IRC channel information
 Channel for the WCAG2ICT task force: #wcag2ict
 
