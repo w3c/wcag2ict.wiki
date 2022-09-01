@@ -70,7 +70,7 @@ Here's some common scribe commands for you to use.
         </tr>
         <tr>
             <td>q+ to <strong>Text reminder of your choice</strong></td>
-            <td>Add yourself to the queue and displays the text reminder when you're acknowledged.</td>
+            <td>Add yourself to the queue and displays the text reminder when you're acknowledged. Example: q+ to bring up this important thought I have</td>
         </tr>
         <tr>
             <td>q-</td>
