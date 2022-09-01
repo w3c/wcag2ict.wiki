@@ -7,7 +7,7 @@ Meetings are held weekly on Thursdays 10 AM Eastern. Please send any messages of
 * [IRC Information](https://github.com/w3c/wcag2ict/wiki/IRC-information)
 * [Scribe list & instructions](https://github.com/w3c/wcag2ict/wiki/Scribe-list-&-instructions)
 * [Meeting minutes](https://www.w3.org/WAI/GL/task-forces/wcag2ict/minutes)
-* [Survey for meeting availability](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-weeks-available/) - a weekly survey on availability through the end of 2022 for now
+* [Survey for meeting availability](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-weeks-available/) - indicate your weekly availability
 
 ## Communication
 Task Force communication should go through the WCAG2ICT list [public-wcag2ict-tf@w3.org](public-wcag2ict-tf@w3.org) and is archived in the [public list server](http://lists.w3.org/Archives/Public/public-wcag2ict-tf/).
