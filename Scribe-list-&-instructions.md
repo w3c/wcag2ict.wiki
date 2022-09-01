@@ -41,6 +41,10 @@ Here's some common scribe commands for you to use.
             <td>Opens the next agenda item.</td>
         </tr>
         <tr>
+            <td>s/X/Y</td>
+            <td>Substitutes text X with text Y. Used to make corrections. Example: s/teh/the will replace the most recent occurrence of teh with the.</td>
+        </tr>
+        <tr>
             <td>RESOLUTION: <strong>Group consensus to be noted in the minutes.</strong></td>
             <td>Creates a linkable decision to add to our Decisions page.</td>
         </tr>
