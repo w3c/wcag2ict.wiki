@@ -12,6 +12,8 @@ Port: 6665
 
 Other IRC clients are available and Mozilla published a [list of popular IRC applications](https://wiki.mozilla.org/IRC).
 
+## IRC commands 
+The following sections contain some basic IRC commands you'll find most useful during meetings.
 ### Queue management
 <table>
     <thead>
@@ -44,8 +46,6 @@ Other IRC clients are available and Mozilla published a [list of popular IRC app
     </tbody>
 </table>
 
-## IRC commands 
-The following sections contain some basic IRC commands you'll find most useful during meetings.
 ### Other useful commands
 <table>
     <thead>
