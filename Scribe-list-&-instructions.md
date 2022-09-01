@@ -49,6 +49,14 @@ Here's some common scribe commands for you to use.
             <td>Substitutes text X with text Y. Used to make corrections. Example: s/teh/the replaces the most recent occurrence of teh with the.</td>
         </tr>
         <tr>
+            <td>ACTION: <strong>irc-nickname</strong> to <strong>Task to do</strong> - [due <strong>date</strong>]</td>
+            <td>Creates an action item and assigns an action number for the tracker.</td>
+        </tr>
+        <tr>
+            <td>close action-<strong>number</strong></td>
+            <td>Closes the action with that number. Example: <strong>close action-2</strong></td>
+        </tr>
+        <tr>
             <td>RESOLUTION: <strong>Group consensus to be noted in the minutes.</strong></td>
             <td>Creates a linkable decision to add to our Decisions page.</td>
         </tr>
