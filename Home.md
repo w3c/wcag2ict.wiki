@@ -1,4 +1,5 @@
 # WCAG2ICT Logistics & Important Links
+Welcome to the WCAG2ICT wiki. This wiki will be used to track information regarding task force meetings, work, and scheduling. To learn more general information about this task force, go to the [WCAG2ICT Task Force page](https://www.w3.org/WAI/GL/task-forces/wcag2ict/).
 ## Meetings
 Meetings are held weekly on Thursdays 10 AM Eastern. Please send any messages of regrets for inability to attend a meeting to the chairs, rather than the WCAG2ICT mailing list. 
 * [Agendas](https://github.com/w3c/wcag2ict/wiki/Agendas) - A new agenda is available at least 3 working days prior to each meeting.
