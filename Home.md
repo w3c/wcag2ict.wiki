@@ -1,12 +1,13 @@
 # WCAG2ICT Logistics & Important Links
 ## Meetings
-Meetings will be held weekly on Thursdays 10 AM Eastern. Please send any messages of regrets for inability to attend a meeting to the chair, rather than the WCAG2ICT mailing list. An agenda is distributed at least 3 working days prior to each meeting.
+Meetings are held weekly on Thursdays 10 AM Eastern. Please send any messages of regrets for inability to attend a meeting to the chair, rather than the WCAG2ICT mailing list. An agenda is distributed at least 3 working days prior to each meeting.
 * [Agendas](https://github.com/w3c/wcag2ict/wiki/Agendas)
+* Be sure to complete the [work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) prior to the meeting
 * Meeting link and numbers (Zoom): [Teleconference connection info](https://www.w3.org/2017/08/telecon-info_wcag2ict) (requires W3C login permission)
 * [IRC Information](https://github.com/w3c/wcag2ict/wiki/IRC-information)
 * [Scribe list & instructions](https://github.com/w3c/wcag2ict/wiki/Scribe-list-&-instructions)
 * [Meeting minutes](https://www.w3.org/WAI/GL/task-forces/wcag2ict/minutes)
-* Survey for meeting availability (@@ to be created - a weekly survey on availability through the end of the year)
+* [Survey for meeting availability](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-weeks-available/) - a weekly survey on availability through the end of 2022 for now
 
 ## Communication
 Task Force communication should go through the WCAG2ICT list [public-wcag2ict-tf@w3.org](public-wcag2ict-tf@w3.org) and is archived in the [public list server](http://lists.w3.org/Archives/Public/public-wcag2ict-tf/).
@@ -14,7 +15,7 @@ Task Force communication should go through the WCAG2ICT list [public-wcag2ict-tf
 ## WCAG2ICT Project
 * [Task force decisions](https://github.com/w3c/wcag2ict/wiki/WCAG2ICT-Task-Force-Decisions) 
 * Tasks, signup and dates
-* [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week)
+
 ## Documents
 ### Original WCAG2ICT working group note
 [2013 Guidance on Applying WCAG 2.0 to Non-Web Information and Communications Technologies (WCAG2ICT)](https://www.w3.org/TR/wcag2ict/)
