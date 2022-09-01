@@ -41,6 +41,10 @@ Here's some common scribe commands for you to use.
             <td>Opens the next agenda item.</td>
         </tr>
         <tr>
+            <td>TOPIC: <strong>Some new topic</strong></td>
+            <td>Creates a new linkable topic in the minutes. Used for topics introduced outside of the agenda items.</td>
+        </tr>
+        <tr>
             <td>s/X/Y</td>
             <td>Substitutes text X with text Y. Used to make corrections. Example: s/teh/the replaces the most recent occurrence of teh with the.</td>
         </tr>
