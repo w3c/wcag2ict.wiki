@@ -8,5 +8,6 @@
 * Initial priorities for the group 
 * Homework / [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week#preparation-for-first-meeting)
 
-## Agenda for second meeting (@@Date TBD)
+## Agenda for second meeting (either 22 or 28 September, TBD)
+* Questions regarding work for this meeting
 * Review survey results for the work statement review (@@Link to be added once the survey is available.) 
