@@ -1,4 +1,4 @@
-## Agenda for the first meeting (8 September)
+## Agenda for the 8 September meeting
 * Welcome
 * Short-term meeting dates
 * Introductions
