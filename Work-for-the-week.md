@@ -13,8 +13,8 @@ This page lists things the group needs to prepare for and work items for the wee
 ## Preparation for second meeting 
 Based on the availability survey, this meeting will occur either on 22 or 29 September due to the W3C Technical Plenary.
 * Read/review the following documents:
-    * Read the [W3C Code of Ethics and Professional Conduct](https://www.w3.org/Consortium/cepc/)
-    * Read the [Accessibility Guidelines Working Group Decision Policy](http://www.w3.org/WAI/GL/decision-policy)
+    * [W3C Code of Ethics and Professional Conduct](https://www.w3.org/Consortium/cepc/)
+    * [Accessibility Guidelines Working Group Decision Policy](http://www.w3.org/WAI/GL/decision-policy)
     * [Draft WCAG2ICT work statement](https://www.w3.org/WAI/GL/task-forces/wcag2ict/work-statement)
     * Original [2013 Guidance on Applying WCAG 2.0 to Non-Web Information and Communications Technologies (WCAG2ICT)](https://www.w3.org/TR/wcag2ict/)
 * Complete survey:
