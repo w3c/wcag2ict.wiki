@@ -5,12 +5,12 @@ Server: irc.w3.org
 
 Port: 6665
 
-## IRC tools
+## IRC clients
 * Direct web access: [irc.w3.org](irc.w3.org)
 * MacOS Chrome plugin: [CIRC](https://chrome.google.com/webstore/detail/circ/bebigdkelppomhhjaaianniiifjbgocn) - free
 * Native Windows application: [mirc](https://www.mirc.com/) - $20 licensing fee
 
-Other IRC tools are available and Mozilla published a [list of popular IRC applications](https://wiki.mozilla.org/IRC).
+Other IRC clients are available and Mozilla published a [list of popular IRC applications](https://wiki.mozilla.org/IRC).
 
 ### Queue management
 <table>
