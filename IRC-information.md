@@ -6,8 +6,7 @@ Server: irc.w3.org
 Port: 6665
 
 ## IRC clients
-You can simply use the direct IRC link: [irc.w3.org](irc.w3.org)
-However, IRC clients can be convenient to use. Here's a couple I've used and liked: 
+You can simply use the direct IRC link: [irc.w3.org](irc.w3.org). However, IRC clients can be convenient to use. Here's a couple I've used and liked: 
 * MacOS Chrome plugin: [CIRC](https://chrome.google.com/webstore/detail/circ/bebigdkelppomhhjaaianniiifjbgocn) - free
 * Native Windows application: [mirc](https://www.mirc.com/) - $20 licensing fee
 
