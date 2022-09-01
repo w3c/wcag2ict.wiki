@@ -5,7 +5,7 @@ Meetings are held weekly on Thursdays 10 AM Eastern. Please send any messages of
 * [Agendas](https://github.com/w3c/wcag2ict/wiki/Agendas) - A new agenda is available at least 3 working days prior to each meeting.
 * Be sure to complete the [work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) prior to the meeting
 * Meeting link and numbers (Zoom): [Teleconference connection info](https://www.w3.org/2017/08/telecon-info_wcag2ict) (requires W3C login permission)
-* [IRC Information](https://github.com/w3c/wcag2ict/wiki/IRC-information) - IRC is our chat and meeting minute tool
+* [IRC Information](https://github.com/w3c/wcag2ict/wiki/IRC-information) - IRC is our chat and meeting minuting tool
 * [Scribe list & instructions](https://github.com/w3c/wcag2ict/wiki/Scribe-list-&-instructions)
 * [Meeting minutes](https://www.w3.org/WAI/GL/task-forces/wcag2ict/minutes)
 * [Survey for meeting availability](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-weeks-available/) - indicate your weekly availability
