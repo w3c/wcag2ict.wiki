@@ -9,12 +9,11 @@ This page lists things the group needs to prepare for and work items for the wee
     * Go to [https://github.com/join](https://github.com/).
     * Type a user name, your email address, and a password.
     * Choose Sign up for GitHub, and then follow the instructions.
-* Review the [W3C Code of Ethics and Professional Conduct](https://www.w3.org/Consortium/cepc/)
 
-## Preparation for second meeting
+## Preparation for second meeting (likely to occur on Sept. 22 or 29 due to the W3C Technical Plenary)
 * Read/review the following documents:
-    * [W3C code of ethics](https://www.w3.org/Consortium/cepc/)
-    * [Accessibility Guidelines Decision Policy](https://www.w3.org/WAI/GL/decision-policy)
+    * Read the [W3C Code of Ethics and Professional Conduct](https://www.w3.org/Consortium/cepc/)
+    * Read the [Accessibility Guidelines Working Group Decision Policy](http://www.w3.org/WAI/GL/decision-policy)
     * [Draft WCAG2ICT work statement](https://www.w3.org/WAI/GL/task-forces/wcag2ict/work-statement)
     * Original [2013 Guidance on Applying WCAG 2.0 to Non-Web Information and Communications Technologies (WCAG2ICT)](https://www.w3.org/TR/wcag2ict/)
 * Complete survey:
