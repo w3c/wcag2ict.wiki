@@ -26,19 +26,19 @@ The following sections contain some basic IRC commands you'll find most useful d
     <tbody>
         <tr>
             <td>q+</td>
-            <td>Add yourself to the queue</td>
+            <td>Add yourself to the queue.</td>
         </tr>
         <tr>
             <td>q+ to <strong>Text reminder of your choice</strong></td>
-            <td>Add yourself to the queue and displays the text reminder when you're acknowledged. Example: q+ to bring up this important thought I have</td>
+            <td>Add yourself to the queue and displays the text reminder when you're acknowledged. Example: q+ to bring up this important thought I have.</td>
         </tr>
         <tr>
             <td>q-</td>
-            <td>Remove yourself from the queue</td>
+            <td>Remove yourself from the queue.</td>
         </tr>
         <tr>
             <td>q?</td>
-            <td>List who is in the queue</td>
+            <td>List who is in the queue.</td>
         </tr>
         <tr>
             <td>ack <strong>irc-nickname</strong></td>
