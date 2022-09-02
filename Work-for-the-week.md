@@ -12,6 +12,10 @@ This page lists things the group needs to prepare for and work items for the wee
 
 ## Preparation for second meeting 
 Based on the availability survey, this meeting will occur either on 22 or 29 September due to the W3C Technical Plenary.
+* Link your GitHub account (from first meeting homework) to your W3C ID:
+    * Go to your [W3C account](https://www.w3.org/users/myprofile)
+    * Choose the Connected Accounts link
+    * Connect your GitHub account with your W3C username
 * Read/review the following documents:
     * [W3C Code of Ethics and Professional Conduct](https://www.w3.org/Consortium/cepc/)
     * [Accessibility Guidelines Working Group Decision Policy](http://www.w3.org/WAI/GL/decision-policy)
