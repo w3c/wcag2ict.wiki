@@ -1,7 +1,7 @@
 This page lists things the group needs to prepare for and work items for the week.
 
 ## Preparation for 8 September meeting
-* Complete survey: [Weeks you are available](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-weeks-available/q/T1/)
+* Complete survey: [Weeks you are available](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-weeks-available)
 * Familiarize yourself with the [WCAG2ICT wiki](https://github.com/w3c/wcag2ict/wiki), especially the following topics pertaining to meetings
     * [Learn about IRC](https://github.com/w3c/wcag2ict/wiki/IRC-information) - Including installing IRC client tooling, if desired
     * [Learn about scribing](https://www.w3.org/WAI/GL/task-forces/wcag2ict/#communication) - including basic commands
