@@ -10,5 +10,5 @@
 
 ## Agenda for second meeting (either 22 or 28 September, TBD)
 This is under development. 
-* Questions regarding preparation work you did
+* Questions regarding [this meeting's preparation work](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week#preparation-for-second-meeting)
 * Review survey results for the work statement review (@@Link to be added once the survey is available.) 
