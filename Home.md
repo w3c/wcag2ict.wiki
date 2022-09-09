@@ -1,5 +1,9 @@
 # WCAG2ICT Logistics & Important Links
-Welcome to the WCAG2ICT wiki. This wiki will be used to track information regarding task force meetings, work, and scheduling. To learn more general information about this task force, go to the [WCAG2ICT Task Force page](https://www.w3.org/WAI/GL/task-forces/wcag2ict/).
+Welcome to the WCAG2ICT wiki. This wiki will be used to track information regarding task force meetings, work, and scheduling. To learn more general information about this task force, go to the: 
+* [WCAG2ICT Task Force page](https://www.w3.org/WAI/GL/task-forces/wcag2ict/)
+* [WCAG2ICT Work Statement](https://www.w3.org/WAI/GL/task-forces/wcag2ict/work-statement)
+* [WCAG2ICT participants](https://www.w3.org/groups/tf/wcag2ict/participants)
+
 ## Meetings
 Meetings are held weekly on Thursdays 10 AM Eastern. Please send any messages of regrets for inability to attend a meeting to the chairs, rather than the WCAG2ICT mailing list. 
 * [Agendas](https://github.com/w3c/wcag2ict/wiki/Agendas) - A new agenda is available at least 3 working days prior to each meeting.
@@ -17,7 +21,9 @@ Task Force communication should go through the WCAG2ICT list [public-wcag2ict-tf
 * GitHub 
     * [WCAG2ICT repository](https://github.com/w3c/wcag2ict)
     * [Open GitHub Issues](https://github.com/w3c/wcag2ict/issues)
-* Tasks, signup and dates
+* Tasks, signup and dates (@@ to be created)
+* [David MacDonald's initial work with WCAG 2.1](https://www.davidmacd.com/WCAG/wcag2ict-21-discussion.html)
+* [Mary Jo Mueller's update to David's work](https://ibm.box.com/v/WCAG2ICT-with-WCAG-2-2) - This is a Microsoft Word document from 8 October 2021. Incorporates corrections and an initial stab at WCAG 2.2 incorporation. It has not been peer reviewed, but may be helpful to get things started. Change tracking is turned on to show what updates were made.
 * [Task force decisions](https://github.com/w3c/wcag2ict/wiki/WCAG2ICT-Task-Force-Decisions) 
 
 ## WCAG2ICT Documents
