@@ -11,7 +11,7 @@ This page lists things the group needs to prepare for and work items for the wee
     * [Draft WCAG2ICT work statement](https://www.w3.org/WAI/GL/task-forces/wcag2ict/work-statement)
 * Complete survey:
     * [Survey of WCAG2ICT work statement](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-work-statement/) 
-<p>NOTE: The current work statement status is incorrect. This is still a draft, and we will need to obtain the Accessibility Guidelines Working Group consensus decision that it is finalized. The June decision was to start the WCAG2ICT Task Force.</p>
+<strong>NOTE:</strong> The current work statement status is incorrect. This is still a draft, and we will need to obtain the Accessibility Guidelines Working Group consensus decision that it is finalized. The June decision was to start the WCAG2ICT Task Force.
 * Read the [2013 Guidance on Applying WCAG 2.0 to Non-Web Information and Communications Technologies (WCAG2ICT)](https://www.w3.org/TR/wcag2ict/)
 
 ## Preparation for 8 September meeting
