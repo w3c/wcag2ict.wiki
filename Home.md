@@ -22,15 +22,15 @@ Task Force communication should go through the WCAG2ICT list [public-wcag2ict-tf
     * [WCAG2ICT repository](https://github.com/w3c/wcag2ict)
     * [Open GitHub Issues](https://github.com/w3c/wcag2ict/issues)
 * Tasks, signup and dates (@@ to be created)
-* [David MacDonald's initial work with WCAG 2.1](https://www.davidmacd.com/WCAG/wcag2ict-21-discussion.html)
-* [Mary Jo Mueller's update to David's work](https://ibm.box.com/v/WCAG2ICT-with-WCAG-2-2) - This is a Microsoft Word document from 8 October 2021. Incorporates corrections and an initial stab at WCAG 2.2 incorporation. It has not been peer reviewed, but may be helpful to get things started. Change tracking is turned on to show what updates were made.
 * [Task force decisions](https://github.com/w3c/wcag2ict/wiki/WCAG2ICT-Task-Force-Decisions) 
+
+### Drafts for updated content
+This section will be updated to contain links to in-flight drafts that have not been incorporated into GitHub yet
+* [David MacDonald's initial work with WCAG 2.1](https://www.davidmacd.com/WCAG/wcag2ict-21-discussion.html) - This work was done around 21 Sep 2018. Here's a link to the [WCAG email thread](https://lists.w3.org/Archives/Public/w3c-wai-gl/2018JulSep/0339.html).
+* [Mary Jo Mueller's update to David's work](https://ibm.box.com/v/WCAG2ICT-with-WCAG-2-2) - This is a Microsoft Word document from 8 October 2021. Incorporates corrections and an initial stab at WCAG 2.2 incorporation. It has not been peer reviewed, but may be helpful to get things started. Change tracking is turned on to show what updates were made.
+* [Draft content for new WCAG 2.1 SC](https://github.com/w3c/wcag2ict/wiki/WCAG-2.1-draft-SC-content)
+* Draft content for new WCAG 2.2 SC
 
 ## WCAG2ICT Documents
 * [2013 Guidance on Applying WCAG 2.0 to Non-Web Information and Communications Technologies (WCAG2ICT)](https://www.w3.org/TR/wcag2ict/)
 * [WCAG2ICT Editor's draft](https://w3c.github.io/wcag2ict/) - will have agreed upon changes incorporated as we work
-
-### Drafts for updated content
-* [Draft content for new WCAG 2.1 SC](https://github.com/w3c/wcag2ict/wiki/WCAG-2.1-draft-SC-content)
-* Draft content for new WCAG 2.2 SC
-
