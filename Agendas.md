@@ -1,5 +1,4 @@
 ## Agenda for 22 September meeting
-This is under development. 
 * Questions regarding [this meeting's preparation work](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week#preparation-for-second-meeting)
 * Review [survey results for the work statement review](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-work-statement/results)
 * Ways we might work - making sure all have access, can work effectively
