@@ -24,7 +24,7 @@ This page lists things the group needs to prepare for and work items for the wee
     * Type a user name, your email address, and a password.
     * Choose Sign up for GitHub, and then follow the instructions.
 
-## Preparation for third meeting (draft)
+## Preparation for 29 September meeting (draft)
 * @@ TBD
 
 
