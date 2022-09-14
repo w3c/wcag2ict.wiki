@@ -1,3 +1,4 @@
+This page contains links to all of the new guidelines and success criteria in WCAG 2.1 so the group can easily focus on just those items. I envision that we'll add links to WCAG2ICT draft content to this page since multiple people cannot effectively edit this page at the same time. There is too much risk in losing valuable in-progress work.
 
 ## Guideline 1.3 Adaptable
 ### New: [1.3.4 Orientation (AA)](https://www.w3.org/WAI/standards-guidelines/wcag/new-in-21/#134-orientation-aa)
