@@ -1,7 +1,7 @@
 ## Guideline <@@ x.x: name>
 From Guideline <@@ x.x> @@Add link to guideline URL:
 
-    <@@ Copy in text of the Guideline>
+<@@ Copy in text of the Guideline>
 
 ### Additional Guidance When Applying Guideline <@@ x.x> to Non-Web Documents and Software:
 <p>In WCAG <@@ 2.0>, the Guidelines are provided for framing and understanding the success criteria under them but are not required for conformance to WCAG. Guideline <@@ x.x> applies directly as written.</p>
