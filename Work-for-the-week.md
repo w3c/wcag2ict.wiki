@@ -25,6 +25,23 @@ This page lists things the group needs to prepare for and work items for the wee
     * Choose Sign up for GitHub, and then follow the instructions.
 
 ## Preparation for 29 September meeting (draft)
-* @@ TBD
+* Gather thoughts on preferred tools. Try out what you've never used before and think about whether or not you are comfortable using that tool for our WCAG2ICT drafts and project management. If we can converge on a tool, we will; if that's not possible, it helps the chairs understand the level of coordination that might be needed to ensure everyone has the best Task Force work environment.
+    * Collaboration tools for drafting content 
+        * [Google document guideline template](https://docs.google.com/document/d/1P6Ol8YGLG7u1INoKoiqutejOYPGbYKHCVi-2RplhOOw/edit?usp=sharing)
+        * [Microsoft Word guideline template](https://ibm.box.com/s/jr08usk4zdj7v67qtu0g0ksx4y52dc00)
+        * [GitHub Wiki guideline template](https://github.com/w3c/wcag2ict/wiki/WCAG2ICT-Guideline-Template)
+        * GitHub repository - Using GitHub methods. There is a learning curve with new terminology and processes, but we can easily arrange training for those that need it. Tasks include: 
+            * Create a branch, edit and submit pull requests with changes. Changes are in HTML markup.
+            * Review others' pull requests which shows before and after versions with changes highlighted. Comments can be made directly on Pull Requests or entered into surveys the facilitators create for the review. 
+        * Other tools you use to collaborate? Bring suggestions to the meeting, if you have them.
+    * Project management
+        * [GitHub issues]() We will be using issues for public comment, but these could also be useful for designating and assigning pieces of work and having topical discussions on draft content outside of the meeting.
+        * [GitHub project](https://github.com/orgs/w3c/projects/13)        
+        * [ZenHub project]() @@ To be created
+        * [Google sheets spreadsheet]()
+        * [Microsoft Excel spreadsheet]() @@ to be created
+        * Other accessible tools you use for project management
+
+
 
 
