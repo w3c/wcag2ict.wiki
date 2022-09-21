@@ -14,6 +14,7 @@ Note: Chairs and AG WG Chair (liaison) are exempt from scribing.
 * Thorsten Katzmann
 * Anastasia Lanz
 * Laura Miller
+* Daniel Montalvo
 
 ## Instructions
 ### Tips for Scribing
