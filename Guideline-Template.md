@@ -1,0 +1,21 @@
+## Guideline <@@ x.x: name>
+From Guideline <@@ x.x> @@Add link to guideline URL:
+
+    <@@ Copy in text of the Guideline>
+
+### Additional Guidance When Applying Guideline <@@ x.x> to Non-Web Documents and Software:
+    In WCAG <@@ 2.0>, the Guidelines are provided for framing and understanding the success criteria under them but are not required for conformance to WCAG. Guideline <@@ x.x applies directly as written.>
+
+    Intent from Understanding Guideline <@@ x.x> in Understanding WCAG <@@ version> @@Add link to Understanding URL. [View collapsible version of guidance for Guideline <@@x.x>]: @@NOTE: Editors will add in collapsing section with content from the understanding below.
+
+        <@@ copy in text from the Understanding Guideline x.x.>
+
+____________________________________________________________________________
+Input on editing and change marking functionality in the GitHub wiki: 
+Consider whether editing content using the GitHub wiki usable for you.
+
+Some caveats to GitHub wikis to be aware of:
+- There are difficulties if multiple people try to directly edit the same page at the same time. Changes can get lost when this happens.
+- There are no commenting capabilities in Wikis, so we'd have to devise methods of communicating comments. Some methods I've seen:
+    - surrounding changes within "@@" markings to call attention to them. This could also be accompanied by a "clean" version with the changes incorporated for easier reading in context.
+    - providing before and after versions of changes so readers can compare the two versions.
