@@ -16,7 +16,7 @@ Input on editing and change marking functionality in the GitHub wiki:
 Consider whether editing content using the GitHub wiki usable for you.
 
 Some caveats to GitHub wikis to be aware of:
-- There are difficulties if multiple people try to directly edit the same page at the same time. Changes can get lost when this happens.
+- There are difficulties if multiple people try to directly edit the same page at the same time. Changes can get lost when this happens. So if multiple people are working on a Wiki page, they must coordinate or have a designated scribe to prevent information loss.
 - There are no commenting capabilities in Wikis, so we'd have to devise methods of communicating comments. Some methods I've seen:
     - surrounding changes within "@@" markings to call attention to them. This could also be accompanied by a "clean" version with the changes incorporated for easier reading in context.
     - providing before and after versions of changes so readers can compare the two versions.
