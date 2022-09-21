@@ -21,3 +21,5 @@ Some caveats to GitHub wikis to be aware of:
     - surrounding changes with specific markings to call attention to them. This could also be accompanied by a "clean" version with the changes incorporated for easier reading in context. Example: "@add@ some new text @/add@" and "@remove@ some unwanted text @/remove@" 
     - Using _**bold, italicized**_ text for the changes. However, it is difficult to show deletions using this method.
     - providing before and after versions of changes so readers can compare the two versions.
+
+If you know of other GitHub wiki caveats or have other ideas of using the wiki and communicating comments, be ready to discuss during the 29 September meeting.
