@@ -1,3 +1,5 @@
+This template is purely to test out whether the wiki is a good tool for initial drafting of content.
+
 ## Guideline <@@ x.x: name>
 From Guideline <@@ x.x> @@Add link to guideline URL:
 
