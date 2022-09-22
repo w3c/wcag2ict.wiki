@@ -13,3 +13,7 @@
 * Ways we might work - making sure all have access, can work effectively
 * Initial priorities for the group 
 * Homework / [Preparation for the second meeting](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week#preparation-for-second-meeting)
+
+## Draft 29 September Agenda
+* Call for Consensus (CfC) on work statement
+* Gather input on what tools work best
