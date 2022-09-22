@@ -42,6 +42,14 @@ Here's some common scribe commands for you to use.
             <td>Opens the next agenda item.</td>
         </tr>
         <tr>
+            <td>zakim, take up item 3</td>
+            <td>Opens third agenda item.</td>
+        </tr>
+        <tr>
+            <td>zakim, time speakers at 2 minutes <br /> Zakim, stop timing </td>
+            <td>Starts a timer warnings for person currently in queue. <br /> Stops the timer warnings. </td>
+        </tr>
+        <tr>
             <td>TOPIC: <strong>Some new topic</strong></td>
             <td>Creates a new linkable topic in the minutes. Used for topics introduced outside of the agenda items.</td>
         </tr>
@@ -67,7 +75,7 @@ Here's some common scribe commands for you to use.
 ### Ending a meeting
 To end the meeting, use the following commands.
 
-1. zakim, bye
 1. rrsagent, make minutes
+1. zakim, bye
 
 <p>Then send the generated link to the minutes to the group public list: <strong>public-wcag2ict-tf@w3.org</strong></p>
