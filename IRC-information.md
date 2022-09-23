@@ -10,6 +10,7 @@ Port: 6665
 You can simply use the direct IRC link: [irc.w3.org](irc.w3.org). However, IRC clients can be convenient to use. Here's a couple I've used and liked: 
 * MacOS Chrome plugin: [CIRC](https://chrome.google.com/webstore/detail/circ/bebigdkelppomhhjaaianniiifjbgocn) - free
 * Native Windows application: [mirc](https://www.mirc.com/) - $20 licensing fee
+* Textual IRC Client: [www.textualapp.com](http://www.textualapp.com/)
 
 Other IRC clients are available and Mozilla published a [list of popular IRC applications](https://wiki.mozilla.org/IRC).
 
