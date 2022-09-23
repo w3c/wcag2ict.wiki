@@ -15,5 +15,9 @@
 * Homework / [Preparation for the second meeting](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week#preparation-for-second-meeting)
 
 ## Draft 29 September Agenda
-* Call for Consensus (CfC) on work statement
+* Unfilled roles
+* Continue discussion on [survey results from the work statement review](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-work-statement/results)
 * Gather input on what tools work best
+
+## Draft 6 October Agenda
+* Call for Consensus (CfC) on work statement
