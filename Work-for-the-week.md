@@ -1,5 +1,9 @@
 This page lists things the group needs to prepare for and work items for the week.
 
+## Preparation for 29 September meeting (draft)
+* Review [Work Statement survey comments] to prepare for discussion
+* Gather thoughts on preferred collaboration tools (e.g. W3C's typical document development in GitHub, Google Docs, Microsoft Word, GitHub wiki). Be ready to express what you are comfortable with or if you are willing to attend training on GitHub and work there using basic HTML markup. If we can converge on a tool, we will; if that's not possible, it helps the chairs understand the level of coordination that might be needed to ensure everyone has the best Task Force work environment.
+
 ## Preparation for 22 September meeting 
 * Link your GitHub account (from first meeting homework) to your W3C ID:
     * Go to your [W3C account](https://www.w3.org/users/myprofile)
@@ -24,8 +28,7 @@ This page lists things the group needs to prepare for and work items for the wee
     * Type a user name, your email address, and a password.
     * Choose Sign up for GitHub, and then follow the instructions.
 
-## Preparation for 29 September meeting (draft)
-Gather thoughts on preferred tools. Try out what you've never used before and think about whether or not you are comfortable using that tool for our WCAG2ICT drafts and project management. If we can converge on a tool, we will; if that's not possible, it helps the chairs understand the level of coordination that might be needed to ensure everyone has the best Task Force work environment.
+## Preparation for 6 October meeting (draft)
 * Collaboration tools for drafting content 
     * [Google document guideline template](https://docs.google.com/document/d/1P6Ol8YGLG7u1INoKoiqutejOYPGbYKHCVi-2RplhOOw/edit?usp=sharing)
     * [Microsoft Word guideline template](https://ibm.box.com/s/jr08usk4zdj7v67qtu0g0ksx4y52dc00)
