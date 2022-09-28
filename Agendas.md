@@ -3,7 +3,7 @@
 * Continue discussion on [survey results from the work statement review](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-work-statement/results)
 * Tools for drafting content
 
-## Agenda for 22 September meeting
+## 22 September Agenda
 * Wiki updates
 * Questions regarding [this meeting's preparation work](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week#preparation-for-second-meeting)
 * Review [survey results from the work statement review](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-work-statement/results)
