@@ -3,7 +3,6 @@ The person at the top of the list will scribe for the next teleconference. If to
 
 Note: Task Force facilitators and AG WG Chair (liaison) are exempt from scribing.
 * Shadi Abou-Zahra
-* Bruce Bailey
 * Gregg Vanderheiden
 * Shawn Thompson
 * Fernanda Bonnin
@@ -15,6 +14,7 @@ Note: Task Force facilitators and AG WG Chair (liaison) are exempt from scribing
 * Anastasia Lanz
 * Laura Miller
 * Daniel Montalvo
+* Bruce Bailey
 
 ## Instructions
 ### Tips for Scribing
