@@ -1,7 +1,7 @@
 This page lists things the group needs to prepare for and work items for the week.
 
 ## Preparation for 29 September meeting (draft)
-* Review [Work Statement survey comments] to prepare for discussion
+* Review comments from the [Work Statement survey](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-work-statement/results) to prepare for discussion
 * Gather thoughts on preferred collaboration tools (e.g. W3C's typical document development in GitHub, Google Docs, Microsoft Word, GitHub wiki). Be ready to express what you are comfortable with or if you are willing to attend training on GitHub and work there using basic HTML markup. If we can converge on a tool, we will; if that's not possible, it helps the chairs understand the level of coordination that might be needed to ensure everyone has the best Task Force work environment.
 
 ## Preparation for 22 September meeting 
