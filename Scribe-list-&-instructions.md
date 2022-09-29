@@ -12,9 +12,9 @@ Note: Task Force facilitators and AG WG Chair (liaison) are exempt from scribing
 * Olivia Hogan-Stark
 * Thorsten Katzmann
 * Anastasia Lanz
-* Laura Miller
 * Daniel Montalvo
 * Bruce Bailey
+* Laura Miller
 
 ## Instructions
 ### Tips for Scribing
