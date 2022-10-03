@@ -2,3 +2,5 @@ WCAG2ICT Task Force decisions on this page are recorded as indicted in the [WCAG
 
 ## 2022
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
+* 29 September: [Accept amended approach section](https://www.w3.org/2022/09/29-wcag2ict-minutes.html#r01) per [PR 2682]( https://github.com/w3c/wcag/pull/2682/files) that handled [survey comments on the Approach section](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-work-statement/results#xq5)
+* 29 September: [Accept participation section](https://www.w3.org/2022/09/29-wcag2ict-minutes.html#r03) as there were no [survey comments for the participation section](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-work-statement/results#xq9).
