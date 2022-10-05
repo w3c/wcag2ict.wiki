@@ -2,6 +2,8 @@
 * Announcements
 * Review [survey results from the work statement review](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-work-statement/results)
 * Review/approve [Pull Request 2682](https://github.com/w3c/wcag/pull/2682/files)
+* Next steps for the WCAG2ICT Work Statement
+* As time allows, begin learning GitHub
 
 ## 29 September Agenda
 * Announcements & unfilled roles
