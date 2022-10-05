@@ -3,7 +3,10 @@ This page lists things the group needs to prepare for and work items for the wee
 ## Preparation for 6 October meeting
 Goal: Reach consensus on all sections of the work statement during the meeting. 
 NOTE: Any Scope of Work section changes agreed upon during this meeting will be added to the PR and incorporated into the document.
-* Contribute to 3 email threads regarding [Work Statement Survey Question 2: Scope of Work](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-work-statement/results#xq4)
+* Contribute to 3 email threads regarding [Work Statement Survey Question 2: Scope of Work](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-work-statement/results#xq4). My [original note](https://lists.w3.org/Archives/Public/public-wcag2ict-tf/2022Oct/0000.html) contained all three topics which Gregg split into three discussion threads at: [public-wcag2ict-tf archives](https://lists.w3.org/Archives/Public/public-wcag2ict-tf/2022Oct/thread.html)
+    * Whether or not to include Level AAA criteria in WCAG2ICT
+    * Definition of non-web ICT covered by the WCAG2ICT Note
+    * Publish WCAG2ICT as a W3C Statement instead of a WG Note? 
 * Review updates to [Pull Request 2682](https://github.com/w3c/wcag/pull/2682/files) to address comments received on all survey questions except Question 2: Scope of Work.
 
 ## Preparation for 29 September meeting (draft)
