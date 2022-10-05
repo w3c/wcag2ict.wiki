@@ -1,12 +1,12 @@
-## 29 September Agenda
-* Announcements & unfilled roles
-* Continue discussion on [survey results from the work statement review](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-work-statement/results)
-* Tools for drafting content
-
 ## 6 October Agenda
 * Announcements
 * Review [survey results from the work statement review](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-work-statement/results)
 * Review/approve [Pull Request 2682](https://github.com/w3c/wcag/pull/2682/files)
+
+## 29 September Agenda
+* Announcements & unfilled roles
+* Continue discussion on [survey results from the work statement review](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-work-statement/results)
+* Tools for drafting content
 
 ## 22 September Agenda
 * Wiki updates
