@@ -1,9 +1,9 @@
 This page lists things the group needs to prepare for and work items for the week.
 
 ## Preparation for 6 October meeting
-Goal: Reach consensus on all sections of the work statement so we can agree to have a formal call for consensus to take it forward to the Accessibility Guidelines Working Group (AG WG) with the agreed upon changes incorporated.
-NOTE: Scope of Work section changes agreed upon during this meeting will be added to the PR and incorporated into the document.
-* Contribute to 3 email threads regarding [Work Statement Survey Question 2: Scope of Work](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-work-statement/results#xq4) so we can hopefully reach consensus during the meeting
+Goal: Reach consensus on all sections of the work statement during the meeting. 
+NOTE: Any Scope of Work section changes agreed upon during this meeting will be added to the PR and incorporated into the document.
+* Contribute to 3 email threads regarding [Work Statement Survey Question 2: Scope of Work](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-work-statement/results#xq4)
 * Review updates to [Pull Request 2682](https://github.com/w3c/wcag/pull/2682/files) to address comments received on all survey questions except Question 2: Scope of Work.
 
 ## Preparation for 29 September meeting (draft)
