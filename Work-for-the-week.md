@@ -1,5 +1,10 @@
 This page lists things the group needs to prepare for and work items for the week.
 
+## Preparation for 6 October meeting
+Goal: Reach consensus on all sections of the work statement so we can agree to have a formal call for consensus to take it forward to the Accessibility Guidelines Working Group (AG WG) with the agreed upon changes incorporated.
+* Contribute to 3 email threads regarding [Work Statement Survey Question 2: Scope of Work](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-work-statement/results#xq4) so we can hopefully reach consensus during the meeting
+* Review updates to [Pull Request 2682](https://github.com/w3c/wcag/pull/2682/files) to address comments received on all survey questions except Question 2: Scope of Work)
+
 ## Preparation for 29 September meeting (draft)
 * Review comments from the [Work Statement survey](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-work-statement/results) to prepare for discussion
 * Gather thoughts on preferred collaboration tools (e.g. W3C's typical document development in GitHub, Google Docs, Microsoft Word, GitHub wiki). Be ready to express what you are comfortable with or if you are willing to attend training on GitHub and work there using basic HTML markup. If we can converge on a tool, we will; if that's not possible, it helps the chairs understand the level of coordination that might be needed to ensure everyone has the best Task Force work environment.
@@ -28,7 +33,7 @@ This page lists things the group needs to prepare for and work items for the wee
     * Type a user name, your email address, and a password.
     * Choose Sign up for GitHub, and then follow the instructions.
 
-## Preparation for 6 October meeting (draft)
+## Preparation for 13 October meeting (draft)
 * Collaboration tools for drafting content 
     * [Google document guideline template](https://docs.google.com/document/d/1P6Ol8YGLG7u1INoKoiqutejOYPGbYKHCVi-2RplhOOw/edit?usp=sharing)
     * [Microsoft Word guideline template](https://ibm.box.com/s/jr08usk4zdj7v67qtu0g0ksx4y52dc00)
