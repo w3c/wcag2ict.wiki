@@ -1,4 +1,4 @@
-## Notifications settings
+## Notifications
 GitHub can inundate your inbox with email if your notifications are set to watch all activity (the default). Be sure to modify them to a level that's comfortable for you. There are two ways to handle notifications in GitHub:
 * **Set up an email rule**: Notifications come from notifications@github.com, so set up an email rule to put them into a particular folder
 * **Adjust your watch level**: By default, when you join in on a repository you have the maximum notifications - ALL of them. To adjust the notifications for the wcag2ict repository, do the following:
