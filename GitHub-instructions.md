@@ -17,7 +17,7 @@ Actions you can take regarding issues:
 - Assigning someone
 - Filtering
 - Commenting
-- Milestones
+- Adding milestones
 - Mentioning others using @mention (e.g. @maryjom)
 - Referencing other issues using #_Issue number_
 - Referencing pull requests with changes made due to handling the issue
