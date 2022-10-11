@@ -13,12 +13,14 @@ Issues are how we receive comments on the draft Note and how chunks of work will
 
 Actions you can take regarding issues:
 - Open a new issue
-- Comment on issues
-- Conversations and @mentions on issues
-- Reference other issues using #_Issue number_
-- Reference pull requests with changes made due to handling the issue
+- Tagging
+- Assigning someone
+- Filtering
+- Commenting
+- Milestones
+- Mentioning others using @mention (e.g. @maryjom)
+- Referencing other issues using #_Issue number_
+- Referencing pull requests with changes made due to handling the issue
 
 [GitHub help topics for issues](https://docs.github.com/en/issues/tracking-your-work-with-issues)
 
-## Pull Requests
-Used to 
