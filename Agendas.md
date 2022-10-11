@@ -1,3 +1,8 @@
+## 13 October Agenda
+* Announcements
+* Next steps for the WCAG2ICT Work Statement
+* Begin learning GitHub
+
 ## 6 October Agenda
 * Announcements
 * Review [survey results from the work statement review](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-work-statement/results)
