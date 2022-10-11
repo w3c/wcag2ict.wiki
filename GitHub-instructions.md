@@ -18,5 +18,7 @@ Actions you can take regarding issues:
 - Reference other issues using #_Issue number_
 - Reference pull requests with changes made due to handling the issue
 
+[GitHub help topics for issues](https://docs.github.com/en/issues/tracking-your-work-with-issues)
+
 ## Pull Requests
 Used to 
