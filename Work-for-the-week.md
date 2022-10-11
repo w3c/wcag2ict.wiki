@@ -4,7 +4,7 @@ This page lists things the group needs to prepare for and work items for the wee
 Intro to GitHub:
 * Be prepared with your GitHub ID and password. We're going to log in and try some features out.
 * Read the [GitHub instructions](https://github.com/w3c/wcag2ict/wiki/GitHub-instructions). During the meeting I'll demo these features live. 
-* Think of any questions you have.  I'll go further into GitHub if things are clear.
+* Think of any questions you have.  I'll go further into GitHub features if things are clear.
 
 ## Preparation for 6 October meeting
 Goal: Reach consensus on all sections of the work statement during the meeting. 
