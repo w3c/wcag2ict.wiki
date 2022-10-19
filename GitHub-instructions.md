@@ -24,3 +24,11 @@ Actions you can take regarding issues:
 
 [GitHub help topics for issues](https://docs.github.com/en/issues/tracking-your-work-with-issues)
 
+## Creating a branch
+A branch is a copy of the code repository for you to work with. All users can do the following to create their working branch directly from the web interface.
+    1. Go to the [WCAG2ICT GitHub repository](https://github.com/w3c/wcag2ict)
+    1. Click on _Main_ dropdown and you should see an entry field that's labeled _find or create a branch..._
+    1. In that entry field, type in a new branch that's yours. Start with your initials, then add -test-branch (e.g. mjm-test-branch) and then activate the **_create branch: your-test-branch from main_** to create it. In the future, you'll name the branch specific to what you are working on - either an issue number and/or a 2-3 word description like **add-1-1-1**. You cannot use unusual characters or spaces in the branch name.
+    1. Check that **_main_** changed to **_your-branch-name_**
+    1. Activate the _Go to file_ button
+    1. This is where we'll start the meeting, provided everyone has done their preparation.
