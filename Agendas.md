@@ -1,3 +1,7 @@
+## 20 October Agenda
+* Announcements
+* GitHub training
+
 ## 13 October Agenda
 * Announcements
 * Next steps for the WCAG2ICT Work Statement
