@@ -1,5 +1,21 @@
 This page lists things the group needs to prepare for and work items for the week.
 
+## Preparation for 20 October meeting
+Get set up to practice using GitHub.
+* Either get set up so you have the editing environment on your desktop 
+    * Windows, MacOS, or Apple silicon Mac: Download & install the corresponding version of [GitHub Desktop](https://desktop.github.com/)
+    * Download & install a source code editor.
+        * Windows: [Notepad++](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.4.6/npp.8.4.6.Installer.x64.exe)
+        * MacOS or Windows: [Visual Studio](https://visualstudio.microsoft.com/downloads/)
+* Or use the web interface for editing in GitHub.
+    1. Go to the [WCAG2ICT GitHub repository](https://github.com/w3c/wcag2ict)
+    1. Click on _Main_ dropdown and you should see an entry field that's labeled _find or create a branch..._
+    1. In that entry field, type in a new branch that's yours. Start with your initials, then add -test-branch (e.g. mjm-test-branch) and then activate the **_create branch: your-test-branch from main_** to create it. In the future, you'll name the branch specific to what you are working on - either an issue number and/or a 2-3 word description like **add-1-1-1**. You cannot use unusual characters or spaces in the branch name.
+    1. Check that **_main_** changed to **_your-branch-name_**
+    1. Activate the _Go to file_ button
+    1. This is where we'll start the meeting, provided everyone has done their preparation.
+
+
 ## Preparation for 13 October meeting
 Intro to GitHub:
 * Be prepared with your GitHub ID and password. We're going to log in and try some features out.
