@@ -4,6 +4,8 @@ This page lists things the group needs to prepare for and work items for the wee
 Get set up to practice using GitHub.
 * Either get set up so you have the editing environment on your desktop 
     * Windows, MacOS, or Apple silicon Mac: Download & install the corresponding version of [GitHub Desktop](https://desktop.github.com/)
+        * Go to the [GitHub WCAG2ICT repository](https://github.com/w3c/wcag2ict)
+        * Use the _Code_ dropdown to and then activate _Open with GitHub Desktop_ to open the WCAG2ICT main branch 
     * Download & install a source code editor.
         * Windows: [Notepad++](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.4.6/npp.8.4.6.Installer.x64.exe)
         * MacOS or Windows: [Visual Studio](https://visualstudio.microsoft.com/downloads/)
