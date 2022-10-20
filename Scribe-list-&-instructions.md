@@ -3,7 +3,6 @@ The person at the top of the list will scribe for the next teleconference. If to
 
 Note: Task Force facilitators and AG WG Chair (liaison) and those who made have requested to not scribe are exempt from scribing.
 * Shawn Thompson
-* Fernanda Bonnin
 * Bryan Trogdon
 * Devanshu Chandra
 * Chris Loiselle
@@ -14,6 +13,7 @@ Note: Task Force facilitators and AG WG Chair (liaison) and those who made have 
 * Bruce Bailey
 * Laura Miller
 * Shadi Abou-Zahra
+* Fernanda Bonnin
 
 ## No scribe list
 The following are exempt from scribing:
