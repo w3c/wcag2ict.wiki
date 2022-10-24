@@ -27,7 +27,8 @@ Actions you can take regarding issues:
 ## Making changes in your own branch
 I've created a couple of videos for you to test out making some changes.
 
-1. [Using the GitHub Web UI to propose changes](https://ibm.webex.com/ibm/ldr.php?RCID=e2a110acdf3066cda9fa8fa416d856c2) using the password: XtfRfKW5
+1. [Using the GitHub Web UI to propose changes](https://ibm.webex.com/ibm/ldr.php?RCID=e2a110acdf3066cda9fa8fa416d856c2) with the password: XtfRfKW5
+1. [Using GitHub desktop and a desktop code editor to propose changes](https://ibm.webex.com/ibm/ldr.php?RCID=c5bd39a277f76781c091cb10acc2d255) with the password: pXDwP4Da
 
 ## Creating a branch
 A branch is a copy of the code repository for you to work with. All users can do the following to create their working branch directly from the web interface.
