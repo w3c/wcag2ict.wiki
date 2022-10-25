@@ -3,7 +3,7 @@ This page lists things the group needs to prepare for and work items for the wee
 ## Preparation for 27 October meeting
 * Make sure you have the ability to create a branch/make edits in GitHub.
     * Go to the [GitHub WCAG2ICT repository](https://github.com/w3c/wcag2ict)
-    * Open the _*main*_ dropdown and check that the entry field is labeled _*Find or create a branch*_. If it isn't, send an email to Daniel Montalvo (dMontalvo@w3.org) with your GitHub ID.
+    * Open the **_main_** dropdown and check that the entry field is labeled _**Find or create a branch**_. If it isn't, send an email to Daniel Montalvo (dMontalvo@w3.org) with your GitHub ID.
     * Try the instructions (if you haven't already) by [watching and following alongside the video](https://github.com/w3c/wcag2ict/wiki/GitHub-instructions#making-changes-in-your-own-branch) for the way you'd like to work (either in GitHub web UI or using GitHub Desktop with a code editor like Visual Studio).
 
 ## Preparation for 20 October meeting
