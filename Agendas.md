@@ -1,3 +1,8 @@
+## 27 October Agenda
+* Announcements
+* Questions about using GitHub to propose changes
+* The WCAG2ICT project plan
+
 ## 20 October Agenda
 * Announcements
 * GitHub training
