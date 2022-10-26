@@ -37,7 +37,20 @@ A branch is a copy of the code repository for you to work with. All users can do
 1. Click on _Main_ dropdown and you should see an entry field that's labeled _find or create a branch..._
 1. In that entry field, type in a new branch that's yours. Start with your initials, then add -test-branch (e.g. mjm-test-branch) and then activate the **_create branch: your-test-branch from main_** to create it. In the future, you'll name the branch specific to what you are working on - either an issue number and/or a 2-3 word description like **add-1-1-1**. You cannot use unusual characters or spaces in the branch name.
 1. Check that **_main_** changed to **_your-branch-name_**
-1. Activate the _Go to file_ button
+
 
 ## Making changes to the file
-Right now the entire WCAG2ICT document is in a single file called index.html. If you want to make changes simply use the pencil (edit) icon dropdown and select "edit the file"
+Right now the entire WCAG2ICT document is in a single file called index.html. If you want to make changes:
+1. Activate the _Go to file_ button
+1. Click on index.html in the list of files
+1. Use the pencil (edit) icon dropdown select _**Edit this file**_
+1. Change the line wrap mode from _**No wrap**_ to _**Soft wrap**_ so you don't have to scroll in 2 directions.
+1. Make your edits.
+1. Scroll to the bottom and in the entry field, add a few words to describe the change. Note, this field will either be labeled "Commit changes" if you had manually created your own branch or "Propose changes" if you are letting GitHub automatically create a branch.
+1. If you aren't already working from your own branch, GitHub will let you automatically create a new one off of main and will create a pull request for you. 
+1. Use the _**Propose changes**_ button to save your work.
+
+NOTE: If you had manually created your own branch, instead of seeing a _**Propose changes**_ button, you'll see a _**Commit changes**_ button. Additionally, a pull request won't automatically be created, so you'll have to manually do that.
+
+## Creating a Pull Request
+1. 
