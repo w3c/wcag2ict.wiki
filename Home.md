@@ -21,7 +21,7 @@ Task Force communication should go through the WCAG2ICT list [public-wcag2ict-tf
 * GitHub 
     * [WCAG2ICT repository](https://github.com/w3c/wcag2ict)
     * [Open GitHub Issues](https://github.com/w3c/wcag2ict/issues)
-* [GitHub Project](https://github.com/orgs/w3c/projects/13)
+    * [WCAG2ICT Project](https://github.com/orgs/w3c/projects/13)
 * [Task force decisions](https://github.com/w3c/wcag2ict/wiki/WCAG2ICT-Task-Force-Decisions) 
 
 ### Drafts for updated content
