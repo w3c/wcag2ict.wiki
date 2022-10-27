@@ -1,16 +1,14 @@
-This template is purely to test out whether the wiki is a good tool for initial drafting of content.
+## Guideline @@ x.x: guideline name @@
+From Guideline [@@ x.x@@](@@ Add URL link to guideline @@):
 
-## Guideline <@@ x.x: name>
-From Guideline <@@ x.x> @@Add link to guideline URL:
+@@ Copy in text of the Guideline @@
 
-<@@ Copy in text of the Guideline>
+### Additional Guidance When Applying Guideline @@ x.x @@ to Non-Web Documents and Software:
+In WCAG, the Guidelines are provided for framing and understanding the success criteria under them but are not required for conformance to WCAG. Guideline @@ x.x @@ applies directly as written.
 
-### Additional Guidance When Applying Guideline <@@ x.x> to Non-Web Documents and Software:
-<p>In WCAG <@@ 2.0>, the Guidelines are provided for framing and understanding the success criteria under them but are not required for conformance to WCAG. Guideline <@@ x.x> applies directly as written.</p>
+Intent from Understanding Guideline @@ x.x @@ in Understanding WCAG @@ version @@ Add link to Understanding URL. [View collapsible version of guidance for Guideline @@ x.x @@]: @@ NOTE: Editors will add in collapsing section using content from the understanding below.
 
-<p>Intent from Understanding Guideline <@@ x.x> in Understanding WCAG <@@ version> @@Add link to Understanding URL. [View collapsible version of guidance for Guideline <@@x.x>]: @@NOTE: Editors will add in collapsing section with content from the understanding below.</p>
-
-<p><@@ copy in text from the Understanding Guideline x.x.></p>
+@@ copy in text from the Understanding Guideline x.x. @@
 
 ____________________________________________________________________________
 Input on editing and change marking functionality in the GitHub wiki: 
