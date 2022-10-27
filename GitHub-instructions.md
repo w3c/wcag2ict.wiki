@@ -28,7 +28,7 @@ Actions you can take regarding issues:
 
 ### Markdown
 
-GitHub uses Markdown for composing and reply to issues.  [Markdown basic writing and formatting syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) is surprisingly easy to pick up.
+GitHub uses Markdown for composing and replying to issues.  [Markdown basic writing and formatting syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) is surprisingly easy to pick up.
 
 ## Making changes in your own branch
 
