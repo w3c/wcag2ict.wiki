@@ -14,6 +14,6 @@ With these substitutions, it would read:  @@ Omit this line if no substitutions 
 
 @@ Add in the SC text with the substitutions made. Omit this line if no substitutions are needed. @@ 
 
-_Instructional note: If you think notes are needed for specific areas of difficulty, add next.  When multiple notes are needed, number them starting with **Note 1:** The Task Force will have a discussion for every SC for the potential to add any notes and review thoughts you have on potential notes._
+_Instructional note: If you think notes are needed for specific areas of difficulty (platform software, software with closed functionality, documents, mobile software, etc.), add them.  When multiple notes are needed, number them starting with **Note 1:** The Task Force will have a discussion for every SC for the potential to add any notes and review thoughts you have on potential notes._
 
 **Note:** @@ Whatever note is needed. Omit this line if not needed. @@
