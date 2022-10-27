@@ -1,4 +1,5 @@
 ## Notifications
+
 GitHub can inundate your inbox with email if your notifications are set to watch all activity (the default). Be sure to modify them to a level that's comfortable for you. There are two ways to handle GitHub notifications:
 * **Set up an email rule**: Notifications come from notifications@github.com, so set up an email rule to put them into a particular folder
 * **Adjust your watch level**: By default, when you join in on a repository you have the maximum notifications - ALL of them. To adjust the notifications for the wcag2ict repository, do the following:
@@ -9,6 +10,7 @@ GitHub can inundate your inbox with email if your notifications are set to watch
 There are other ways to set up notifications more globally. If you want to check those out, go to the GitHub resource [Configuring notifications](https://docs.github.com/en/account-and-profile/managing-subscriptions-and-notifications-on-github/setting-up-notifications/configuring-notifications).
 
 ## Issues
+
 Issues are how we receive comments on the draft Note and how chunks of work will be broken up and tracked for progress. Issues go into our agile pipeline for the GitHub [WCAG2ICT Note Update project](https://github.com/orgs/w3c/projects/13) where they can be prioritized and taken up by task force participants to weigh in on and complete.
 
 Actions you can take regarding issues:
@@ -24,7 +26,12 @@ Actions you can take regarding issues:
 
 [GitHub help topics for issues](https://docs.github.com/en/issues/tracking-your-work-with-issues)
 
+### Markdown
+
+GitHub uses Markdown for composing and reply to issues.  [Markdown basic writing and formatting syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) is surprisingly easy to pick up.
+
 ## Making changes in your own branch
+
 I've created a couple of videos for you to test out making some changes.
 
 1. [Using the GitHub Web UI to propose changes](https://ibm.webex.com/ibm/ldr.php?RCID=e2a110acdf3066cda9fa8fa416d856c2) with the password: XtfRfKW5
@@ -38,8 +45,8 @@ A branch is a copy of the code repository for you to work with. All users can do
 1. In that entry field, type in a new branch that's yours. Start with your initials, then add -test-branch (e.g. mjm-test-branch) and then activate the **_create branch: your-test-branch from main_** to create it. In the future, you'll name the branch specific to what you are working on - either an issue number and/or a 2-3 word description like **add-1-1-1**. You cannot use unusual characters or spaces in the branch name.
 1. Check that **_main_** changed to **_your-branch-name_**
 
-
 ## Making changes to the file
+
 Right now the entire WCAG2ICT document is in a single file called index.html. If you want to make changes:
 1. Activate the _Go to file_ button
 1. Click on index.html in the list of files
