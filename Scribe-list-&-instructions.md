@@ -2,7 +2,6 @@
 The person at the top of the list will scribe for the next teleconference. If top person is not able to scribe, the second will scribe and name #1 remains at the top for next time. Once you have scribed, move your name to the bottom of the list.
 
 Note: Task Force facilitators and AG WG Chair (liaison) and those who made have requested to not scribe are exempt from scribing.
-* Shawn Thompson
 * Bryan Trogdon
 * Devanshu Chandra
 * Chris Loiselle
@@ -23,6 +22,7 @@ The following are exempt from scribing:
 * Mary Jo Mueller
 * Mike Pluke
 * Gregg Vanderheiden
+* Shawn Thompson
 
 ## Instructions
 ### Tips for Scribing
