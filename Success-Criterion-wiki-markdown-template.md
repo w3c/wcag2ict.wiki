@@ -5,7 +5,7 @@ From [Success Criterion @@ x.x.x @@](@@ URL for the SC in WCAG 2.2 @@):
 
 ##### Additional Guidance When Applying Success Criterion @@ x.x.x @@ to Non-Web Documents and Software:
 
-_Instructional note: Use one of the following statements, depending on what you think is correct and remove the bullet markdown. Add the following to the bullet if the SC refers to Conformance Requirement 5: @@ , and removing “See Conformance Requirement 5: Non-Interference”. @@_
+_Instructional note: Analyze the text of the SC for words such as "Web", "page", "content", "pages", "user agent", "markup" which will key you into the need for substitution verbiage. Use one of the following statements, depending on what you think is correct and remove the bullet markdown. Add the following to the bullet if the SC refers to Conformance Requirement 5: @@ , and removing “See Conformance Requirement 5: Non-Interference”. @@_
 
 - This applies directly as written, and as described in [Intent from Understanding Success Criterion @@ x.x.x @@](@@ URL of WCAG 2.2 understanding @@) (also provided below).
 - This applies directly as written, and as described in [Intent from Understanding Success Criterion @@ x.x.x @@](@@ URL of WCAG 2.2 understanding @@) (also provided below), replacing “@@ Web-focused language @@” with “@@ replacement non-web language @@”, “@@ page-related language @@” with “ @@ appropriate non-web language @@”.
