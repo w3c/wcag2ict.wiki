@@ -13,6 +13,7 @@ Note: Task Force facilitators and AG WG Chair (liaison) and those who made have 
 * Laura Miller
 * Shadi Abou-Zahra
 * Fernanda Bonnin
+* Phil Day
 
 ## No scribe list
 The following are exempt from scribing:
