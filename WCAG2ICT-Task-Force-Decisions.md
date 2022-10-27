@@ -2,7 +2,7 @@ WCAG2ICT Task Force decisions on this page are recorded as indicted in the [WCAG
 
 ## 2022
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
-* 27 October: [Change to WCAG 2.0 to WCAG 2.2 throughout](https://www.w3.org/2022/10/27-wcag2ict-minutes.html#r01)
+* 27 October: [Change to WCAG 2.0 to WCAG 2.2 throughout](https://www.w3.org/2022/10/27-wcag2ict-minutes.html#r01) (the document)
 * 6 October: [Accept Patent policy section](https://www.w3.org/2022/10/06-wcag2ict-minutes#r01)
 * 6 October: [The scope of ICT covered will remain in the note and not in the work statement.](https://www.w3.org/2022/10/06-wcag2ict-minutes#r02)
 * 6 October: [We will keep AAA in scope, keep it separate with WCAG's strong warning, and address later after A and AA are addressed.](https://www.w3.org/2022/10/06-wcag2ict-minutes#r03)
