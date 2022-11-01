@@ -1,4 +1,6 @@
-#### Success Criterion @@ x.x.x @@ : @@ Short name @@ (Level @@ x @@)
+h4{color:#ffEECC}
+
+<h4>Success Criterion @@ x.x.x @@ : @@ Short name @@ (Level @@ x @@)</h4>
 From [Success Criterion @@ x.x.x @@](@@ URL for the SC in WCAG 2.2 @@):
 
 @@ Copy in text of the SC from [WCAG 2.2](https://www.w3.org/TR/WCAG22/) along with any notes, and use markdown to format properly, as needed. @@
