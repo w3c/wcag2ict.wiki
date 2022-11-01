@@ -1,7 +1,9 @@
 #### Success Criterion @@ x.x.x @@ : @@ Short name @@ (Level @@ x @@)
 From [Success Criterion @@ x.x.x @@](@@ URL for the SC in WCAG 2.2 @@):
 
+<span style="color:#FFFFE0">
 @@ Copy in text of the SC from WCAG 2.2 along with any notes, and use markdown to format properly, as needed. @@
+</span>
 
 ##### Additional Guidance When Applying Success Criterion @@ x.x.x @@ to Non-Web Documents and Software:
 
