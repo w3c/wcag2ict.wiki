@@ -1,5 +1,3 @@
-h4{color:#ffEECC}
-
 <h4>Success Criterion @@ x.x.x @@ : @@ Short name @@ (Level @@ x @@)</h4>
 From [Success Criterion @@ x.x.x @@](@@ URL for the SC in WCAG 2.2 @@):
 
