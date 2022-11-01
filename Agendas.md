@@ -1,4 +1,5 @@
 ## 3 November Agenda
+Note: Daylight savings has not ended for USA, but has in some countries. Check against 10 AM Eastern to your location.
 * Announcements
 * Success Criterion Templates
 * Walkthrough using the template
