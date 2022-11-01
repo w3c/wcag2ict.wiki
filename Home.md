@@ -30,6 +30,7 @@ This section will be updated to contain links to in-flight drafts that have not 
 * [Mary Jo Mueller's update to David's work](https://ibm.box.com/v/WCAG2ICT-with-WCAG-2-2) - This is a Microsoft Word document from 8 October 2021. Incorporates corrections and an initial stab at WCAG 2.2 incorporation. It has not been peer reviewed, but may be helpful to get things started. Change tracking is turned on to show what updates were made.
 * [WCAG 2.1 new SC and draft content](https://github.com/w3c/wcag2ict/wiki/WCAG-2.1-new-SC-and-draft-content)
 * [WCAG 2.2 new SC and draft content](https://github.com/w3c/wcag2ict/wiki/WCAG-2.2-new-SC-and-draft-content)
+* [Gregg Vanderheiden's analysis of AAA criteria](https://ibm.box.com/v/WCAG2ICT-LevelAAA)
 
 ## WCAG2ICT Documents
 * [2013 Guidance on Applying WCAG 2.0 to Non-Web Information and Communications Technologies (WCAG2ICT)](https://www.w3.org/TR/wcag2ict/)
