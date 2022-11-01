@@ -1,3 +1,8 @@
+## 3 November Agenda
+* Announcements
+* Success Criterion Templates
+* Walkthrough using the template
+
 ## 27 October Agenda
 * Announcements
 * Questions about using GitHub to propose changes
