@@ -1,9 +1,7 @@
 #### Success Criterion @@ x.x.x @@ : @@ Short name @@ (Level @@ x @@)
 From [Success Criterion @@ x.x.x @@](@@ URL for the SC in WCAG 2.2 @@):
 
-<span style="color:#FFFFE0">
-@@ Copy in text of the SC from WCAG 2.2 along with any notes, and use markdown to format properly, as needed. @@
-</span>
+@@ Copy in text of the SC from [WCAG 2.2](https://www.w3.org/TR/WCAG22/) along with any notes, and use markdown to format properly, as needed. @@
 
 ##### Additional Guidance When Applying Success Criterion @@ x.x.x @@ to Non-Web Documents and Software:
 
@@ -19,3 +17,13 @@ With these substitutions, it would read:  @@ Omit this line if no substitutions 
 _Instructional note: If you think notes are needed for specific areas of difficulty (platform software, software with closed functionality, documents, mobile software, etc.), add them.  When multiple notes are needed, number them starting with **Note 1:** The Task Force will have a discussion for every SC for the potential to add any notes and review thoughts you have on potential notes._
 
 **Note:** @@ Whatever note is needed. Omit this line if not needed. @@
+
+***
+
+***
+
+***
+
+***
+
+***
