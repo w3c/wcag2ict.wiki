@@ -2,7 +2,7 @@ This page lists things the group needs to prepare for and work items for the wee
 
 ## Preparation for the 3 November meeting
 * Complete the [Discussions poll: Weigh in on possible new sections to add](https://github.com/w3c/wcag2ict/discussions/48)
-* Familiarize yourself with the Wiki Template for adding new success criteria to the WCAG2ICT document. This template can either be copied to a new Wiki Page, or edit the template to copy the GitHub markup into a comment in the issue. If we all want to have the template in the issue, I can boilerplate this into each issue to help things move quickly.
+* Familiarize yourself with the [Wiki Template](https://github.com/w3c/wcag2ict/wiki/Template-for-Success-Criterion-using-wiki-markdown) for adding new success criteria to the WCAG2ICT document. This template can either be copied to a new Wiki Page, or edit the template to copy the GitHub markup into a comment in the issue. If we all want to have the template in the issue, I can boilerplate this into each issue to help things move quickly.
 
 ## Preparation for 27 October meeting
 * Make sure you have the ability to create a branch/make edits in GitHub.
