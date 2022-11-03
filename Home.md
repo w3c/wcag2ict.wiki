@@ -24,6 +24,11 @@ Task Force communication should go through the WCAG2ICT list [public-wcag2ict-tf
     * [WCAG2ICT Project](https://github.com/orgs/w3c/projects/13)
 * [Task force decisions](https://github.com/w3c/wcag2ict/wiki/WCAG2ICT-Task-Force-Decisions) 
 
+### Templates for Success Criterion
+* [Wiki page template](https://github.com/w3c/wcag2ict/wiki/Template-for-Success-Criterion-using-wiki-markdown)
+* [Word document template](https://ibm.box.com/v/WCAG2ICT-SC-Template)
+* Or open a new issue and use the template provided
+
 ### Drafts for updated content
 This section will be updated to contain links to in-flight drafts that have not been incorporated into GitHub yet
 * [David MacDonald's initial work with WCAG 2.1](https://www.davidmacd.com/WCAG/wcag2ict-21-discussion.html) - This work was done around 21 Sep 2018 (from [WCAG email thread](https://lists.w3.org/Archives/Public/w3c-wai-gl/2018JulSep/0339.html)).
