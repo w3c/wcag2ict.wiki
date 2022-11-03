@@ -1,4 +1,4 @@
-<h4>Success Criterion @@ x.x.x @@ : @@ Short name @@ (Level @@ x @@)</h4>
+####Success Criterion @@ x.x.x @@ : @@ Short name @@ (Level @@ x @@)
 
 From [Success Criterion @@ x.x.x @@](@@ URL for the SC in WCAG 2.2 @@):
 
