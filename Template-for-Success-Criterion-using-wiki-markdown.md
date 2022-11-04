@@ -1,8 +1,16 @@
-#### Success Criterion @@ x.x.x @@ : @@ Short name @@ (Level @@ x @@)
+***
+_**Instructional note**: Places where the text needs to be replaced are surrounded by "@@" (two at signs) so you can easily search for and know what to change. For example, on the first line of the template:
+* where "@@ x.x.x @@" is found, replace that text with the Success Criterion number. (e.g. 1.1.1)
+* where "@@ Short name @@ is found, replace with the short name of the Success Criterion (e.g. Non-text Content)
+* Where "@@ x @@" is found, replace with the SC level. (e.g. A)
+When completed, it would read: **Success Criterion 1.1.1: Non-text Content (Level A)**
+***
+
+#### Success Criterion @@ x.x.x @@: @@ Short name @@ (Level @@ x @@)
 
 From [Success Criterion @@ x.x.x @@](@@ URL for the SC in WCAG 2.2 @@):
 
->@@ Copy in text of the SC from [WCAG 2.2](https://www.w3.org/TR/WCAG22/) along with any notes. Use [markdown](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) to format properly, as needed.  @@
+>@@ Copy in text of the SC from [WCAG 2.2](https://www.w3.org/TR/WCAG22/) along with any notes. Use [markdown](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) to format properly, as needed. @@
 
 ##### Additional Guidance When Applying Success Criterion @@ x.x.x @@ to Non-Web Documents and Software:
 
