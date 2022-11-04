@@ -3,7 +3,9 @@ _**Instructional note**: Places where the text needs to be replaced are surround
 * _where "@@ x.x.x @@" is found, replace that text with the Success Criterion number. (e.g. 1.1.1)_
 * _where "@@ Short name @@ is found, replace with the short name of the Success Criterion (e.g. Non-text Content)_
 * _where "@@ x @@" is found, replace with the SC level. (e.g. A)_
-When completed, it would read: **Success Criterion 1.1.1: Non-text Content (Level A)**
+When completed, it would read: 
+
+**Success Criterion 1.1.1: Non-text Content (Level A)**
 ***
 
 #### Success Criterion @@ x.x.x @@: @@ Short name @@ (Level @@ x @@)
