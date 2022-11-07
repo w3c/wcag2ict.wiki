@@ -1,7 +1,7 @@
 ### Guideline @@ x.x: guideline name @@
 From Guideline [@@ x.x @@](@@ URL for guideline @@):
 
-@@ Copy in text of the Guideline and format, if needed, using markdown. @@
+>@@ Copy in text of the Guideline and format, if needed, using markdown. @@
 
 #### Additional Guidance When Applying Guideline @@ x.x @@ to Non-Web Documents and Software:
 In WCAG 2.2, the Guidelines are provided for framing and understanding the success criteria under them but are not required for conformance to WCAG. Guideline @@ x.x @@ applies directly as written.
@@ -9,7 +9,7 @@ In WCAG 2.2, the Guidelines are provided for framing and understanding the succe
 Intent from [Understanding Guideline @@ x.x @@ in Understanding WCAG 2.2](@@ URL for Understanding Guideline x.x @@). 
 **_NOTE: Editors will add in code for the expandable section using content from the understanding below._**
 
-@@ Copy in text from the Understanding Guideline x.x and format using markdown, if needed. @@
+>@@ Copy in text from the Understanding Guideline x.x and format using markdown, if needed. @@
 
 ____________________________________________________________________________
 Some caveats to using GitHub wikis to be aware of:
