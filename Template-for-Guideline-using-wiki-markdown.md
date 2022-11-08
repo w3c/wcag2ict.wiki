@@ -33,4 +33,4 @@ ____________________________________________________________________________
     - providing before and after versions of changes so readers can compare the two versions.
     - Or we could simply wait until the editors have incorporated the changes into a pull request where the Task Force can review and comment.
 
-If you know of other GitHub wiki caveats or have other ideas of using the wiki and communicating comments, be ready to discuss during the 29 September meeting.
+If you know of other GitHub wiki caveats or have other ideas of using the wiki and communicating comments, add them to this list.
