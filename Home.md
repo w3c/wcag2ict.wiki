@@ -25,9 +25,11 @@ Task Force communication should go through the WCAG2ICT list [public-wcag2ict-tf
 * [Task force decisions](https://github.com/w3c/wcag2ict/wiki/WCAG2ICT-Task-Force-Decisions) 
 
 ### Templates for Success Criterion
+* [Open issue using template](https://github.com/w3c/wcag2ict/issues/new?assignees=&labels=&template=template-for-success-criterion.md&title=Success%20Criterion%20@@%20x.x.x%20@@%20:%20@@%20Short%20name%20@@%20(Level%20@@%20x%20@@))
+    * [Example using Issue template](https://github.com/w3c/wcag2ict/issues/58)
 * [Wiki page template](https://github.com/w3c/wcag2ict/wiki/Template-for-Success-Criterion-using-wiki-markdown)
 * [Word document template](https://ibm.box.com/v/WCAG2ICT-SC-Template)
-* Or open a new issue and use the template provided
+    * [Example using Word template](https://ibm.box.com/v/WCAG2ICTscExample)
 
 ### Drafts for updated content
 This section will be updated to contain links to in-flight drafts that have not been incorporated into GitHub yet
