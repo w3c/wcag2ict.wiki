@@ -10,6 +10,8 @@ Intent from [Understanding Guideline @@ x.x @@ in Understanding WCAG 2.2](@@ URL
 **_NOTE: Editors will add in code for the expandable section using content from the understanding below._**
 
 >@@ Copy in text from the Understanding Guideline x.x and format using markdown, if needed. @@
+____________________________________________________________________________
+
 
 ____________________________________________________________________________
 Some caveats to using GitHub wikis to be aware of:
