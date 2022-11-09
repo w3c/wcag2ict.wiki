@@ -1,4 +1,6 @@
 This page lists things the group needs to prepare for and work items for the week.
+## Preparation for the 10 November meeting
+* Look at the [WCAG 2.1 items list](https://github.com/orgs/w3c/projects/13/views/6) in the WCAG2ICT project. This contains issues for ushering new success criteria from WCAG 2.1 into the document. Help me spread the work by choosing a success criteria to use the template on and start working to create the proposed content using the template. For the one you choose, add yourself as the assignee. 
 
 ## Preparation for the 3 November meeting
 * Complete the [Discussions poll: Weigh in on possible new sections to add](https://github.com/w3c/wcag2ict/discussions/48)
