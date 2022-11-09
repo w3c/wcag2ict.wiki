@@ -25,7 +25,7 @@ Task Force communication should go through the WCAG2ICT list [public-wcag2ict-tf
 * [Task force decisions](https://github.com/w3c/wcag2ict/wiki/WCAG2ICT-Task-Force-Decisions) 
 
 ### Templates for Success Criterion
-* [Video on using templates](https://ibm.webex.com/ibm/ldr.php?RCID=8c1aeea69e7e4423cde07d6761bfe07c) and use password WpVibHu6
+* [Instructional video on using templates](https://ibm.webex.com/ibm/ldr.php?RCID=8c1aeea69e7e4423cde07d6761bfe07c) and use password WpVibHu6
 * [Open issue using template](https://github.com/w3c/wcag2ict/issues/new?assignees=&labels=&template=template-for-success-criterion.md&title=Success%20Criterion%20@@%20x.x.x%20@@%20:%20@@%20Short%20name%20@@%20(Level%20@@%20x%20@@))
     * [Example using Issue template](https://github.com/w3c/wcag2ict/issues/58)
 * [Wiki page template](https://github.com/w3c/wcag2ict/wiki/Template-for-Success-Criterion-using-wiki-markdown)
