@@ -1,3 +1,10 @@
+## 10 November Agenda
+* Announcements
+* Success Criterion templates
+* Markdown version of files (Michael)
+* Final Poll results & discussion
+* Project timeline and Issue sign-up
+
 ## 3 November Agenda
 Note: Daylight savings has not ended for USA, but has in some countries. Check against 10 AM Eastern to your location.
 * Announcements
