@@ -35,10 +35,10 @@ Task Force communication should go through the WCAG2ICT list [public-wcag2ict-tf
 ### Drafts for updated content
 This section will be updated to contain links to in-flight drafts that have not been incorporated into GitHub yet
 * [David MacDonald's initial work with WCAG 2.1](https://www.davidmacd.com/WCAG/wcag2ict-21-discussion.html) - This work was done around 21 Sep 2018 (from [WCAG email thread](https://lists.w3.org/Archives/Public/w3c-wai-gl/2018JulSep/0339.html)).
-* [Mary Jo Mueller's update to David's work](https://ibm.box.com/v/WCAG2ICT-with-WCAG-2-2) - This is a Microsoft Word document from 8 October 2021. Incorporates corrections and an initial stab at WCAG 2.2 incorporation. It has not been peer reviewed, but may be helpful to get things started. Change tracking is turned on to show what updates were made.
+* [Mary Jo Mueller's update to David's work (WCAG 2.1 SC only)](https://ibm.box.com/v/WCAG2ICT-UpdatedDavidProposal) - This is a Microsoft Word document from 8 October 2021. Incorporates corrections and an initial stab at WCAG 2.2 incorporation. It has not been peer reviewed, but may be helpful to get things started. Change tracking is turned on to show what updates were made.
 * [WCAG 2.1 new SC and draft content](https://github.com/w3c/wcag2ict/wiki/WCAG-2.1-new-SC-and-draft-content)
 * [WCAG 2.2 new SC and draft content](https://github.com/w3c/wcag2ict/wiki/WCAG-2.2-new-SC-and-draft-content)
-* [Gregg Vanderheiden's analysis of AAA criteria](https://ibm.box.com/v/WCAG2ICT-LevelAAA)
+* [Gregg Vanderheiden's analysis of AAA criteria](https://ibm.box.com/v/WCAG2ICT-Gregg-LevelAAA-SC)
 
 ## WCAG2ICT Documents
 * [2013 Guidance on Applying WCAG 2.0 to Non-Web Information and Communications Technologies (WCAG2ICT)](https://www.w3.org/TR/wcag2ict/)
