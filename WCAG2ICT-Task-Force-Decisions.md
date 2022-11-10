@@ -2,6 +2,9 @@ WCAG2ICT Task Force decisions on this page are recorded as indicted in the [WCAG
 
 ## 2022
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
+* 10 November: [Add a Background section to the WCAG2ICT document to explain how and where the 2013 WCAG2ICT Note has been relied upon.](https://www.w3.org/2022/11/10-wcag2ict-minutes.html#resolution01)
+* 10 November: [Add a “Comparison to the 2013 WCAG2ICT Note“ section to the WCAG2ICT Note.](https://www.w3.org/2022/11/10-wcag2ict-minutes.html#resolution02)
+* 10 November: [Do not add a Change log section to the WCAG2ICT Note.](https://www.w3.org/2022/11/10-wcag2ict-minutes.html#resolution03)
 * 27 October: [Change to WCAG 2.0 to WCAG 2.2 throughout](https://www.w3.org/2022/10/27-wcag2ict-minutes.html#r01) (the document)
 * 6 October: [Accept Patent policy section](https://www.w3.org/2022/10/06-wcag2ict-minutes#r01)
 * 6 October: [The scope of ICT covered will remain in the note and not in the work statement.](https://www.w3.org/2022/10/06-wcag2ict-minutes#r02)
