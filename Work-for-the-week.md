@@ -1,4 +1,9 @@
 This page lists things the group needs to prepare for and work items for the week.
+## Preparation for the 17 November meeting
+* Complete the survey [Initial look at proposals](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Draft-discussion/) to gather your initial thoughts on proposed content. Simply read the content and document your thoughts in the survey. This is not final material, but we want to do an initial gut-check on the content before we write notes and have a detailed review.
+* Due on Dec 1: survey [Review proposed changes to guidelines](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-guidelines/) (try to complete earlier, if possible)
+
+
 ## Preparation for the 10 November meeting
 * Look at the [WCAG 2.1 items list](https://github.com/orgs/w3c/projects/13/views/6) in the WCAG2ICT project. This contains issues for ushering new success criteria from WCAG 2.1 into the document. Help me spread the work by choosing a success criteria to use the template on and start working to create the proposed content using the template. For the one you choose, add yourself as the assignee. 
 
