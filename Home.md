@@ -3,6 +3,7 @@ Welcome to the WCAG2ICT wiki. This wiki will be used to track information regard
 * [WCAG2ICT Task Force page](https://www.w3.org/WAI/GL/task-forces/wcag2ict/)
 * [WCAG2ICT Work Statement](https://www.w3.org/WAI/GL/task-forces/wcag2ict/work-statement)
 * [WCAG2ICT participants](https://www.w3.org/groups/tf/wcag2ict/participants)
+* [WCAG2ICT surveys](https://www.w3.org/2002/09/wbs/55145/)
 
 ## Meetings
 Meetings are held weekly on Thursdays 10 AM Eastern. Please send any messages of regrets for inability to attend a meeting to the chairs, rather than the WCAG2ICT mailing list. 
