@@ -1,3 +1,10 @@
+## 17 November Agenda
+* Announcements
+* Status of Markdown version of document
+* Survey: Draft of SC 1.4.12 Text Spacing
+* Survey: Draft of SC 1.3.4 Orientation
+* Survey: Draft Background section
+
 ## 10 November Agenda
 * Announcements
 * Success Criterion templates
