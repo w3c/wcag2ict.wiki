@@ -5,8 +5,6 @@ Note: Task Force facilitators and AG WG Chair (liaison) and those who made have 
 * Bryan Trogdon
 * Devanshu Chandra
 * Chris Loiselle
-* Olivia Hogan-Stark
-* Thorsten Katzmann
 * Anastasia Lanz
 * Daniel Montalvo
 * Bruce Bailey
@@ -14,6 +12,8 @@ Note: Task Force facilitators and AG WG Chair (liaison) and those who made have 
 * Shadi Abou-Zahra
 * Fernanda Bonnin
 * Phil Day
+* Olivia Hogan-Stark
+* Thorsten Katzmann
 
 ## No scribe list
 The following are exempt from scribing:
