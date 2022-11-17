@@ -3,15 +3,15 @@ The person at the top of the list will scribe for the next teleconference. If to
 
 Note: Task Force facilitators and AG WG Chair (liaison) and those who made have requested to not scribe are exempt from scribing.
 * Bryan Trogdon
-* Devanshu Chandra
-* Chris Loiselle
 * Anastasia Lanz
 * Daniel Montalvo
-* Bruce Bailey
 * Laura Miller
 * Shadi Abou-Zahra
+* Chris Loiselle
 * Fernanda Bonnin
+* Bruce Bailey
 * Phil Day
+* Devanshu Chandra
 * Olivia Hogan-Stark
 * Thorsten Katzmann
 
