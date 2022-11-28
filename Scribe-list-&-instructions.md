@@ -14,7 +14,7 @@ Note: Task Force facilitators and AG WG Chair (liaison) and those who made have 
 * Devanshu Chandra
 * Olivia Hogan-Stark
 * Thorsten Katzmann
-* Loïc Martinez
+* Loïc Martínez Normand
 
 ## No scribe list
 The following are exempt from scribing:
