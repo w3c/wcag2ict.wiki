@@ -1,4 +1,8 @@
 This page lists things the group needs to prepare for and work items for the week.
+## Preparation for the 1 December meeting
+* Complete the survey [Review proposed changes to guidelines](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-guidelines/)
+* Complete the survey [Initial look at draft for 1.3.5 Identify Input Purpose](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Identify-input-purpose/)
+
 ## Preparation for the 17 November meeting
 * Complete the survey [Initial look at proposals](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Draft-discussion/) to gather your initial thoughts on proposed content. Simply read the content and document your thoughts in the survey. This is not final material, but we want to do an initial gut-check on the content before we write notes and have a detailed review.
 * Due on Dec 1: survey [Review proposed changes to guidelines](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-guidelines/) (try to complete earlier, if possible)
