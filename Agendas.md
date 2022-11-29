@@ -2,8 +2,8 @@
 * Announcements
 * AG WG guidance to TF on scope of changes the TF can make
 * Survey: [Draft background section](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Draft-discussion/results#xQ1)
-* Survey: Draft of 1.3.5 Identify Input Purpose
-* Survey: Draft for WCAG Guidelines changes
+* Survey: [Review proposed changes to guidelines](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-guidelines/results)
+* Survey: [Initial look at draft for 1.3.5 Identify Input Purpose](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Identify-input-purpose/results)
 
 ## 17 November Agenda
 * Announcements
