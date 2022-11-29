@@ -1,3 +1,9 @@
+## 1 December Agenda
+* Announcements
+* AG WG guidance to TF on scope of changes the TF can make
+* Survey: [Draft background section](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Draft-discussion/results#xQ1)
+* [Draft of 1.3.5 Identify Input Purpose](https://github.com/w3c/wcag2ict/issues/66)
+
 ## 17 November Agenda
 * Announcements
 * Status of Markdown version of document
