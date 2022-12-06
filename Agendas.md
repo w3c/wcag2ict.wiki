@@ -1,3 +1,8 @@
+## 8 December Agenda
+* Survey: [Initial look at draft for 1.3.5 Identify Input Purpose](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Identify-input-purpose/results)
+* If you have assigned yourself an issue, be prepared to give a brief status during the meeting and when you expect to complete the work, if you’ve got any blockers, or need any help. This will help me plan for upcoming meetings where content might be ready to send to the task force for review.
+
+
 ## 1 December Agenda
 * Announcements
 * AG WG guidance to TF on scope of changes the TF can make
