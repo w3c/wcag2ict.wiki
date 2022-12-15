@@ -3,7 +3,7 @@ This page lists things the group needs to prepare for and work items for the wee
 ## Next WCAG2ICT meeting is 5 January 2023 ##
 
 Axial Tilt:  Reason for the season! \
-Enjoy your solstice-related holiday.
+Please enjoy your solstice-related holiday!
 
 ## Preparation for the 8 December meeting
 
