@@ -1,9 +1,17 @@
 This page lists things the group needs to prepare for and work items for the week.
+
+## Next WCAG2ICT meeting is 5 January 2023 ##
+
+Axial Tilt:  Reason for the season! \
+Enjoy your solstice-related holicay.
+
 ## Preparation for the 8 December meeting
+
 * If you haven't already, complete the survey [Initial look at draft for 1.3.5 Identify Input Purpose](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Identify-input-purpose/)
 * If you have assigned yourself an issue, be prepared to give a brief status during the meeting and when you expect to complete the work, if you’ve got any blockers, or need any help. This will help me plan for upcoming meetings where content might be ready to send to the task force for review.
 
 ## Preparation for the 1 December meeting
+
 * Complete the survey [Review proposed changes to guidelines](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-guidelines/)
 * Complete the survey [Initial look at draft for 1.3.5 Identify Input Purpose](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Identify-input-purpose/)
 
@@ -11,8 +19,8 @@ This page lists things the group needs to prepare for and work items for the wee
 * Complete the survey [Initial look at proposals](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Draft-discussion/) to gather your initial thoughts on proposed content. Simply read the content and document your thoughts in the survey. This is not final material, but we want to do an initial gut-check on the content before we write notes and have a detailed review.
 * Due on Dec 1: survey [Review proposed changes to guidelines](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-guidelines/) (try to complete earlier, if possible)
 
-
 ## Preparation for the 10 November meeting
+
 * Look at the [WCAG 2.1 items list](https://github.com/orgs/w3c/projects/13/views/6) in the WCAG2ICT project. This contains issues for ushering new success criteria from WCAG 2.1 into the document. Help me spread the work by choosing a success criteria to use the template on and start working to create the proposed content using the template. For the one you choose, add yourself as the assignee. 
 
 ## Preparation for the 3 November meeting
@@ -20,12 +28,14 @@ This page lists things the group needs to prepare for and work items for the wee
 * Familiarize yourself with the [Wiki Template](https://github.com/w3c/wcag2ict/wiki/Template-for-Success-Criterion-using-wiki-markdown) for adding new success criteria to the WCAG2ICT document. This template can either be copied to a new Wiki Page, by editing the template and copying the GitHub markup content of the page. Then either paste the markup into a new WIKI page you created or into a comment in the issue you plan to work on. If we all want to have the template in the issue, I can boilerplate this into each issue to help things move more quickly.
 
 ## Preparation for 27 October meeting
+
 * Make sure you have the ability to create a branch/make edits in GitHub.
     * Go to the [GitHub WCAG2ICT repository](https://github.com/w3c/wcag2ict)
     * Open the **_main_** dropdown and check that the entry field is labeled _**Find or create a branch**_. If it isn't, send an email to Daniel Montalvo (dMontalvo@w3.org) with your GitHub ID.
     * Try the instructions (if you haven't already) by [watching and following alongside the video](https://github.com/w3c/wcag2ict/wiki/GitHub-instructions#making-changes-in-your-own-branch) for the way you'd like to work (either in GitHub web UI or using GitHub Desktop with a code editor like Visual Studio).
 
 ## Preparation for 20 October meeting
+
 Get set up to practice using GitHub.
 * Either get set up so you have the editing environment on your desktop 
     * Windows, MacOS, or Apple silicon Mac: Download & install the corresponding version of [GitHub Desktop](https://desktop.github.com/)
@@ -44,6 +54,7 @@ Intro to GitHub:
 * Think of any questions you have.  I'll go further into GitHub features if things are clear.
 
 ## Preparation for 6 October meeting
+
 Goal: Reach consensus on all sections of the work statement during the meeting. 
 NOTE: Any Scope of Work section changes agreed upon during this meeting will be added to the PR and incorporated into the document.
 * Contribute to 3 email threads regarding [Work Statement Survey Question 2: Scope of Work](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-work-statement/results#xq4). My [original note](https://lists.w3.org/Archives/Public/public-wcag2ict-tf/2022Oct/0000.html) contained all three topics which Gregg split into three discussion threads at: [public-wcag2ict-tf archives](https://lists.w3.org/Archives/Public/public-wcag2ict-tf/2022Oct/thread.html)
@@ -51,12 +62,11 @@ NOTE: Any Scope of Work section changes agreed upon during this meeting will be 
     * Definition of non-web ICT covered by the WCAG2ICT Note
     * Publish WCAG2ICT as a W3C Statement instead of a WG Note? 
 * Review updates to [Pull Request 2682](https://github.com/w3c/wcag/pull/2682/files) to address comments received on all survey questions except Question 2: Scope of Work.
-
-## Preparation for 29 September meeting (draft)
 * Review comments from the [Work Statement survey](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-work-statement/results) to prepare for discussion
 * Gather thoughts on preferred collaboration tools (e.g. W3C's typical document development in GitHub, Google Docs, Microsoft Word, GitHub wiki). Be ready to express what you are comfortable with or if you are willing to attend training on GitHub and work there using basic HTML markup. If we can converge on a tool, we will; if that's not possible, it helps the chairs understand the level of coordination that might be needed to ensure everyone has the best Task Force work environment.
 
 ## Preparation for 22 September meeting 
+
 * Link your GitHub account (from first meeting homework) to your W3C ID:
     * Go to your [W3C account](https://www.w3.org/users/myprofile)
     * Choose the Connected Accounts link
@@ -71,6 +81,7 @@ NOTE: Any Scope of Work section changes agreed upon during this meeting will be 
 * Read the [2013 Guidance on Applying WCAG 2.0 to Non-Web Information and Communications Technologies (WCAG2ICT)](https://www.w3.org/TR/wcag2ict/)
 
 ## Preparation for 8 September meeting
+
 * Complete survey: [Weeks you are available](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-weeks-available)
 * Familiarize yourself with the [WCAG2ICT wiki](https://github.com/w3c/wcag2ict/wiki), especially the following topics pertaining to meetings
     * [Learn about IRC](https://github.com/w3c/wcag2ict/wiki/IRC-information) - Including installing IRC client tooling, if desired
