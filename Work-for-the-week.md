@@ -1,6 +1,10 @@
 This page lists things the group needs to prepare for and work items for the week.
+## Preparation for the 12 January 2023 meeting
+* Be ready to give a brief status of your assigned issues (or assign yourself one and start creating a draft proposal)
+* Complete the survey [Review of SC 1.3.5 and 1.4.12 for readiness to incorporate into the editors' draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICTIdentifyInputPurpose/)
 
 ## Next WCAG2ICT meeting is 5 January 2023 ##
+NOTE: 5 January meeting was cancelled.
 
 Axial Tilt:  Reason for the season! \
 Please enjoy your solstice-related holiday!
