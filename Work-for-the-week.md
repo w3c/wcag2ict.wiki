@@ -3,7 +3,7 @@ This page lists things the group needs to prepare for and work items for the wee
 * Be ready to give a brief status of your assigned issues (or assign yourself one and start creating a draft proposal)
 * Complete the survey [Review of SC 1.3.5 and 1.4.12 for readiness to incorporate into the editors' draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICTIdentifyInputPurpose/)
 
-## 5 January 2023
+## Preparation for the 5 January 2023 meeting
 NOTE: 5 January meeting was cancelled.
 
 ## Preparation for the 8 December meeting
