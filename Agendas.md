@@ -1,4 +1,10 @@
-## 15 January Agenda
+## 19 January Agenda
+* Announcements
+* Project standup (status of your assigned issues)
+* Survey: Readiness of SC 1.4.12 proposal to incorporate into editor's draft
+* Survey: Readiness of SC 2.1.4 proposal to incorporate into editor's draft
+
+## 12 January Agenda
 * Announcements
 * Project standup (status of your assigned issues)
 * Survey: Readiness of SC 1.3.5 proposal to incorporate into editor's draft
