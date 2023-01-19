@@ -1,4 +1,9 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
+## Preparation for the 26 January 2023 meeting
+* Complete the survey [SC 2.1.4 Readiness to incorporate into the editor's draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICTCharKeyShortcuts/).
+* Complete the survey [Background section readiness to incorporate into the editor's draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICTBackground/)
+
+
 ## Preparation for the 19 January 2023 meeting
 * [WCAG2ICT project](https://github.com/orgs/w3c/projects/13): Be ready to provide brief status of your assigned issues (or assign yourself one to create a draft proposal).
 * Complete the survey (extended deadline) [Review of SC 1.3.5 and 1.4.12 for readiness to incorporate into the editors' draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICTIdentifyInputPurpose/). Focus on 1.4.12 since we covered 1.3.5 in the 12 January meeting. Notify Mary Jo if you have additional concerns for SC 1.3.5 that were not mentioned or addressed in the 12 January meeting. 
