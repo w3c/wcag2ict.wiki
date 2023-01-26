@@ -1,8 +1,10 @@
 WCAG2ICT Task Force decisions on this page are recorded as indicted in the [WCAG Decision Policy](http://www.w3.org/WAI/GL/decision-policy).
+## 2023
+* Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
+* 26 January 2023: [Incorporate the background section with the edits noted in the survey by Mary Jo and Olivia.]
 
 ## 2022
-* Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
-26 January 2023: [Incorporate the background section with the edits noted in the survey by Mary Jo and Olivia.](https://www.w3.org/2023/01/26-wcag2ict-minutes#r01)
+(https://www.w3.org/2023/01/26-wcag2ict-minutes#r01)
 * 1 December: [Incorporate the Guidelines changes as-is and open an issue on the WCAG understanding to address Gregg’s comment.](https://www.w3.org/2022/12/01-wcag2ict-minutes#r01)
 * 10 November: [Add a Background section to the WCAG2ICT document to explain how and where the 2013 WCAG2ICT Note has been relied upon.](https://www.w3.org/2022/11/10-wcag2ict-minutes.html#resolution01)
 * 10 November: [Add a “Comparison to the 2013 WCAG2ICT Note“ section to the WCAG2ICT Note.](https://www.w3.org/2022/11/10-wcag2ict-minutes.html#resolution02)
