@@ -1,4 +1,17 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
+## Preparation for the 2 February meeting
+
+
+Would love to bring the discussions on 2.1.4 Character Key Shortcuts and 1.4.12 Text Spacing to a conclusion this week with an agreement to incorporate with any agreed upon notes. If you have suggestions for modifying the proposals in the comments, please add a comment to the issue (links below) or have it ready for the discussion on Thursday.
+* **SC 2.1.4 Character Key Shortcuts**: Review the latest comments starting with [Gregg's comment on Issue 76](https://github.com/w3c/wcag2ict/issues/76#issuecomment-1405242834). In case you need to remind yourself of discussions on this SC, review the following:
+    * [Minutes from 26 January](https://www.w3.org/2023/01/26-wcag2ict-minutes#t04)
+    * [Minutes from 19 January](https://www.w3.org/2023/01/19-wcag2ict-minutes#t04)
+    * [SC 2.1.4 survey results](https://www.w3.org/2002/09/wbs/55145/WCAG2ICTCharKeyShortcuts/results)
+* **SC 1.4.12 Text Spacing**: Review [Loïc's proposal in Issue 62](https://github.com/w3c/wcag2ict/issues/62#issuecomment-1401856181). In case you need to review previous discussions see:
+    * [Minutes from 19 January](https://www.w3.org/2023/01/19-wcag2ict-minutes#t03)
+    * [SC 1.4.12 survey results](https://www.w3.org/2002/09/wbs/55145/WCAG2ICTIdentifyInputPurpose/results#xq3)
+    * Also relevant, [2013 WCAG2ICT's Guidance on 4.1.1 Parsing](https://www.w3.org/TR/wcag2ict/#ensure-compat-parses) because that SC also used the phrase, "In content implemented using markup languages."
+
 ## Preparation for the 26 January 2023 meeting
 * [WCAG2ICT project](https://github.com/orgs/w3c/projects/13): Be ready to provide brief status of your assigned issues (or assign yourself one and start on a draft proposal).
 * Complete the survey [SC 2.1.4 Readiness to incorporate into the editor's draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICTCharKeyShortcuts/).
