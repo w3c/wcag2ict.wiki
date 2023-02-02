@@ -1,6 +1,7 @@
 WCAG2ICT Task Force decisions on this page are recorded as indicted in the [WCAG Decision Policy](http://www.w3.org/WAI/GL/decision-policy).
 ## 2023
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
+* 2 February: [Incorporate SC 2.1.4 into the document with the polled changes above.](https://www.w3.org/2023/02/02-wcag2ict-minutes.html#r01). See the [2 Feb minutes](https://www.w3.org/2023/02/02-wcag2ict-minutes.html#t03) for the documentation of polled changes.
 * 26 January 2023: [Incorporate the background section with the edits noted in the survey by Mary Jo and Olivia.](https://www.w3.org/2023/01/26-wcag2ict-minutes#r01)
 
 ## 2022
