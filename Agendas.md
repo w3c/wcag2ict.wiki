@@ -1,4 +1,10 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
+## 9 February Agenda
+* Announcements
+* Project standup (status of your assigned issues)
+* Survey: Review of SC 2.5.4 readiness to incorporate into editor’s draft
+* Survey: Review of SC 1.4.11 readiness to incorporate into editor’s draft
+
 ## 2 February Agenda
 * Announcements
 * Project standup (status of your assigned issues)
