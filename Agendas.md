@@ -2,6 +2,7 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 ## 9 February Agenda
 * Announcements
 * Project standup (status of your assigned issues)
+* Discussion: Loïc's proposal for 1.4.12 Text Spacing
 * Survey: Review of SC 2.5.4 readiness to incorporate into editor’s draft
 * Survey: Review of SC 1.4.11 readiness to incorporate into editor’s draft
 
