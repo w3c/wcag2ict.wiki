@@ -1,5 +1,7 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 
+** Consider assigning yourself to issue for one of the 3 remaining unassigned WCAG 2.1 SC: [1.4.13 Content on Hover or Focus](https://github.com/w3c/wcag2ict/issues/29), [2.5.2 Pointer Cancellation](https://github.com/w3c/wcag2ict/issues/32), or [4.1.3 Status Messages](https://github.com/w3c/wcag2ict/issues/35).
+
 ## Preparation for the 9 February meeting
 * **SC 1.4.12 Text Spacing**: Review [Loïc's proposal in Issue 62](https://github.com/w3c/wcag2ict/issues/62#issuecomment-1401856181). In case you need to review previous discussions see:
     * [Minutes from 19 January](https://www.w3.org/2023/01/19-wcag2ict-minutes#t03)
