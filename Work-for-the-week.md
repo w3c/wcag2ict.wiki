@@ -1,5 +1,11 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 
+## Preparation for the 16 February meeting
+* Complete survey [Review of SC 1.4.11 readiness to incorporate into editors draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-non-text-contrast/) - deadline was extended
+* Complete survey [WCAG2ICT-Abstract and Comparison sections readiness to incorporate into editor's draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Abstract-change-log/)
+* Complete survey [WCAG2ICT-Introductory sections' readiness to incorporate into editor's draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-intro-sections/)
+* Only if you have time (not due until 23 February), complete the survey [Review of SC 2.5.3 Label in Name readiness to incorporate into editor's draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Label-in-name/)
+
 ## Preparation for the 9 February meeting
 * **Consider assigning yourself to one of the 3 remaining unassigned WCAG 2.1 SC**: [1.4.13 Content on Hover or Focus](https://github.com/w3c/wcag2ict/issues/29), [2.5.2 Pointer Cancellation](https://github.com/w3c/wcag2ict/issues/32), or [4.1.3 Status Messages](https://github.com/w3c/wcag2ict/issues/35).
 * **SC 1.4.12 Text Spacing**: Review [Loïc's proposal in Issue 62](https://github.com/w3c/wcag2ict/issues/62#issuecomment-1401856181). In case you need to review previous discussions see:
