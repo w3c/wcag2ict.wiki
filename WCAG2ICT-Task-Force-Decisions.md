@@ -1,6 +1,10 @@
 WCAG2ICT Task Force decisions on this page are recorded as indicted in the [WCAG Decision Policy](http://www.w3.org/WAI/GL/decision-policy).
 ## 2023
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
+* 16 February: [Merge the draft Abstract into the Editor’s draft with the last sentence removed.](https://www.w3.org/2023/02/16-wcag2ict-minutes.html#resolution01)
+* 16 February: [Incorporate the Comparison section as-is.](https://www.w3.org/2023/02/16-wcag2ict-minutes.html#resolution02)
+* 16 February: [use option 2 above and incorporate introduction sections into the draft](https://www.w3.org/2023/02/16-wcag2ict-minutes.html#resolution03). Option 2 was: Leave draft as proposed in the pull request and add an editor's note to the Guidance in this Document section; it will be checked again for accuracy after all SCs have been analyzed.
+* 9 February: [Incorporate SC 2.5.4 into the editor’s draft as-is](https://www.w3.org/2023/02/09-wcag2ict-minutes#r01)
 * 2 February: [Incorporate SC 2.1.4 into the document with the polled changes above](https://www.w3.org/2023/02/02-wcag2ict-minutes.html#r01). See the [2 Feb minutes](https://www.w3.org/2023/02/02-wcag2ict-minutes.html#t03) for the documentation of polled changes.
 * 26 January 2023: [Incorporate the background section with the edits noted in the survey by Mary Jo and Olivia.](https://www.w3.org/2023/01/26-wcag2ict-minutes#r01)
 
