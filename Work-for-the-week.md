@@ -1,5 +1,9 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 
+## Preparation for the 23 February meeting
+* Complete the survey [Review of SC 2.5.3 Label in Name readiness to incorporate into editor's draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Label-in-name/)
+* Read and contribute to the [discussion thread on applying 1.4.10 Reflow to non-web documents and software](https://github.com/w3c/wcag2ict/discussions/101)
+
 ## Preparation for the 16 February meeting
 * Complete survey [Review of SC 1.4.11 readiness to incorporate into editors draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-non-text-contrast/) - deadline was extended
 * Complete survey [WCAG2ICT-Abstract and Comparison sections readiness to incorporate into editor's draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Abstract-change-log/)
