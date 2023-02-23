@@ -21,12 +21,12 @@ This page contains links to and status of all of the Editor's draft sections and
 | [1.4.11 Non-Text Contrast](https://w3c.github.io/wcag2ict/#non-text-contrast)|Draft under TF revision|TF review at 2 March meeting|
 | [1.4.12 Text Spacing](https://www.w3.org/TR/WCAG22/#text-spacing)|TF surveying|TF review at 2 March meeting|
 | [1.4.13 Content on Hover or Focus](https://w3c.github.io/wcag2ict/#text-spacing)|TF surveying|TF review on 2 March|
-| [2.1.4 Character Key Shortcuts](https://w3c.github.io/wcag2ict/#character-key-shortcuts)|Ready for AG review|Survey starting 2 March|
-| [Guideline 2.5 Input Modalities](https://w3c.github.io/wcag2ict/#input-modalities)|Ready for AG review|Survey starting 2 March|
+| [2.1.4 Character Key Shortcuts](https://w3c.github.io/wcag2ict/#character-key-shortcuts)|Ready for AG review|AG Survey starting 2 March|
+| [Guideline 2.5 Input Modalities](https://w3c.github.io/wcag2ict/#input-modalities)|Ready for AG review|AG Survey starting 2 March|
 | [2.5.1 Pointer Gestures](https://w3c.github.io/wcag2ict/#pointer-gestures)|Assigned, not started|Draft targeted for TF review ???|
 | [2.5.2 Pointer Cancellation](https://w3c.github.io/wcag2ict/#pointer-cancellation)|Assigned, not started|Draft targeted for TF review ???|
 | [2.5.3 Label in Name](https://w3c.github.io/wcag2ict/#label-in-name)|Approved 23 Feb.|Incorporate into doc for AG WG review|
-| [2.5.4 Motion Actuation](https://w3c.github.io/wcag2ict/#motion-actuation)|Ready for AG review|Survey starting 2 March|
+| [2.5.4 Motion Actuation](https://w3c.github.io/wcag2ict/#motion-actuation)|Ready for AG review|AG Survey starting 2 March|
 | [4.1.3 Status Messages](https://w3c.github.io/wcag2ict/#status-messages)|Draft in development|TF review on 9 March|
 | [Comments on Definitions in the WCAG 2.2 Glossary](https://w3c.github.io/wcag2ict/#comments-on-definitions-in-the-wcag-2-2-glossary), minor edits|Ready for AG review|Review when FPWD is being approved|
 | [Glossary Items that Apply to All Technologies](https://w3c.github.io/wcag2ict/#glossary-items-that-apply-to-all-technologies) Editing/reviewing as we add SC with new terms|Unchanged so far|Reviews of new terms to occur coinciding with SCs|
