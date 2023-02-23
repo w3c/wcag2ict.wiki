@@ -25,8 +25,8 @@ This page contains links to and status of all of the Editor's draft sections and
 | [1.4.13 Content on Hover or Focus](https://w3c.github.io/wcag2ict/#text-spacing)|TF surveying|TF review on 2 March|
 | [2.1.4 Character Key Shortcuts](https://w3c.github.io/wcag2ict/#character-key-shortcuts)|Ready for AG review|Survey starting 2 March|
 | [Guideline 2.5 Input Modalities](https://w3c.github.io/wcag2ict/#input-modalities)|Ready for AG review|Survey starting 2 March|
-| [2.5.1 Pointer Gestures](https://w3c.github.io/wcag2ict/#pointer-gestures)|Assigned, not started|Draft ready for TF review ???|
-| [2.5.2 Pointer Cancellation](https://w3c.github.io/wcag2ict/#pointer-cancellation)|Assigned, not started|raft ready for TF review ???|
+| [2.5.1 Pointer Gestures](https://w3c.github.io/wcag2ict/#pointer-gestures)|Assigned, not started|Draft targeted for TF review ???|
+| [2.5.2 Pointer Cancellation](https://w3c.github.io/wcag2ict/#pointer-cancellation)|Assigned, not started|Draft targeted for TF review ???|
 | [2.5.3 Label in Name](https://w3c.github.io/wcag2ict/#label-in-name)|Approved 23 Feb.|Incorporate into doc for AG WG review|
 | [2.5.4 Motion Actuation](https://w3c.github.io/wcag2ict/#motion-actuation))|Ready for AG review|Survey starting 2 March|
 | [4.1.3 Status Messages](https://w3c.github.io/wcag2ict/#status-messages)|Draft in development|TF review on 9 March|
