@@ -36,7 +36,14 @@ This page contains links to and status of all of the Editor's draft sections and
 |[Background on Text / Command-line / Terminal Applications and Interfaces](https://w3c.github.io/wcag2ict/#background-on-text-command-line-terminal-applications-and-interfaces) and its sub-sections|Unassigned task|Need to determine if additional guidance is needed|
 |[Acknowledgements](https://w3c.github.io/wcag2ict/#acknowledgements)|Need to add list of current TF participants, AG WG participants|TF editors to develop initial content prior to FPWD release|
 
-WCAG 2.2 New/Changed criteria are listed in the following table, as we will not address them until WCAG 2.2 reaches Recommendation.
+WCAG 2.2 New/Changed criteria are listed in the following table, as we will not address them until all new WCAG 2.1 SC have been incorporated and WCAG 2.2 reaches Recommendation.
 | WCAG2ICT Document Section         | Status  | Next Goal |
 | ----------------------------------|---------|-----------|
-||||
+| [2.4.7 Focus Visible](https://w3c.github.io/wcag2ict/#focus-visible)|Unassigned|Develop draft|
+| [2.4.11 Focus Appearance](https://w3c.github.io/wcag2ict/#focus-appearance)|Unassigned|Develop draft|
+| [2.4.12 Focus Not Obscured (Minimum)](https://w3c.github.io/wcag2ict/#focus-not-obscured-minimum)|Unassigned|Develop draft|
+| [2.5.7 Dragging Movements](https://w3c.github.io/wcag2ict/#dragging-movements)|Unassigned|Develop draft|
+| [2.5.8 Target Size (Minimum)](https://w3c.github.io/wcag2ict/#target-size-minimum)|Unassigned|Develop draft|
+| [3.2.6 Consistent Help](https://w3c.github.io/wcag2ict/#consistent-help)|Unassigned|Develop draft|
+| [3.3.7 Accessible Authentication](https://w3c.github.io/wcag2ict/#accessible-authentication)|Unassigned|Develop draft|
+| [3.3.9 Redundant Entry](https://w3c.github.io/wcag2ict/#redundant-entry)|Unassigned|Develop draft|
