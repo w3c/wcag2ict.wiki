@@ -8,7 +8,7 @@ Major milestones only:
 |Updated WCAG2ICT Note|27 Feb. 2024|Planned|Addresses all issues raised in public reviews.|
 
 
-More detailed schedule:
+More detailed plan and schedule:
 
 |Milestone|Owner|Start date|End date|Status|Description|
 |---------|-----|----------|--------|------|-----------|
