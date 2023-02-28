@@ -4,8 +4,8 @@ Major milestones only:
 |Milestone|Date|Status|Description|
 |---------|----|------|-----------|
 |FPWD|6 July 2023|Planned|Contains all WCAG 2.1 Level AA criteria, definitions.|
-|2nd public draft||Planned|Contains all WCAG 2.2 Level AA criteria, definitions.|
-|Official WCAG2ICT Note||Planned|Addresses all issues raised in public reviews.|
+|2nd public draft|17 October. 2023|Planned|Contains all WCAG 2.2 Level AA criteria, definitions.|
+|Official WCAG2ICT Note|27 Feb. 2024|Planned|Addresses all issues raised in public reviews.|
 
 
 More detailed schedule:
@@ -29,10 +29,10 @@ More detailed schedule:
 |Handle FPWD comments|WCAG2ICT TF|7 August 2023|7 Sept 2023|Planned|30 days for handling public comments.|
 |4 SC in editor's draft|WCAG2ICT TF|18 May 2023|22 June 2023|Planned|TBD SC drafted|
 |AG WG review|AG WG|22 June 2023|29 June 2023|Planned|Survey discussion on 11 July. (delayed 1 week because of 4 July holiday)|
-|3 SC in editor's draft|WCAG2ICT TF|22 June 2023|27 July 2023|Final SC's completed|
+|3 SC in editor's draft|WCAG2ICT TF|22 June 2023|27 July 2023|Planned|Final SC's completed|
 |AG WG review|AG WG|27 July 2023|3 August 2023|Planned|Survey discussion on 8 August.|
 |Resolve survey comments|WCAG2ICT TF|8 Aug. 2023|24 Aug. 2023|Planned|Resolve any remaining comments on WCAG 2.2 SC|
-|Editorial cleanup|WCAG2ICT Editors|24 Aug. 2023|31 Aug. 2023|Update any sections (contributors, introduction, etc.) to be current.|
+|Editorial cleanup|WCAG2ICT Editors|24 Aug. 2023|31 Aug. 2023|Planned|Update any sections (contributors, introduction, etc.) to be current.|
 |CfC to send draft to AG WG|WCAG2ICT TF|31 Aug. 2023|7 Sept. 2023|Planned|Approve draft to ask the AG WG to publish.|
 |CfC to publish 2nd public draft|AG WG|7 Sept. 2023|5 Oct. 2023|Planned|Extra 2 weeks due to TPAC.|
 |Publication process|WCAG2ICT Facilitator, W3C staff|5 Oct. 2023|17 Oct. 2023|Planned|2 weeks for publication process|
