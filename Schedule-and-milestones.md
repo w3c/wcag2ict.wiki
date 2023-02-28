@@ -15,7 +15,7 @@ More detailed plan and schedule:
 |4 SC in editor's draft|WCAG2ICT TF|5 Jan. 2023|9 Feb. 2023|Done|1.3.4, 1.3.5, 2.1.4, 2.5.4, Guideline 2.5, Background section, 1 definition|
 |AG WG review|AG WG|2 March 2023|9 March 2023|On track|Survey discussion on 19 March 2023 (week after CSUN)|
 |4 SC in editor's draft|WCAG2ICT TF|9 Feb. 2023|9 March 2023|In progress|Done: 2.5.3, Level AAA-only terms, and Abstract. In progress: 1.4.11, 1.4.12 and 1.4.14|
-|AG WG review|AG WG|16 March 2023|23 March 2023|Planned|Survey discussion on 28 March. Will there be a delay due to CSUN?|
+|AG WG review|AG WG|16 March 2023|24 March 2023|Planned|Survey discussion on 28 March, keep open until Friday due to starting during CSUN|
 |4 SC in editor's draft|WCAG2ICT TF|9 March 2023|13 April 2023|In progress|In progress: 1.4.10 and 4.1.3. Not started: 2.5.1 and 2.5.2.|
 |AG WG review|AG WG|13 April 2023|20 April 2023|Planned|Survey discussion on 25 April.|
 |Closed products and CLI sections|WCAG2ICT TF|13 April 2023|4 May 2023|Planned|Started added bullets as we go along, will need refinement|
