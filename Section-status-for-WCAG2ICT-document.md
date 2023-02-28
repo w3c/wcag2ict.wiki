@@ -2,11 +2,11 @@ This page contains links to and status of all of the Editor's draft sections and
 
 | WCAG2ICT Document Section         | Status  | Next Goal |
 | ----------------------------------|---------|-----------|
-| [Abstract](https://w3c.github.io/wcag2ict/#abstract)|Ready for AG review|AG survey starting 2 March|
+| [Abstract](https://w3c.github.io/wcag2ict/#abstract)|Ready for AG review|AG survey starting 16 March|
 | [Status of This Document](https://w3c.github.io/wcag2ict/#sotd)|Ready for AG review|Review when FPWD is being approved|
 | [Introduction - Background](https://w3c.github.io/wcag2ict/#background)|Ready for AG review|AG survey starting 2 March|
 | [Guidance in this document](https://w3c.github.io/wcag2ict/#guidance-in-this-document)|First pass of updates done|Update and AG WG review before public draft released|
-| [Excluded from Scope](https://w3c.github.io/wcag2ict/#excluded-from-scope)|Ready for AG review|AG survey starting 2 March|
+| [Excluded from Scope](https://w3c.github.io/wcag2ict/#excluded-from-scope)|Ready for AG review|AG survey starting 16 March|
 | [Document Overview](https://w3c.github.io/wcag2ict/#document-overview)|Ready for AG review|Review delayed until includes fixed|
 | [Document Conventions](https://w3c.github.io/wcag2ict/#document-conventions)|Not ready until document formatting is known|Dependency on includes/scripting/formatting adjustments decided|
 | [Comparison with the 2013 WCAG2ICT Note](https://w3c.github.io/wcag2ict/#comparison-with-the-2013-wcag2ict-note)|Ready for AG review|Will be updated for each AG review with added content|
@@ -31,7 +31,7 @@ This page contains links to and status of all of the Editor's draft sections and
 | [Comments on Definitions in the WCAG 2.2 Glossary](https://w3c.github.io/wcag2ict/#comments-on-definitions-in-the-wcag-2-2-glossary), minor edits|Ready for AG review|Review when FPWD is being approved|
 | [Glossary Items that Apply to All Technologies](https://w3c.github.io/wcag2ict/#glossary-items-that-apply-to-all-technologies) Editing/reviewing as we add SC with new terms|Unchanged so far|Reviews of new terms to occur coinciding with SCs|
 | [Glossary Items Used only in AAA Success Criteria](https://w3c.github.io/wcag2ict/#glossary-items-used-only-in-aaa-success-criteria)|TF surveying|TF review at 2 March meeting|
-| [Glossary Items with Specific Guidance](https://w3c.github.io/wcag2ict/#glossary-items-with-specific-guidance) Editing/reviewing as we add SC with new/changed terms, so far only [keyboard shortcut](https://w3c.github.io/wcag2ict/#dfn-keyboard-shortcuts) and update to [name](https://w3c.github.io/wcag2ict/#dfn-name)| ready for AG review (only the updates)|Survey starting 2 March (only the updates)|
+| [Glossary Items with Specific Guidance](https://w3c.github.io/wcag2ict/#glossary-items-with-specific-guidance) Editing/reviewing as we add SC with new/changed terms, so far only [keyboard shortcut](https://w3c.github.io/wcag2ict/#dfn-keyboard-shortcuts) and update to [name](https://w3c.github.io/wcag2ict/#dfn-name)| ready for AG review (only the updates)|AG survey starting 2 March (only "keyboard shortcut")|
 |[Success Criteria Problematic for Closed Functionality](https://w3c.github.io/wcag2ict/#success-criteria-problematic-for-closed-functionality), adding bullets for problematic SC as we add new SC|Unassigned Task|Need to determine if additional guidance is needed beyond adding new SC|
 |[Background on Text / Command-line / Terminal Applications and Interfaces](https://w3c.github.io/wcag2ict/#background-on-text-command-line-terminal-applications-and-interfaces) and its sub-sections|Unassigned task|Need to determine if additional guidance is needed|
 |[Acknowledgements](https://w3c.github.io/wcag2ict/#acknowledgements)|Need to add list of current TF participants, AG WG participants|TF editors to develop initial content prior to FPWD release|
