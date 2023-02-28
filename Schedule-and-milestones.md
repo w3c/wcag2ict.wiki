@@ -5,7 +5,7 @@ Major milestones only:
 |---------|----|------|-----------|
 |FPWD|6 July 2023|Planned|Contains all WCAG 2.1 Level AA criteria, definitions.|
 |2nd public draft|17 October. 2023|Planned|Contains all WCAG 2.2 Level AA criteria, definitions.|
-|Official WCAG2ICT Note|27 Feb. 2024|Planned|Addresses all issues raised in public reviews.|
+|Updated WCAG2ICT Note|27 Feb. 2024|Planned|Addresses all issues raised in public reviews.|
 
 
 More detailed schedule:
