@@ -1,6 +1,8 @@
 WCAG2ICT Task Force decisions on this page are recorded as indicted in the [WCAG Decision Policy](http://www.w3.org/WAI/GL/decision-policy).
 ## 2023
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
+* 2 March: [Incorporate both the Key Terms and Level AAA-only definitions sections with the note and example changes as edited in the meeting.](https://www.w3.org/2023/03/02-wcag2ict-minutes#r01)
+* 2 March: [Merge the proposal for 1.4.13 into the editor’s draft with the edited text in Mary Jo’s comment on the issue (linked above)](https://www.w3.org/2023/03/02-wcag2ict-minutes#r02)
 * 23 February: [Incorporate SC 2.5.3 with the changes noted in the minutes: Change to note in the "name" and addition of closed functionality verbiage.](https://www.w3.org/2023/02/23-wcag2ict-minutes.html#r01)
 * 16 February: [Merge the draft Abstract into the Editor’s draft with the last sentence removed.](https://www.w3.org/2023/02/16-wcag2ict-minutes.html#resolution01)
 * 16 February: [Incorporate the Comparison section as-is.](https://www.w3.org/2023/02/16-wcag2ict-minutes.html#resolution02)
