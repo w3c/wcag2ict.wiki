@@ -15,7 +15,7 @@ This page contains links to and status of all of the Editor's draft sections and
 | [Text / Command-line / Terminal Applications and Interfaces](https://w3c.github.io/wcag2ict/#closed-functionality)|Unchanged, no need to change|Review when FPWD is being approved|
 | [Comments on Conformance](https://w3c.github.io/wcag2ict/#comments-on-conformance) minor edits|Ready for AG review|Review when FPWD is being approved|
 | [Comments by Guideline and Success Criterion](https://w3c.github.io/wcag2ict/#comments-by-guideline-and-success-criterion) minor edits| Ready for AG review|Review when FPWD is being approved|
-| [1.3.4 Orientation](https://w3c.github.io/wcag2ict/#orientation)|Ready for AG review|AG survey starting 2 March|
+| [1.3.4 Orientation](https://w3c.github.io/wcag2ict/#orientation)|AGWG Surveying|Survey due 16 March|
 | [1.3.5 Identify Input Purpose](https://w3c.github.io/wcag2ict/#identify-input-purpose)|AGWG reviewing|Survey due 16 March|
 | [1.4.10 Reflow](https://w3c.github.io/wcag2ict/#reflow)|Draft being developed/initial discussion started|Draft ready for TF Survey by 9 March|
 | [1.4.11 Non-Text Contrast](https://w3c.github.io/wcag2ict/#non-text-contrast)|TF Surveying|TF review in 9 March meeting|
