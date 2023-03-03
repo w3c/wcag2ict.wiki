@@ -3,7 +3,7 @@ From [Guideline @@ x.x @@](@@ URL for guideline @@):
 
 > @@ Copy in text of the Guideline and format, if needed, using markdown. @@
 
-#### Additional Guidance When Applying Guideline @@ x.x @@ to Non-Web Documents and Software:
+#### Guidance When Applying Guideline @@ x.x @@ to Non-Web Documents and Software:
 In WCAG 2.2, the Guidelines are provided for framing and understanding the success criteria under them but are not required for conformance to WCAG. Guideline @@ x.x @@ applies directly as written.
 
 Intent from [Understanding Guideline @@ x.x @@ in Understanding WCAG 2.2](@@ URL for Understanding Guideline x.x @@). 
