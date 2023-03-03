@@ -1,7 +1,14 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
 
+## 9 March Agenda
+* Announcements
+* Project standup (status of your assigned issues)
+* Due 8 March [WCAG2ICT-SC 1.4.12 Text Spacing readiness to incorporate into editors draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Text-Spacing-round-4/)
+* Due 8 March [WCAG2ICT-Second review of SC 1.4.11 readiness to incorporate into editors draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-non-text-contrast-round2/)
+
 ## 2 March Agenda
 * Announcements
+* Project standup (status of your assigned issues)
 * Review Survey results for SC 1.4.13 readiness to incorporate into editors draft
 * Review Survey results for Key Terms and Glossary Items Used Only in AAA Success Criteria sections
 * Continue previous discussion on applying 1.4.10 Reflow to non-web documents and software
