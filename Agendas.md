@@ -3,8 +3,8 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 ## 9 March Agenda
 * Announcements
 * Project standup (status of your assigned issues)
-* Due 8 March [WCAG2ICT-SC 1.4.12 Text Spacing readiness to incorporate into editors draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Text-Spacing-round-4/)
-* Due 8 March [WCAG2ICT-Second review of SC 1.4.11 readiness to incorporate into editors draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-non-text-contrast-round2/)
+* SC 1.4.12 Text Spacing readiness to incorporate into editors draft
+* SC 1.4.11 Non-text Contrast readiness to incorporate into editors draft
 
 ## 2 March Agenda
 * Announcements
