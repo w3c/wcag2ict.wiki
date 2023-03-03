@@ -20,7 +20,7 @@ This page contains links to and status of all of the Editor's draft sections and
 | [1.4.10 Reflow](https://w3c.github.io/wcag2ict/#reflow)|Draft being developed/initial discussion started|Draft ready for TF Survey by 9 March|
 | [1.4.11 Non-Text Contrast](https://w3c.github.io/wcag2ict/#non-text-contrast)|TF Surveying|TF review in 9 March meeting|
 | [1.4.12 Text Spacing](https://www.w3.org/TR/WCAG22/#text-spacing)|TF Surveying|TF review in 9 March meeting|
-| [1.4.13 Content on Hover or Focus](https://w3c.github.io/wcag2ict/#text-spacing)|TF Approved|Approved at 2 March meeting, PR created and ready to merge|
+| [1.4.13 Content on Hover or Focus](https://w3c.github.io/wcag2ict/#text-spacing)|TF Approved|Approved at 2 March meeting, editors will create PR to merge|
 | [2.1.4 Character Key Shortcuts](https://w3c.github.io/wcag2ict/#character-key-shortcuts)|AG Surveying|Survey due 16 March|
 | [Guideline 2.5 Input Modalities](https://w3c.github.io/wcag2ict/#input-modalities)|AG Surveying|Survey due 16 March|
 | [2.5.1 Pointer Gestures](https://w3c.github.io/wcag2ict/#pointer-gestures)|Assigned, not started|Draft targeted for TF review ???|
