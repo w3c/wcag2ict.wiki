@@ -3,7 +3,7 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 ## Preparation for the 9 March meeting
 * Due 8 March [WCAG2ICT-SC 1.4.12 Text Spacing readiness to incorporate into editors draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Text-Spacing-round-4/)
 * Due 8 March [WCAG2ICT-Second review of SC 1.4.11 readiness to incorporate into editors draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-non-text-contrast-round2/)
-* Due 16 March - AG WG's survey to review our work [WCAG2ICT-First content review](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-First-AGWG-review-4-sc/). Our Task Force participants are al AG WG members and are encouraged to complete the survey.
+* Due 16 March - AG WG's survey to review our work [WCAG2ICT-First content review](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-First-AGWG-review-4-sc/). Our Task Force participants are all AG WG members and are encouraged to complete the survey.
 
 ## Preparation for the 2 March meeting
 * Complete the survey [Review of 1.4.13 readiness to incorporate into editor's draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Content-on-hover-or-focus/)
