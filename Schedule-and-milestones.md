@@ -18,7 +18,7 @@ More detailed plan and schedule:
 |AG WG review|AG WG|16 March 2023|24 March 2023|Planned|Survey discussion on 28 March, keep open until Friday due to starting during CSUN|
 |4 SC in editor's draft|WCAG2ICT TF|9 March 2023|13 April 2023|In progress|In progress: 1.4.10, 2.5.1, 2.5.2, and 4.1.3.|
 |AG WG review|AG WG|13 April 2023|20 April 2023|Planned|Survey discussion on 25 April.|
-|Closed products and CLI sections|WCAG2ICT TF|13 April 2023|4 May 2023|Planned|Started added bullets as we go along, will need refinement|
+|Closed products and CLI sections|WCAG2ICT TF|13 April 2023|4 May 2023|Planned|Started adding bullets as we go along, will need refinement|
 |Updates to: Comparison, intro, contributors|WCAG2ICT TF|4 May 2023|11 May 2023|Planned|Initial changes done in Feb., needs a 2nd pass|
 |TF CfC for wide review|WCAG2ICT TF|11 May 2023|18 May 2023|Planned|Send to AG WG for approval to publish draft for wide review|
 |AG WG review|AG WG|18 May 2023|25 May 2023|Planned|Survey discussion on 30 May.|
