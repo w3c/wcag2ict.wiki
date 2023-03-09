@@ -1,7 +1,7 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 
 ## Preparation for the 16 March meeting (and a bit beyond)
-* Let Mary Jo know via email if you want your assigned SC discussed as a group. This meeting will be more of an informal working session.
+* Let Mary Jo know via email if you want your assigned SC discussed as a group at the 16 March meeting. We'll be having an informal working session since many will be participating at CSUN or AxeCon.
 * Due 16 March - Accessibility Guidelines Working Group's survey [WCAG2ICT-First content review](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-First-AGWG-review-4-sc/). Our Task Force participants are all AG WG members and are encouraged to complete the survey, respond to other's comments in the survey. Results will be discussed in the 21 March AG WG meeting. 
 * **Deadline extended** Due Tuesday 21 March [WCAG2ICT-Second review of SC 1.4.11 readiness to incorporate into editors draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-non-text-contrast-round2/)
 
