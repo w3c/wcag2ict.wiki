@@ -1,5 +1,10 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
 
+## 16 March Agenda
+Guidance development working session today on the following:
+* 4.1.3 Status Messages - discuss and develop guidance
+* Any other sc that come up.
+
 ## 9 March Agenda
 * Announcements
 * Project standup (status of your assigned issues)
