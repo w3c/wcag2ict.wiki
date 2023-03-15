@@ -2,7 +2,8 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 
 ## Preparation for the 16 March meeting (and a bit beyond)
 * Let Mary Jo know via email if you want your assigned SC discussed as a group at the 16 March meeting. We'll be having an informal working session since many will be participating at CSUN or AxeCon.
-* Read [WCAG2ICT Project: Add 4.1.3 Status Messages#35](https://github.com/w3c/wcag2ict/issues/35) and the thread of discussion in that issue
+* Read [Add 4.1.3 Status Messages (Issue 35)](https://github.com/w3c/wcag2ict/issues/35) and the thread of discussion in that issue
+* Read [Add 2.5.2 Pointer Cancellation (Issue 32)](https://github.com/w3c/wcag2ict/issues/32)
 
 Upcoming deadlines for surveys:
 * Due 16 March - Accessibility Guidelines Working Group's survey [WCAG2ICT-First content review](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-First-AGWG-review-4-sc/). Our Task Force participants are all AG WG members and are encouraged to complete the survey, respond to other's comments in the survey. Results will be discussed in the 21 March AG WG meeting. 
@@ -11,6 +12,7 @@ Upcoming deadlines for surveys:
 ## Preparation for the 9 March meeting
 * Due 8 March [WCAG2ICT-SC 1.4.12 Text Spacing readiness to incorporate into editors draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Text-Spacing-round-4/)
 * Due 8 March [WCAG2ICT-Second review of SC 1.4.11 readiness to incorporate into editors draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-non-text-contrast-round2/)
+
 * Due 16 March - AG WG's survey to review our work [WCAG2ICT-First content review](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-First-AGWG-review-4-sc/). Our Task Force participants are all AG WG members and are encouraged to complete the survey.
 
 ## Preparation for the 2 March meeting
