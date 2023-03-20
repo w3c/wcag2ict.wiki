@@ -3,9 +3,9 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 ## 23 March Agenda
 * Announcements
 * Project standup (status of your assigned issues)
-* Review of SC 1.4.11 readiness to incorporate into editors draft
+* Review of SC 1.4.11 Non-text Contrast readiness to incorporate into editors draft
 * Review of SC 1.4.12 Text Spacing readiness to incorporate into editors draft
-* Review of SC 4.1.3 readiness to incorporate into editors draft
+* Review of SC 4.1.3 Status Messages readiness to incorporate into editors draft
 
 ## 16 March Agenda
 Guidance development working session today on the following:
