@@ -85,7 +85,9 @@ Here's some common scribe commands for you to use.
 ### Ending a meeting
 To end the meeting, use the following commands.
 
-1. rrsagent, make minutes **NOTE** Be sure this command completes correctly and RRSagent responds with the link to the minutes before dismissing zakim.
+1. rrsagent, make minutes 
+
+    **NOTE:** Be sure this command completes correctly and RRSagent responds with the link to the minutes before dismissing zakim.
 1. zakim, bye
 
 <p>Then send the generated link to the minutes to the group public list: <strong>public-wcag2ict-tf@w3.org</strong></p>
