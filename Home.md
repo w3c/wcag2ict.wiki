@@ -1,4 +1,5 @@
 # WCAG2ICT Logistics & Important Links
+#### $\textcolor{magenta}{\textsf{Colors work}}$ 
 Welcome to the WCAG2ICT wiki. This wiki will be used to track information regarding task force meetings, work, and scheduling. To learn more general information about this task force, go to the: 
 * [WCAG2ICT Task Force page](https://www.w3.org/WAI/GL/task-forces/wcag2ict/)
 * [WCAG2ICT Work Statement](https://www.w3.org/WAI/GL/task-forces/wcag2ict/work-statement)
