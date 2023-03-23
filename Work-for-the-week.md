@@ -1,9 +1,14 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 
 ## Preparation for the 23 March meeting
-* Due Tuesday 21 March [WCAG2ICT-Second review of SC 1.4.11 readiness to incorporate into editors draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-non-text-contrast-round2/)
-* Due 22 March [WCAG2ICT-Review of SC 1.4.12 Text Spacing](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Text-Spacing-round4/)
-* Due 22 March [WCAG2ICT-Review of SC 4.1.3 readiness to incorporate into editors draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Status-Messages)
+* Due 29 March (Deadline extended) [Review of SC 1.4.12 Text Spacing](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Text-Spacing-round4/)
+* Due 29 March (Deadline extended) [Review of SC 4.1.3 Status Messages readiness to incorporate into editor's draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Status-Messages)
+* Due 29 March [Review of 2.5.2 Pointer Cancellation readiness to incorporate into editor's draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT/)
+
+## Preparation for the 23 March meeting
+* Due Tuesday 21 March [Second review of SC 1.4.11 readiness to incorporate into editors draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-non-text-contrast-round2/)
+* Due 22 March [Review of SC 1.4.12 Text Spacing](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Text-Spacing-round4/)
+* Due 22 March [Review of SC 4.1.3 readiness to incorporate into editors draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Status-Messages)
 
 ## Preparation for the 16 March meeting (and a bit beyond)
 * Let Mary Jo know via email if you want your assigned SC discussed as a group at the 16 March meeting. We'll be having an informal working session since many will be participating at CSUN or AxeCon.
