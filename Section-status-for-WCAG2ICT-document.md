@@ -18,7 +18,7 @@ This page contains links to and status of all of the Editor's draft sections and
 | [1.3.4 Orientation](https://w3c.github.io/wcag2ict/#orientation)|AGWG Approved|Approved on 21 March|
 | [1.3.5 Identify Input Purpose](https://w3c.github.io/wcag2ict/#identify-input-purpose)|AGWG reviewing|Survey due 16 March|
 | [1.4.10 Reflow](https://w3c.github.io/wcag2ict/#reflow)|Draft being developed/initial discussion started|Draft ready for TF Survey by 27 March|
-| [1.4.11 Non-Text Contrast](https://w3c.github.io/wcag2ict/#non-text-contrast)|TF Surveying|TF 3rd review in 30 March meeting|
+| [1.4.11 Non-Text Contrast](https://w3c.github.io/wcag2ict/#non-text-contrast)|TF Surveying|TF 3rd review on 30 March|
 | [1.4.12 Text Spacing](https://www.w3.org/TR/WCAG22/#text-spacing)|TF Surveying|TF review again on 30 March|
 | [1.4.13 Content on Hover or Focus](https://w3c.github.io/wcag2ict/#text-spacing)|Ready for AG review|Review in next AG WG survey|
 | [2.1.4 Character Key Shortcuts](https://w3c.github.io/wcag2ict/#character-key-shortcuts)|AG Approved|Approved on 21 March|
