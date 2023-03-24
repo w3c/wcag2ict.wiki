@@ -4,7 +4,7 @@ This page contains links to and status of all of the Editor's draft sections and
 | ----------------------------------|---------|-----------|
 | [Abstract](https://w3c.github.io/wcag2ict/#abstract)|Ready for AG review|AG survey starting 30 March|
 | [Status of This Document](https://w3c.github.io/wcag2ict/#sotd)|Ready for AG review|Review when FPWD is being approved|
-| [Introduction - Background](https://w3c.github.io/wcag2ict/#background)|AGWG Surveying|Approved 21 March|
+| [Introduction - Background](https://w3c.github.io/wcag2ict/#background)|Done|AG approved 21 March|
 | [Guidance in this document](https://w3c.github.io/wcag2ict/#guidance-in-this-document)|First pass of updates done|Update and AG WG review before public draft released|
 | [Excluded from Scope](https://w3c.github.io/wcag2ict/#excluded-from-scope)|Ready for AG review|AG survey starting 30 March|
 | [Document Overview](https://w3c.github.io/wcag2ict/#document-overview)|Ready for AG review|Review delayed until includes fixed|
