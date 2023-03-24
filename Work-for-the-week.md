@@ -1,9 +1,10 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 
-## Preparation for the 23 March meeting
+## Preparation for the 30 March meeting
 * Due 29 March (Deadline extended) [Review of SC 1.4.12 Text Spacing](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Text-Spacing-round4/)
 * Due 29 March (Deadline extended) [Review of SC 4.1.3 Status Messages readiness to incorporate into editor's draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Status-Messages)
 * Due 29 March [Review of 2.5.2 Pointer Cancellation readiness to incorporate into editor's draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT/)
+* Due 29 March [Options for closed functionality bullets for SC 1.4.11 Non-text Contrast](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-non-text-contrast-round3/)
 
 ## Preparation for the 23 March meeting
 * Due Tuesday 21 March [Second review of SC 1.4.11 readiness to incorporate into editors draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-non-text-contrast-round2/)
