@@ -13,8 +13,8 @@ More detailed plan and schedule:
 |Milestone|Owner|Start date|End date|Status|Description|
 |---------|-----|----------|--------|------|-----------|
 |4 SC in editor's draft|WCAG2ICT TF|5 Jan. 2023|9 Feb. 2023|Done|1.3.4, 1.3.5, 2.1.4, 2.5.4, Guideline 2.5, Background section, 1 definition|
-|AG WG review|AG WG|2 March 2023|16 March 2023|On track|Survey discussion on 21 March 2023 (week after CSUN)|
-|4 SC in editor's draft|WCAG2ICT TF|9 Feb. 2023|9 March 2023|In progress|Done: 1.4.13 and 2.5.3, Level AAA-only terms, and Abstract. In progress: 1.4.11 and 1.4.12|
+|AG WG review|AG WG|2 March 2023|16 March 2023|Done|All content approved, with proposed changes to address comments on 21 March 2023|
+|4 SC in editor's draft|WCAG2ICT TF|9 Feb. 2023|9 March 2023|In progress|Done: 1.4.13 and 2.5.3, Level AAA-only terms, and Abstract. In progress: 1.4.11 and 1.4.12. As of 23 March, TF tweaking & re-reviewing guidance, next discussion on 30 March|
 |AG WG review|AG WG|16 March 2023|24 March 2023|Planned|Survey discussion on 28 March, keep open until Friday due to starting during CSUN|
 |4 SC in editor's draft|WCAG2ICT TF|9 March 2023|13 April 2023|In progress|In progress: 1.4.10, 2.5.1, 2.5.2, and 4.1.3.|
 |AG WG review|AG WG|13 April 2023|20 April 2023|Planned|Survey discussion on 25 April.|
