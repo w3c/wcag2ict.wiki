@@ -4,7 +4,7 @@ This page contains links to and status of all of the Editor's draft sections and
 | ----------------------------------|---------|-----------|
 | [Abstract](https://w3c.github.io/wcag2ict/#abstract)|Ready for AG review|Review in next AG survey|
 | [Status of This Document](https://w3c.github.io/wcag2ict/#sotd)|Ready for AG review|Review when FPWD is being approved|
-| [Introduction - Background](https://w3c.github.io/wcag2ict/#background)|Done|AG approved 21 March|
+| [Introduction - Background](https://w3c.github.io/wcag2ict/#background)|**Done**|**AG approved 21 March**|
 | [Guidance in this document](https://w3c.github.io/wcag2ict/#guidance-in-this-document)|First pass of updates done|Update and AG WG review before public draft released|
 | [Excluded from Scope](https://w3c.github.io/wcag2ict/#excluded-from-scope)|Ready for AG review|Review in next AG survey|
 | [Document Overview](https://w3c.github.io/wcag2ict/#document-overview)|Ready for AG review|Review delayed until includes fixed|
@@ -15,18 +15,18 @@ This page contains links to and status of all of the Editor's draft sections and
 | [Text / Command-line / Terminal Applications and Interfaces](https://w3c.github.io/wcag2ict/#closed-functionality)|Unchanged, no need to change|Review when associated appendix is ready|
 | [Comments on Conformance](https://w3c.github.io/wcag2ict/#comments-on-conformance) minor edits|Ready for AG review|Review when FPWD is being approved|
 | [Comments by Guideline and Success Criterion](https://w3c.github.io/wcag2ict/#comments-by-guideline-and-success-criterion) minor edits| Ready for AG review|Review when FPWD is being approved|
-| [1.3.4 Orientation](https://w3c.github.io/wcag2ict/#orientation)|Done|AG approved on 21 March|
-| [1.3.5 Identify Input Purpose](https://w3c.github.io/wcag2ict/#identify-input-purpose)|Done|AG approved on 21 March|
+| [1.3.4 Orientation](https://w3c.github.io/wcag2ict/#orientation)|**Done**|**AG approved on 21 March**|
+| [1.3.5 Identify Input Purpose](https://w3c.github.io/wcag2ict/#identify-input-purpose)|**Done**|**AG approved on 21 March**|
 | [1.4.10 Reflow](https://w3c.github.io/wcag2ict/#reflow)|Draft being developed/initial discussion started|Draft ready for TF Survey by 27 March|
 | [1.4.11 Non-Text Contrast](https://w3c.github.io/wcag2ict/#non-text-contrast)|TF Surveying|TF 3rd review on 30 March|
 | [1.4.12 Text Spacing](https://www.w3.org/TR/WCAG22/#text-spacing)|TF Surveying|TF review again on 30 March|
 | [1.4.13 Content on Hover or Focus](https://w3c.github.io/wcag2ict/#text-spacing)|Ready for AG review|Review in next AG WG survey|
-| [2.1.4 Character Key Shortcuts](https://w3c.github.io/wcag2ict/#character-key-shortcuts)|Done|AG approved on 21 March|
-| [Guideline 2.5 Input Modalities](https://w3c.github.io/wcag2ict/#input-modalities)|Done|AG approved on 21 March|
+| [2.1.4 Character Key Shortcuts](https://w3c.github.io/wcag2ict/#character-key-shortcuts)|**Done**|**AG approved on 21 March**|
+| [Guideline 2.5 Input Modalities](https://w3c.github.io/wcag2ict/#input-modalities)|**Done**|**AG approved on 21 March**|
 | [2.5.1 Pointer Gestures](https://w3c.github.io/wcag2ict/#pointer-gestures)|Assigned, not started|Draft targeted for TF review ???|
 | [2.5.2 Pointer Cancellation](https://w3c.github.io/wcag2ict/#pointer-cancellation)|TF Surveying|TF review on 30 March|
 | [2.5.3 Label in Name](https://w3c.github.io/wcag2ict/#label-in-name)|Ready for AG review|AG WG review in next content survey|
-| [2.5.4 Motion Actuation](https://w3c.github.io/wcag2ict/#motion-actuation)|Done|AG approved on 21 March|
+| [2.5.4 Motion Actuation](https://w3c.github.io/wcag2ict/#motion-actuation)|**Done**|**AG approved on 21 March**|
 | [4.1.3 Status Messages](https://w3c.github.io/wcag2ict/#status-messages)|TF Surveying|TF review on 30 March|
 | [Comments on Definitions in the WCAG 2.2 Glossary](https://w3c.github.io/wcag2ict/#comments-on-definitions-in-the-wcag-2-2-glossary), minor edits|Ready for AG review|Review when FPWD is being approved|
 | [Glossary Items that Apply to All Technologies](https://w3c.github.io/wcag2ict/#glossary-items-that-apply-to-all-technologies) Editing/reviewing as we add SC with new terms|Unchanged so far|Reviews of new terms to occur coinciding with SCs|
