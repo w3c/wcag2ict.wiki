@@ -5,6 +5,9 @@ Surveys due by Midnight Eastern on 5 April:
 * [SC 1.4.11 Non-text Contrast - closed functionality software guidance](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-non-text-contrast-closedproduct/)
 * [SC 1.4.10 Reflow - readiness to incorporate into editor's draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Reflow)
 
+AG WG is also reviewing WCAG2ICT criteria in a survey that our TF can also answer:
+* [WCAG2ICT - Second content review](https://www.w3.org/2002/09/wbs/35422/WCAG2ICT-second-content-review-by-AGWG/)
+
 ## Preparation for the 30 March meeting
 * Due 29 March (Deadline extended) [Review of SC 1.4.12 Text Spacing](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Text-Spacing-round4/)
 * Due 29 March (Deadline extended) [Review of SC 4.1.3 Status Messages readiness to incorporate into editor's draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Status-Messages)
