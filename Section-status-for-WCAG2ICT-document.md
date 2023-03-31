@@ -17,8 +17,8 @@ This page contains links to and status of all of the Editor's draft sections and
 | [Comments by Guideline and Success Criterion](https://w3c.github.io/wcag2ict/#comments-by-guideline-and-success-criterion) minor edits| Ready for AG review|Review when FPWD is being approved|
 | [1.3.4 Orientation](https://w3c.github.io/wcag2ict/#orientation)|**Done**|**AG approved on 21 March**|
 | [1.3.5 Identify Input Purpose](https://w3c.github.io/wcag2ict/#identify-input-purpose)|**Done**|**AG approved on 21 March**|
-| [1.4.10 Reflow](https://w3c.github.io/wcag2ict/#reflow)|Draft being developed/initial discussion started|Draft ready for TF Survey by 27 March|
-| [1.4.11 Non-Text Contrast](https://w3c.github.io/wcag2ict/#non-text-contrast)|TF Surveying|TF 3rd review on 30 March|
+| [1.4.10 Reflow](https://w3c.github.io/wcag2ict/#reflow)|TF Surveying|Discuss survey results on 6 April|
+| [1.4.11 Non-Text Contrast](https://w3c.github.io/wcag2ict/#non-text-contrast)|TF Surveying|TF 4th review on 6 April|
 | [1.4.12 Text Spacing](https://www.w3.org/TR/WCAG22/#text-spacing)|AG Surveying|Discuss survey results on 11 April|
 | [1.4.13 Content on Hover or Focus](https://w3c.github.io/wcag2ict/#text-spacing)|AG Surveying|Discuss survey results on 11 April|
 | [2.1.4 Character Key Shortcuts](https://w3c.github.io/wcag2ict/#character-key-shortcuts)|**Done**|**AG approved on 21 March**|
