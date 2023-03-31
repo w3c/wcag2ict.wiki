@@ -12,22 +12,22 @@ This page contains links to and status of all of the Editor's draft sections and
 | [Comparison with the 2013 WCAG2ICT Note](https://w3c.github.io/wcag2ict/#comparison-with-the-2013-wcag2ict-note)|Ready for AG review|Will be updated for each AG review with added content|
 | [Key Terms and sub-sections](https://w3c.github.io/wcag2ict/#key-terms) minor edits, links fixed|TF approved| TF approved on 2 March|
 | [Closed Functionality](https://w3c.github.io/wcag2ict/#closed-functionality) minor edits|Ready for AG review|Review with Closed Functionality appendix, when ready|
-| [Text / Command-line / Terminal Applications and Interfaces](https://w3c.github.io/wcag2ict/#closed-functionality)|Unchanged, no need to change|Review when associated appendix is ready|
+| [Text / Command-line / Terminal Applications and Interfaces](https://w3c.github.io/wcag2ict/#closed-functionality)|May need to change|Review when working on associated appendix section|
 | [Comments on Conformance](https://w3c.github.io/wcag2ict/#comments-on-conformance) minor edits|Ready for AG review|Review when FPWD is being approved|
 | [Comments by Guideline and Success Criterion](https://w3c.github.io/wcag2ict/#comments-by-guideline-and-success-criterion) minor edits| Ready for AG review|Review when FPWD is being approved|
 | [1.3.4 Orientation](https://w3c.github.io/wcag2ict/#orientation)|**Done**|**AG approved on 21 March**|
 | [1.3.5 Identify Input Purpose](https://w3c.github.io/wcag2ict/#identify-input-purpose)|**Done**|**AG approved on 21 March**|
 | [1.4.10 Reflow](https://w3c.github.io/wcag2ict/#reflow)|Draft being developed/initial discussion started|Draft ready for TF Survey by 27 March|
 | [1.4.11 Non-Text Contrast](https://w3c.github.io/wcag2ict/#non-text-contrast)|TF Surveying|TF 3rd review on 30 March|
-| [1.4.12 Text Spacing](https://www.w3.org/TR/WCAG22/#text-spacing)|TF Surveying|TF review again on 30 March|
-| [1.4.13 Content on Hover or Focus](https://w3c.github.io/wcag2ict/#text-spacing)|Ready for AG review|Review in next AG WG survey|
+| [1.4.12 Text Spacing](https://www.w3.org/TR/WCAG22/#text-spacing)|AG Surveying|Discuss survey results on 11 April|
+| [1.4.13 Content on Hover or Focus](https://w3c.github.io/wcag2ict/#text-spacing)|AG Surveying|Discuss survey results on 11 April|
 | [2.1.4 Character Key Shortcuts](https://w3c.github.io/wcag2ict/#character-key-shortcuts)|**Done**|**AG approved on 21 March**|
 | [Guideline 2.5 Input Modalities](https://w3c.github.io/wcag2ict/#input-modalities)|**Done**|**AG approved on 21 March**|
 | [2.5.1 Pointer Gestures](https://w3c.github.io/wcag2ict/#pointer-gestures)|Assigned, not started|Draft targeted for TF review ???|
-| [2.5.2 Pointer Cancellation](https://w3c.github.io/wcag2ict/#pointer-cancellation)|TF Surveying|TF review on 30 March|
-| [2.5.3 Label in Name](https://w3c.github.io/wcag2ict/#label-in-name)|Ready for AG review|AG WG review in next content survey|
+| [2.5.2 Pointer Cancellation](https://w3c.github.io/wcag2ict/#pointer-cancellation)|AG Surveying|Discuss survey results on 11 April|
+| [2.5.3 Label in Name](https://w3c.github.io/wcag2ict/#label-in-name)|AG Surveying|Discuss survey results on 11 April|
 | [2.5.4 Motion Actuation](https://w3c.github.io/wcag2ict/#motion-actuation)|**Done**|**AG approved on 21 March**|
-| [4.1.3 Status Messages](https://w3c.github.io/wcag2ict/#status-messages)|TF Surveying|TF review on 30 March|
+| [4.1.3 Status Messages](https://w3c.github.io/wcag2ict/#status-messages)|Ready for AG Review|TF Approved on 30 March|
 | [Comments on Definitions in the WCAG 2.2 Glossary](https://w3c.github.io/wcag2ict/#comments-on-definitions-in-the-wcag-2-2-glossary), minor edits|Ready for AG review|Review when FPWD is being approved|
 | [Glossary Items that Apply to All Technologies](https://w3c.github.io/wcag2ict/#glossary-items-that-apply-to-all-technologies) Editing/reviewing as we add SC with new terms|Unchanged so far|Reviews of new terms to occur coinciding with SCs|
 | [Glossary Items Used only in AAA Success Criteria](https://w3c.github.io/wcag2ict/#glossary-items-used-only-in-aaa-success-criteria)|TF surveying|Approved at 2 March meeting, ready to merge|
