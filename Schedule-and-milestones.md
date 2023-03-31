@@ -14,9 +14,9 @@ More detailed plan and schedule:
 |---------|-----|----------|--------|------|-----------|
 |4 SC in editor's draft|WCAG2ICT TF|5 Jan. 2023|9 Feb. 2023|**Done**|1.3.4, 1.3.5, 2.1.4, 2.5.4, Guideline 2.5, Background section, 1 definition|
 |AG WG review|AG WG|2 March 2023|16 March 2023|**Done**|All content approved, with proposed changes to address comments on 21 March 2023|
-|4 SC in editor's draft|WCAG2ICT TF|9 Feb. 2023|30 March 2023|**Done**|1.4.12, 1.4.13, 2.5.2 and 2.5.3.|
+|4 SC in editor's draft|WCAG2ICT TF|9 Feb. 2023|30 March 2023|**Done**|1.4.12, 1.4.13, 2.5.2 and 2.5.3, Level AAA-only terms, and Abstract.|
 |AG WG review|AG WG|31 March 2023|6 April 2023|In progress|Survey discussion by AG WG on 11 April.|
-|4 SC in editor's draft|WCAG2ICT TF|9 March 2023|13 April 2023|In progress|Done: 4.1.3. In progress: 1.4.10, 1.4.11, and 2.5.1, Level AAA-only terms, and Abstract.|
+|4 SC in editor's draft|WCAG2ICT TF|9 March 2023|13 April 2023|In progress|Done: 4.1.3. In progress: 1.4.10, 1.4.11, and 2.5.1.|
 |AG WG review|AG WG|13 April 2023|20 April 2023|Planned|Survey discussion on 25 April.|
 |Closed products and CLI sections|WCAG2ICT TF|13 April 2023|4 May 2023|Planned|Started adding bullets as we go along, will need refinement|
 |Update to Text / Command-line / Terminal Applications and Interfaces sections|Expert volunteers, WCAG2ICT TF|20 March 2023|15 June 2023|Planned|Gathered experts, will begin regular cadence of calls or correspondence after CSUN|
