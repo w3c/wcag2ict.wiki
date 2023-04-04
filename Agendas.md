@@ -3,8 +3,8 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 ## 6 April Agenda
 * Announcements
 * Project standup (status of your assigned issues)
-* Survey - [SC 1.4.11 Non-text Contrast - closed functionality software guidance](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-non-text-contrast-closedproduct/)
-* Survey - [SC 1.4.10 Reflow - readiness to incorporate into editor's draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Reflow)
+* Survey - SC 1.4.11 Non-text Contrast - closed functionality software guidance
+* Survey - SC 1.4.10 Reflow - readiness to incorporate into editor's draft
 
 ## 30 March Agenda
 * Announcements
