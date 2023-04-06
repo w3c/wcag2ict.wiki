@@ -2,7 +2,7 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 
 ## Preparation for the 6 April meeting
 Surveys due by Midnight Eastern on 12 April:
-* Deadline extended [SC 1.4.10 Reflow - readiness to incorporate into editor's draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Reflow)
+* [SC 1.4.10 Reflow - readiness to incorporate into editor's draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Reflow)
 
 ## Preparation for the 6 April meeting
 Surveys due by Midnight Eastern on 5 April:
