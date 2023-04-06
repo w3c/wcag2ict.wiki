@@ -1,4 +1,4 @@
-This page will be to capture specific thoughts, discussions, and notes on testing or implementation of WCAG criteria that are beyond the scope of the WCAG2ICT Note document. These do not necessarily represent a consensus viewpoint of the TF.
+This page is to capture specific thoughts, discussions, and notes on testing or implementation of WCAG criteria that are beyond the scope of the WCAG2ICT Note document. These do not necessarily represent a consensus viewpoint of the TF.
 
 ## SC 1.4.11 Non-text contrast 
 For products with closed functionality where colors are not programmatically available, this SC may be testable using screen capture (e.g. via HDMI connection or that supports direct screen shots of content), provided the method of capturing results in an accurate representation of the color contrast and content that appears on the display.  
