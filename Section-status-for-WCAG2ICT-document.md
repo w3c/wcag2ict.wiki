@@ -1,5 +1,9 @@
 This page contains links to and status of all of the Editor's draft sections and new WCAG 2.1 SC guidance in the current Editor's draft so the group can easily see the status of just those items. Sections preceded by **Done** have completed all AG WG reviews and are ready to incorporate into the next public draft.
 
+## First Public Working Draft content
+
+The following table contains status of sections to be current with WCAG 2.1.
+
 | WCAG2ICT Document Section         | Status  | Next Goal |
 | ----------------------------------|---------|-----------|
 | [Abstract](https://w3c.github.io/wcag2ict/#abstract)|Ready for AG review|Review in next AG survey|
@@ -35,6 +39,8 @@ This page contains links to and status of all of the Editor's draft sections and
 |[Success Criteria Problematic for Closed Functionality](https://w3c.github.io/wcag2ict/#success-criteria-problematic-for-closed-functionality), adding bullets for problematic SC as we add new SC|Assigned|Laura, Sam, Phil, Gregg, and Olivia Assigned. Need to determine if additional guidance is needed beyond adding new SC.|
 |[Background on Text / Command-line / Terminal Applications and Interfaces](https://w3c.github.io/wcag2ict/#background-on-text-command-line-terminal-applications-and-interfaces) and its sub-sections|Assigned|Janina Sajka, Jason White, Matthew Atkinson, will work with TF members Mitch and ??. Janina confirmed there's new information to provide, will take 12 weeks to complete. Work will start in April.|
 |[Acknowledgements](https://w3c.github.io/wcag2ict/#acknowledgements)|Keep updating list of AG WG contributors, need to add contributing funders|Editors, previous editors, TF and AG WG contributors, former contributors have been added|
+
+## Second Public Working Draft content
 
 WCAG 2.2 New/Changed criteria are listed in the following table, as we will not address them until all new WCAG 2.1 SC have been incorporated and WCAG 2.2 reaches Recommendation.
 | WCAG2ICT Document Section         | Status  | Next Goal |
