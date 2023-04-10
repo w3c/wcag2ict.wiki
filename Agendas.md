@@ -3,6 +3,7 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 ## 13 April Agenda
 * Announcements
 * WCAG 2.2 Status
+* Project standup and planning for WCAG 2.2 SC
 * Discussion on SC Problematic for Closed Functionality
 
 ## 6 April Agenda
