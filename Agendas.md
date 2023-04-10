@@ -1,5 +1,10 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
 
+## 13 April Agenda
+* Announcements
+* WCAG 2.2 Status
+* Discussion on SC Problematic for Closed Functionality
+
 ## 6 April Agenda
 * Announcements
 * Project standup (status of your assigned issues)
