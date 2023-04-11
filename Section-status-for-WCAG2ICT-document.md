@@ -21,8 +21,8 @@ The following table contains status of sections to be current with WCAG 2.1.
 | [Comments by Guideline and Success Criterion](https://w3c.github.io/wcag2ict/#comments-by-guideline-and-success-criterion) minor edits| Ready for AG review|Review when FPWD is being approved|
 | [1.3.4 Orientation](https://w3c.github.io/wcag2ict/#orientation)|**Done**|**AG approved on 21 March**|
 | [1.3.5 Identify Input Purpose](https://w3c.github.io/wcag2ict/#identify-input-purpose)|**Done**|**AG approved on 21 March**|
-| [1.4.10 Reflow](https://w3c.github.io/wcag2ict/#reflow)|TF Surveying|Next discussion, with Alistair, on |
-| [1.4.11 Non-Text Contrast](https://w3c.github.io/wcag2ict/#non-text-contrast)|TF Approved|Approved on 20 April, queued for next AG WG review|
+| [1.4.10 Reflow](https://w3c.github.io/wcag2ict/#reflow)|TF Surveying|Next discussion, with Alistair, on 20 April|
+| [1.4.11 Non-Text Contrast](https://w3c.github.io/wcag2ict/#non-text-contrast)|TF Approved|Approved on 6 April, queued for next AG WG review|
 | [1.4.12 Text Spacing](https://www.w3.org/TR/WCAG22/#text-spacing)|**Done**|**AG approved on 11 April**|
 | [1.4.13 Content on Hover or Focus](https://w3c.github.io/wcag2ict/#text-spacing)|**Done**|**AG approved on 11 April**|
 | [2.1.4 Character Key Shortcuts](https://w3c.github.io/wcag2ict/#character-key-shortcuts)|**Done**|**AG approved on 21 March**|
@@ -36,7 +36,7 @@ The following table contains status of sections to be current with WCAG 2.1.
 | [Glossary Items that Apply to All Technologies](https://w3c.github.io/wcag2ict/#glossary-items-that-apply-to-all-technologies) Editing/reviewing as we add SC with new terms|Unchanged so far|Reviews of new terms to occur coinciding with SCs|
 | [Glossary Items Used only in AAA Success Criteria](https://w3c.github.io/wcag2ict/#glossary-items-used-only-in-aaa-success-criteria)|TF surveying|Approved at 2 March meeting, ready to merge|
 | [Glossary Items with Specific Guidance](https://w3c.github.io/wcag2ict/#glossary-items-with-specific-guidance) Editing/reviewing as we add SC with new/changed terms, so far only [keyboard shortcut](https://w3c.github.io/wcag2ict/#dfn-keyboard-shortcuts) and update to [name](https://w3c.github.io/wcag2ict/#dfn-name)| Only "keyboard shortcut" done|AG approved (only "keyboard shortcut") on 21 March|
-|[Success Criteria Problematic for Closed Functionality](https://w3c.github.io/wcag2ict/#success-criteria-problematic-for-closed-functionality), adding bullets for problematic SC as we add new SC|Assigned|Laura, Sam, Phil, Gregg, and Olivia Assigned. Need to determine if additional guidance is needed beyond adding new SC.|
+|[Success Criteria Problematic for Closed Functionality](https://w3c.github.io/wcag2ict/#success-criteria-problematic-for-closed-functionality), adding bullets for problematic SC as we add new SC|Assigned|Laura, Sam, Phil, Gregg, and Olivia Assigned. Need to determine if additional guidance is needed beyond adding new SC. Initial discussion in 13 April meeting.|
 |[Background on Text / Command-line / Terminal Applications and Interfaces](https://w3c.github.io/wcag2ict/#background-on-text-command-line-terminal-applications-and-interfaces) and its sub-sections|Assigned|Janina Sajka, Jason White, Matthew Atkinson, will work with TF members Mitch and Mary Jo. Janina confirmed there's new information to provide, will take 10 weeks to complete. Work will start 21 April.|
 |[Acknowledgements](https://w3c.github.io/wcag2ict/#acknowledgements)|Update list of AG WG contributors|Initial content for all sections complete. Will need to update list of AG WG contributors periodically.|
 
