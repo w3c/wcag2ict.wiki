@@ -23,13 +23,13 @@ The following table contains status of sections to be current with WCAG 2.1.
 | [1.3.5 Identify Input Purpose](https://w3c.github.io/wcag2ict/#identify-input-purpose)|**Done**|**AG approved on 21 March**|
 | [1.4.10 Reflow](https://w3c.github.io/wcag2ict/#reflow)|TF Surveying|Discuss survey results on 6 April|
 | [1.4.11 Non-Text Contrast](https://w3c.github.io/wcag2ict/#non-text-contrast)|TF Approved|Approved on 6 April, needs to be merged into editor's draft|
-| [1.4.12 Text Spacing](https://www.w3.org/TR/WCAG22/#text-spacing)|AG Surveying|Discuss survey results on 11 April|
-| [1.4.13 Content on Hover or Focus](https://w3c.github.io/wcag2ict/#text-spacing)|AG Surveying|Discuss survey results on 11 April|
+| [1.4.12 Text Spacing](https://www.w3.org/TR/WCAG22/#text-spacing)|**Done**|**AG approved on 11 April**|
+| [1.4.13 Content on Hover or Focus](https://w3c.github.io/wcag2ict/#text-spacing)|**Done**|**AG approved on 11 April**|
 | [2.1.4 Character Key Shortcuts](https://w3c.github.io/wcag2ict/#character-key-shortcuts)|**Done**|**AG approved on 21 March**|
 | [Guideline 2.5 Input Modalities](https://w3c.github.io/wcag2ict/#input-modalities)|**Done**|**AG approved on 21 March**|
 | [2.5.1 Pointer Gestures](https://w3c.github.io/wcag2ict/#pointer-gestures)|Assigned, not started|Draft targeted for TF review ???|
-| [2.5.2 Pointer Cancellation](https://w3c.github.io/wcag2ict/#pointer-cancellation)|AG Surveying|Discuss survey results on 11 April|
-| [2.5.3 Label in Name](https://w3c.github.io/wcag2ict/#label-in-name)|AG Surveying|Discuss survey results on 11 April|
+| [2.5.2 Pointer Cancellation](https://w3c.github.io/wcag2ict/#pointer-cancellation)|**Done**|**AG approved on 11 April**|
+| [2.5.3 Label in Name](https://w3c.github.io/wcag2ict/#label-in-name)|**Done**|**AG approved on 11 April**|
 | [2.5.4 Motion Actuation](https://w3c.github.io/wcag2ict/#motion-actuation)|**Done**|**AG approved on 21 March**|
 | [4.1.3 Status Messages](https://w3c.github.io/wcag2ict/#status-messages)|Ready for AG Review|TF Approved on 30 March|
 | [Comments on Definitions in the WCAG 2.2 Glossary](https://w3c.github.io/wcag2ict/#comments-on-definitions-in-the-wcag-2-2-glossary), minor edits|Ready for AG review|Review when FPWD is being approved|
