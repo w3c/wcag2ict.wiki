@@ -52,5 +52,6 @@ WCAG 2.2 New/Changed criteria are listed in the following table, as we will not 
 | [3.2.6 Consistent Help](https://w3c.github.io/wcag2ict/#consistent-help)|Unassigned|Develop draft|
 | [3.3.7 Accessible Authentication](https://w3c.github.io/wcag2ict/#accessible-authentication)|Unassigned|Develop draft|
 | [3.3.9 Redundant Entry](https://w3c.github.io/wcag2ict/#redundant-entry)|Unassigned|Develop draft|
+| [4.1.1 Parsing (Obsolete and removed)](https://w3c.github.io/wcag2ict/#parsing)|Unassigned|Develop draft|
 
 NOTE: Removed 2.4.11 Focus Appearance from the table since WCAG 2.2 is moving it to AAA. 
