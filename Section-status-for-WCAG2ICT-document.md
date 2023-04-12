@@ -46,10 +46,11 @@ WCAG 2.2 New/Changed criteria are listed in the following table, as we will not 
 | WCAG2ICT Document Section         | Status  | Next Goal |
 | ----------------------------------|---------|-----------|
 | [2.4.7 Focus Visible](https://w3c.github.io/wcag2ict/#focus-visible)|Unassigned|Develop draft|
-| [2.4.11 Focus Appearance](https://w3c.github.io/wcag2ict/#focus-appearance)|Unassigned|Develop draft|
 | [2.4.12 Focus Not Obscured (Minimum)](https://w3c.github.io/wcag2ict/#focus-not-obscured-minimum)|Unassigned|Develop draft|
 | [2.5.7 Dragging Movements](https://w3c.github.io/wcag2ict/#dragging-movements)|Unassigned|Develop draft|
 | [2.5.8 Target Size (Minimum)](https://w3c.github.io/wcag2ict/#target-size-minimum)|Unassigned|Develop draft|
 | [3.2.6 Consistent Help](https://w3c.github.io/wcag2ict/#consistent-help)|Unassigned|Develop draft|
 | [3.3.7 Accessible Authentication](https://w3c.github.io/wcag2ict/#accessible-authentication)|Unassigned|Develop draft|
 | [3.3.9 Redundant Entry](https://w3c.github.io/wcag2ict/#redundant-entry)|Unassigned|Develop draft|
+
+NOTE: Removed 2.4.11 Focus Appearance from the table since WCAG 2.2 is moving it to AAA. 
