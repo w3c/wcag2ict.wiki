@@ -1,5 +1,8 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 
+## Preparation for the 27 April meeting
+* **Extended deadline** Due 26 April - Complete the survey [2.5.1 Pointer Gestures readiness to incorporate into editor's draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-pointer-gestures/)
+
 ## Preparation for the 20 April meeting
 * Be familiar with the comments on the survey [SC 1.4.10 Reflow - readiness to incorporate into editor's draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Reflow) and comments on the issue (link in the survey). We'll be discussing during the meeting.
 * Contribute to the [Closed Functionality discussion topic](https://github.com/w3c/wcag2ict/discussions/146)
