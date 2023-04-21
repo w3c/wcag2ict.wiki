@@ -4,6 +4,8 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 * Announcements
 * Project standup and planning
 * Survey results and discussion on SC 2.5.1 Pointer Gestures
+* Do we need the Understanding Intent included in the document?
+* Continue last week's discussion on 1.4.10 Reflow
 
 ## 20 April Agenda
 * Announcements
