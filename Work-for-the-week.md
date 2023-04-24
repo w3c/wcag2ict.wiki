@@ -2,6 +2,12 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 
 ## Preparation for the 27 April meeting
 * **Extended deadline** Due 26 April - Complete the survey [2.5.1 Pointer Gestures readiness to incorporate into editor's draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-pointer-gestures/)
+* Consider whether or not the Intent content needs to be quoted in the WCAG2ICT document.  Is a link to the content sufficient instead? See the [2013 document, Non-text content section](https://www.w3.org/TR/wcag2ict/#text-equiv-all) for an example.
+* 1.4.10 Reflow: Read Mitch's comments and suggestions for alternative notes to the draft. Be ready for a discussion or have some alternatives ready to discuss. Feel free to add your thoughts to the issue.
+    * For [non-web documents](https://github.com/w3c/wcag2ict/issues/98#issuecomment-1512900536)
+    * For [non-web software](https://github.com/w3c/wcag2ict/issues/98#issuecomment-1513050681)
+
+
 
 ## Preparation for the 20 April meeting
 * Be familiar with the comments on the survey [SC 1.4.10 Reflow - readiness to incorporate into editor's draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Reflow) and comments on the issue (link in the survey). We'll be discussing during the meeting.
