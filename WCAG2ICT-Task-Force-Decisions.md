@@ -1,6 +1,8 @@
 WCAG2ICT Task Force decisions on this page are recorded as indicted in the [WCAG Decision Policy](http://www.w3.org/WAI/GL/decision-policy).
 ## 2023
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
+* 27 April:  [Incorporate 2.5.1 into the draft with Proposal 2 for non-web documents and Proposal 2 for non-web software.](https://www.w3.org/2023/04/27-wcag2ict-minutes#t05)
+* 27 April: [Include the WCAG SC Understanding Intent sections into document](https://www.w3.org/2023/04/27-wcag2ict-minutes#t06)
 * 6 April: [Incorporate 1.4.11 Non-text Contrast into the editor’s draft as proposed with the closed functionality content as surveyed without changes.](https://www.w3.org/2023/04/06-wcag2ict-minutes.html#r01)
 * 30 March: [Incorporate both 1.4.12 Non-text Contrast with the changes indicated in the linked comment above and Mary Jo’s editorial change.](https://www.w3.org/2023/03/30-wcag2ict-minutes.html#r01)
 * 30 March: [Merge 2.5.2 Pointer Cancellation into the editor’s draft with the changes Mitchell proposed and Bruce’s update to Note 1 (text above).](https://www.w3.org/2023/03/30-wcag2ict-minutes.html#r02)
