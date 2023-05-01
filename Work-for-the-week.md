@@ -5,6 +5,7 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
     * For [non-web documents](https://github.com/w3c/wcag2ict/issues/98#issuecomment-1512900536)
     * For [non-web software](https://github.com/w3c/wcag2ict/issues/98#issuecomment-1513050681)
     * For the definition of device-independent pixels (link coming soon)
+* 2.5.2 Pointer Cancellation adjustments to notes for consistency with 2.5.1 Pointer Gestures (link coming soon)
 
 ## Preparation for the 27 April meeting
 * **Extended deadline** Due 26 April - Complete the survey [2.5.1 Pointer Gestures readiness to incorporate into editor's draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-pointer-gestures/)
