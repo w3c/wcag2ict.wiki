@@ -1,5 +1,11 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
 
+## 4 May Agenda
+* Announcements
+* Project standup and planning
+* Continue last week's discussion on 1.4.10 Reflow
+* Proposed adjustments to 2.5.2 Pointer Cancellation language to be consistent with 2.5.1 Pointer Gestures
+
 ## 27 April Agenda
 * Announcements
 * Project standup and planning
