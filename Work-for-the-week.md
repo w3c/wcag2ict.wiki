@@ -4,7 +4,7 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 * 1.4.10 Reflow: Read Mitch's comments and suggestions for alternative notes to the draft. Be ready for a discussion or have some alternatives ready to discuss. Feel free to add your thoughts to the issue.
     * For [non-web documents](https://github.com/w3c/wcag2ict/issues/98#issuecomment-1512900536)
     * For [non-web software](https://github.com/w3c/wcag2ict/issues/98#issuecomment-1513050681)
-    * For the definition of device-independent pixels (link coming soon)
+    * For the [definition of device-independent pixels](https://github.com/w3c/wcag2ict/issues/98#issuecomment-1534745688)
 * 2.5.2 Pointer Cancellation adjustments to notes for consistency with 2.5.1 Pointer Gestures - see [Issue 151](https://github.com/w3c/wcag2ict/issues/151) with the proposed changes to the 2.5.2 notes in the [comment](https://github.com/w3c/wcag2ict/issues/151#issuecomment-1529916562)
 * Per [Issue 104](https://github.com/w3c/wcag2ict/issues/104) - Review [Pull request 152](https://github.com/w3c/wcag2ict/pull/152/files) to remove word substitution suggestions for the WCAG Intent sections
 
