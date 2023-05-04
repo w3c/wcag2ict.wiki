@@ -5,7 +5,7 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 * Project standup and planning
 * Continue the 20 April discussion on 1.4.10 Reflow
 * Approve adjustments to 2.5.2 Pointer Cancellation language to be consistent with 2.5.1 Pointer Gestures
-* Review Pull request 152 to remove word substitution suggestions for the WCAG Intent sections
+* Approve Pull request 152 to remove word substitution suggestions for the WCAG Intent sections
 
 ## 27 April Agenda
 * Announcements
