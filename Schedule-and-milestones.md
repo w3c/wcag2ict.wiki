@@ -19,7 +19,7 @@ More detailed plan and schedule:
 |4 SC in editor's draft|WCAG2ICT TF|9 March 2023|27 April 2023|In progress|Done: 1.4.11, 4.1.3. In progress: 1.4.10 and 2.5.1.|
 |AG WG review|AG WG|27 April 2023|4 May 2023|Planned|Survey discussion on 9 May.|
 |Closed Functionality and Appendix A: SC Problematic for Closed Functionality sections|WCAG2ICT TF|13 April 2023|4 May 2023|Planned|Started adding bullets as we go along, will need refinement|
-|Update to Text / Command-line / Terminal Applications and Interfaces sections|Expert volunteers, WCAG2ICT TF|21 April 2023|30 June 2023|Planned|Gathered experts, first call set for 21 April|
+|Update to Text / Command-line / Terminal Applications and Interfaces sections|Expert volunteers, WCAG2ICT TF|21 April 2023|30 June 2023|Planned|Weekly calls to work on draft, come to consensus on analysis of applying WCAG SC to these UIs|
 |Updates to: Comparison, intro, contributors|WCAG2ICT TF|4 May 2023|11 May 2023|Planned|Initial changes done in Feb., needs a 2nd pass|
 |TF CfC for wide review|WCAG2ICT TF|11 May 2023|18 May 2023|Planned|Send to AG WG for approval to publish draft for wide review|
 |AG WG review|AG WG|18 May 2023|25 May 2023|Planned|Survey discussion on 30 May.|
