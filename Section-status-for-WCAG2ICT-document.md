@@ -27,7 +27,7 @@ The following table contains status of sections to be current with WCAG 2.1.
 | [1.4.13 Content on Hover or Focus](https://w3c.github.io/wcag2ict/#text-spacing)|**Done**|**AG approved on 11 April**|
 | [2.1.4 Character Key Shortcuts](https://w3c.github.io/wcag2ict/#character-key-shortcuts)|**Done**|**AG approved on 21 March**|
 | [Guideline 2.5 Input Modalities](https://w3c.github.io/wcag2ict/#input-modalities)|**Done**|**AG approved on 21 March**|
-| [2.5.1 Pointer Gestures](https://w3c.github.io/wcag2ict/#pointer-gestures)|TF surveying|TF reviewing, discussion on 27 April|
+| [2.5.1 Pointer Gestures](https://w3c.github.io/wcag2ict/#pointer-gestures)|Ready for AG Review|TF approved on 27 April|
 | [2.5.2 Pointer Cancellation](https://w3c.github.io/wcag2ict/#pointer-cancellation)|**Done**|**AG approved on 11 April**|
 | [2.5.3 Label in Name](https://w3c.github.io/wcag2ict/#label-in-name)|**Done**|**AG approved on 11 April**|
 | [2.5.4 Motion Actuation](https://w3c.github.io/wcag2ict/#motion-actuation)|**Done**|**AG approved on 21 March**|
