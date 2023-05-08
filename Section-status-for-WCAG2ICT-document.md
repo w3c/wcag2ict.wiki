@@ -22,7 +22,7 @@ The following table contains status of sections to be current with WCAG 2.1.
 | [1.3.4 Orientation](https://w3c.github.io/wcag2ict/#orientation)|**Done**|**AG approved on 21 March**|
 | [1.3.5 Identify Input Purpose](https://w3c.github.io/wcag2ict/#identify-input-purpose)|**Done**|**AG approved on 21 March**|
 | [1.4.10 Reflow](https://w3c.github.io/wcag2ict/#reflow)|TF Surveying|Next discussion on 11 May|
-| [1.4.11 Non-Text Contrast](https://w3c.github.io/wcag2ict/#non-text-contrast)|TF Approved|Approved on 6 April, queued for next AG WG review|
+| [1.4.11 Non-Text Contrast](https://w3c.github.io/wcag2ict/#non-text-contrast)|Ready for AG Review|TF approved on 6 April|
 | [1.4.12 Text Spacing](https://www.w3.org/TR/WCAG22/#text-spacing)|**Done**|**AG approved on 11 April**|
 | [1.4.13 Content on Hover or Focus](https://w3c.github.io/wcag2ict/#text-spacing)|**Done**|**AG approved on 11 April**|
 | [2.1.4 Character Key Shortcuts](https://w3c.github.io/wcag2ict/#character-key-shortcuts)|**Done**|**AG approved on 21 March**|
