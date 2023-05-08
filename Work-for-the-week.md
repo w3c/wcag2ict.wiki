@@ -1,6 +1,6 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 
-## Preparation for the 4 May meeting
+## Preparation for the 11 May meeting
 * 1.4.10 Reflow: Read Mitch's comments and suggestions for alternative notes to the draft. Be ready for a discussion or have some alternatives ready to discuss. Feel free to add your thoughts to the issue.
     * For [non-web documents](https://github.com/w3c/wcag2ict/issues/98#issuecomment-1512900536)
     * For [non-web software](https://github.com/w3c/wcag2ict/issues/98#issuecomment-1513050681)
