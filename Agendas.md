@@ -3,6 +3,7 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 ## 11 May Agenda
 * Announcements
 * Project standup and planning
+* Discussion on definition of Device-independent pixels
 * Continue the discussion on 1.4.10 Reflow
 
 ## 4 May Agenda
