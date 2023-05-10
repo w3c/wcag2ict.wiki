@@ -3,7 +3,7 @@ This page contains links to all of the new success criteria in WCAG 2.2 so the g
 ## 1.4.10 Reflow
 Here is the table of calculated reference pixels and the viewport size 320 x 256 pixels.
 
-|   Use case   |Viewing distance|Reference pixel size|Viewport vertical size|Viewport horizontal size|
+|   Example Use case   |Viewing distance|Reference pixel size|Viewport vertical size|Viewport horizontal size|
 |--------------|----------------|---------------|-----------------|-------------------|
 |Phone|16 - 18 in (40.6 - 45.7 cm)|.0060 - .0067 in (.153 - .172 mm)|1.93 - 2.17 in (4.89-5.5 cm)|1.54 - 1.73 in (3.91-4.4 cm)|
 |Tablet|16 - 30 in (40-76 cm)| .0059 - .0111 in (.151 - .286 mm)|1.90 - 3.60 in (4.82.9.15 cm)|1.52 - 2.88 in (3.85-7.32cm)|
