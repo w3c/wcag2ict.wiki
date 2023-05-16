@@ -1,5 +1,9 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 
+## Preparation for the 18 May meeting
+* For those who can help with the draft content, please self assign one or more of the [Reflow issues](https://github.com/w3c/wcag2ict/issues?q=is%3Aissue+is%3Aopen+Reflow+label%3A%221.4.10+Reflow%22) (#159-162) and complete the Doodle poll to find an appropriate meeting time outside of our weekly meeting. 
+* Form an opinion and/or draft content for the interpretation or replacement of the definition "CSS pixels" or alternate "device-independent pixels" term to use for this and other SCs and definitions that use this term. If you have draft ideas, add in a comment on [Issue 162](https://github.com/w3c/wcag2ict/issues/162).
+
 ## Preparation for the 11 May meeting
 * 1.4.10 Reflow: Read Mitch's comments and suggestions for alternative notes to the draft. Be ready for a discussion or have some alternatives ready to discuss. Feel free to add your thoughts to the issue.
     * For [non-web documents](https://github.com/w3c/wcag2ict/issues/98#issuecomment-1512900536)
