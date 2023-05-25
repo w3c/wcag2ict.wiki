@@ -45,7 +45,6 @@ The following table contains status of sections to be current with WCAG 2.1.
 WCAG 2.2 New/Changed criteria are listed in the following table, as we will not address them until all new WCAG 2.1 SC have been incorporated and WCAG 2.2 reaches Recommendation.
 | WCAG2ICT Document Section         | Status  | Next Goal |
 | ----------------------------------|---------|-----------|
-| [2.4.7 Focus Visible](https://w3c.github.io/wcag2ict/#focus-visible)|Unassigned|Develop draft|
 | [2.4.12 Focus Not Obscured (Minimum)](https://w3c.github.io/wcag2ict/#focus-not-obscured-minimum)|Unassigned|Develop draft|
 | [2.5.7 Dragging Movements](https://w3c.github.io/wcag2ict/#dragging-movements)|Unassigned|Develop draft|
 | [2.5.8 Target Size (Minimum)](https://w3c.github.io/wcag2ict/#target-size-minimum)|Unassigned|Develop draft|
@@ -54,4 +53,4 @@ WCAG 2.2 New/Changed criteria are listed in the following table, as we will not 
 | [3.3.9 Redundant Entry](https://w3c.github.io/wcag2ict/#redundant-entry)|Unassigned|Develop draft|
 | [4.1.1 Parsing (Obsolete and removed)](https://w3c.github.io/wcag2ict/#parsing)|Unassigned|Develop draft|
 
-NOTE: Removed 2.4.11 Focus Appearance from the table since WCAG 2.2 is moving it to AAA. 
+NOTE: Removed 2.4.11 Focus Appearance from the table since WCAG 2.2 is moving it to AAA. Also removed 2.4.7 Focus Visible from the table since WCAG 2.2 didn't change the text or level as originally planned. 
