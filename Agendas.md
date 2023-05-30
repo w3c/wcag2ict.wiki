@@ -1,5 +1,15 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
 
+## 1 June Agenda
+* Announcements
+* Project standup and planning
+* Survey results: 2.5.8 Target Size (Minimum)
+
+## 25 May Agenda
+* Announcements
+* Project standup and planning
+* Discussion on definition of Device-independent pixels
+
 ## 18 May Agenda
 * Announcements
 * Project standup and planning
