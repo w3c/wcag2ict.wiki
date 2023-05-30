@@ -1,7 +1,8 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 
 ## Preparation for the 25 May meeting
-* Read the latest comments in the CSS pixel definition [issue 162](https://github.com/w3c/wcag2ict/issues/162) and form your thoughts or write a comment in the issue for discussion in the meeting.
+* Complete the [survey on the draft for 2.5.8 Target Size (Minimum)](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-target-size/)
+* Read the latest comments in the CSS pixel definition [issue 162](https://github.com/w3c/wcag2ict/issues/162) and form your thoughts or write a comment in the issue for discussion.
 
 ## Preparation for the 18 May meeting
 * For those who can help with the draft content, please self assign one or more of the [Reflow issues](https://github.com/w3c/wcag2ict/issues?q=is%3Aissue+is%3Aopen+Reflow+label%3A%221.4.10+Reflow%22) (#159-162) and complete the [Doodle poll](https://doodle.com/meeting/participate/id/bojBvBka) to find an appropriate meeting time outside of our weekly meeting. The first we have to complete is [#162 definition for CSS pixels/device-independent pixels](https://github.com/w3c/wcag2ict/issues/162)
