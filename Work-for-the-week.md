@@ -4,6 +4,8 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 * Complete the [survey on the draft for 2.5.8 Target Size (Minimum)](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-target-size/)
 * Read the latest comments in the CSS pixel definition [issue 162](https://github.com/w3c/wcag2ict/issues/162) and form your thoughts or write a comment in the issue for discussion.
 
+For those who are assigned to the Closed Functionality issue, continue filling in thoughts into the [analysis spreadsheet](https://docs.google.com/spreadsheets/d/109GqdIBvvL1WRBryJOis7kS6pRGyeIYKpl63QuTIPnI/edit?usp=sharing). We will start from 1.4.2 Audio Control and go to at least 1.4.13 Content on Hover or Focus, probably a few SC further than that.
+
 ## Preparation for the 18 May meeting
 * For those who can help with the draft content, please self assign one or more of the [Reflow issues](https://github.com/w3c/wcag2ict/issues?q=is%3Aissue+is%3Aopen+Reflow+label%3A%221.4.10+Reflow%22) (#159-162) and complete the [Doodle poll](https://doodle.com/meeting/participate/id/bojBvBka) to find an appropriate meeting time outside of our weekly meeting. The first we have to complete is [#162 definition for CSS pixels/device-independent pixels](https://github.com/w3c/wcag2ict/issues/162)
 * Form an opinion and/or draft content for the interpretation or replacement of the definition "CSS pixels" or alternate "device-independent pixels" term to use for this and other SCs and definitions that use this term. If you have draft ideas, add in a comment on [Issue 162](https://github.com/w3c/wcag2ict/issues/162).
