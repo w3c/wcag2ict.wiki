@@ -21,7 +21,7 @@ The following table contains status of sections to be current with WCAG 2.1.
 | [Comments by Guideline and Success Criterion](https://w3c.github.io/wcag2ict/#comments-by-guideline-and-success-criterion) minor edits| Ready for AG review|Review when FPWD is being approved|
 | [1.3.4 Orientation](https://w3c.github.io/wcag2ict/#orientation)|**Done**|**AG approved on 21 March**|
 | [1.3.5 Identify Input Purpose](https://w3c.github.io/wcag2ict/#identify-input-purpose)|**Done**|**AG approved on 21 March**|
-| [1.4.10 Reflow](https://w3c.github.io/wcag2ict/#reflow)|TF still working on|Based on survey, CSS pixel definition needs to be worked on first, and we decided to check how that works with WCAG 2.2 SC 2.5.8 Target Size (Minimum), refining the CSS pixel definition and then return to this.|
+| [1.4.10 Reflow](https://w3c.github.io/wcag2ict/#reflow)|TF still working on|Based on survey, CSS pixel definition has been focused on first, and we decided to see how that definition and notes work with WCAG 2.2 SC 2.5.8 Target Size (Minimum). At this point we are continuing to refine the CSS pixel definition and will then return to this SC.|
 | [1.4.11 Non-Text Contrast](https://w3c.github.io/wcag2ict/#non-text-contrast)|Ready for AG Review|TF approved on 6 April|
 | [1.4.12 Text Spacing](https://www.w3.org/TR/WCAG22/#text-spacing)|**Done**|**AG approved on 11 April**|
 | [1.4.13 Content on Hover or Focus](https://w3c.github.io/wcag2ict/#text-spacing)|**Done**|**AG approved on 11 April**|
