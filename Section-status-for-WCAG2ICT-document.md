@@ -47,7 +47,7 @@ WCAG 2.2 New/Changed criteria are listed in the following table, as we will not 
 | ----------------------------------|---------|-----------|
 | [2.4.12 Focus Not Obscured (Minimum)](https://w3c.github.io/wcag2ict/#focus-not-obscured-minimum)|Unassigned|Develop draft|
 | [2.5.7 Dragging Movements](https://w3c.github.io/wcag2ict/#dragging-movements)|Unassigned|Develop draft|
-| [2.5.8 Target Size (Minimum)](https://w3c.github.io/wcag2ict/#target-size-minimum)|Approved by TF|Approved on 8 June. Will need to incorporate into the document.|
+| [2.5.8 Target Size (Minimum)](https://w3c.github.io/wcag2ict/#target-size-minimum)|Ready for AG WG review|TF approved on 8 June. Will need to incorporate into the document prior to AG review.|
 | [3.2.6 Consistent Help](https://w3c.github.io/wcag2ict/#consistent-help)|Unassigned|Develop draft|
 | [3.3.7 Accessible Authentication](https://w3c.github.io/wcag2ict/#accessible-authentication)|Unassigned|Develop draft|
 | [3.3.9 Redundant Entry](https://w3c.github.io/wcag2ict/#redundant-entry)|Unassigned|Develop draft|
