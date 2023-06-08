@@ -3,7 +3,7 @@ WCAG2ICT Task Force decisions on this page are recorded as indicted in the [WCAG
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
 
 * 8 June: Regarding changes to proposed text for 2.5.8 Target Size (minimum)
-    * [Modify the Equivalent bullet, replacing "on the same page" with "in the same non-web document or software"](https://www.w3.org/2023/06/08-wcag2ict-minutes.html#r01) so it reads, "Equivalent: The function can be achieved through a different control [in the same non-web document or software] that meets this criterion."
+    * [Modify the Equivalent bullet, replacing "on the same page" with "in the same non-web document or software"](https://www.w3.org/2023/06/08-wcag2ict-minutes.html#r01) so it reads, "Equivalent: The function can be achieved through a different control **[in the same non-web document or software]** that meets this criterion."
     * [Modify "target" definition, replacing "page" with "content"](https://www.w3.org/2023/06/08-wcag2ict-minutes.html#r02)
     * [Remove the non-web software example with the size calculation](https://www.w3.org/2023/06/08-wcag2ict-minutes.html#r03)
     * [Incorporate 2.5.8 Target Size (Minimum) with the changes we agreed on today.](https://www.w3.org/2023/06/08-wcag2ict-minutes.html#r04) Software notes 1 and 2 are on the definition of css pixels, remove the example, and modify definition note for target as discussed today.
