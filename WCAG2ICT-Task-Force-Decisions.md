@@ -1,6 +1,12 @@
 WCAG2ICT Task Force decisions on this page are recorded as indicted in the [WCAG Decision Policy](http://www.w3.org/WAI/GL/decision-policy).
 ## 2023
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
+
+* 8 June: Regarding changes to proposed text for 2.5.8 Target Size (minimum)
+    * [Equivalent: The function can be achieved through a different control [in the same non-web document or software] that meets this criterion.](https://www.w3.org/2023/06/08-wcag2ict-minutes.html#r01)
+    * [modify definition as stated above, replacing "page" with "content"](https://www.w3.org/2023/06/08-wcag2ict-minutes.html#r02)
+    * [we will remove the example above](https://www.w3.org/2023/06/08-wcag2ict-minutes.html#r03)
+* 8 June: [Incorporate 2.5.8 Target Size (Minimum) with the changes we agreed on today. Software notes 1 and 2 are on the definition of css pixels, remove the example, and modify definition note for target as discussed today.](https://www.w3.org/2023/06/08-wcag2ict-minutes.html#r04)
 * 27 April:  [Incorporate 2.5.1 into the draft with Proposal 2 for non-web documents and Proposal 2 for non-web software.](https://www.w3.org/2023/04/27-wcag2ict-minutes#t05)
 * 27 April: [Include the WCAG SC Understanding Intent sections into document](https://www.w3.org/2023/04/27-wcag2ict-minutes#t06)
 * 6 April: [Incorporate 1.4.11 Non-text Contrast into the editor’s draft as proposed with the closed functionality content as surveyed without changes.](https://www.w3.org/2023/04/06-wcag2ict-minutes.html#r01)
