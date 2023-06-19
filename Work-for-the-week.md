@@ -1,5 +1,9 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 
+## Preparation for the 22 June meeting
+* Complete the survey [CSS Pixel Definition Draft Review](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-CSS-pixels/)
+* Complete the survey [Update to documentation note on 2.5.8 Target Size (minimum)](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Target-size-update-note)
+
 ## Preparation for the 15 June meeting
 * Complete the survey [CSS Pixel Definition Draft Review](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-CSS-pixels/)
 
