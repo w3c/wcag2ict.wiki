@@ -2,6 +2,11 @@ WCAG2ICT Task Force decisions on this page are recorded as indicted in the [WCAG
 ## 2023
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
 
+* 22 June: Regarding survey on CSS Pixel definition
+    * [Incorporate Note 1, as above, provided the examples given do approximate the CSS pixel for the given platforms.](https://www.w3.org/2023/06/22-wcag2ict-minutes.html#r01) Text of the proposal: 
+    >Note 1: Non-web software and its accompanying platform software do not use CSS pixel measurements. Therefore, platform-defined density-independent pixel measurements which approximate the CSS reference pixel should be used. Examples of platform-defined density-independent pixel measurements include: points (pt) in iOS and macOS, density-independent pixels (dp) for Android, and effective pixels (epx) for Windows.
+    * [Do not include note 2.](https://www.w3.org/2023/06/22-wcag2ict-minutes.html#r02)
+
 * 8 June: Regarding changes to proposed text for 2.5.8 Target Size (minimum)
     * [Modify the Equivalent bullet, replacing "on the same page" with "in the same non-web document or software"](https://www.w3.org/2023/06/08-wcag2ict-minutes.html#r01) so it reads, "Equivalent: The function can be achieved through a different control **[in the same non-web document or software]** that meets this criterion."
     * [Modify "target" definition, replacing "page" with "content"](https://www.w3.org/2023/06/08-wcag2ict-minutes.html#r02)
