@@ -1,5 +1,12 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
 
+## 29 June Agenda
+* Announcements
+* Project standup and planning
+* Survey results: [Continue CSS pixel definition draft review](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-CSS-pixel-definition-round-2/results)
+* Survey results: [Update to non-web document note on 2.5.8 Target Size (minimum)](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Target-size-update-note/results)
+* Survey results: [Review of Proposals for SC 1.4.10 Reflow](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Reflow-2nd-round/results)
+
 ## 22 June Agenda
 * Announcements
 * Project standup and planning
