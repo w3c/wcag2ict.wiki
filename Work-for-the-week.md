@@ -5,6 +5,7 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 * Complete the survey [Update to non-web document note on 2.5.8 Target Size (minimum)](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Target-size-update-note)
 * Complete the survey [Review of Proposals for SC 1.4.10 Reflow](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Reflow-2nd-round/)
 * Due 4 July ["style property" draft review](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-style-property)
+* Due 11 July [Review draft updates to SC Problematic for Closed Functionality](https://www.w3.org/2002/09/wbs/55145/wcag2ict-sc-problematic-for-closed/)
 
 ## Preparation for the 22 June meeting
 * Complete the survey [CSS Pixel Definition Draft Review](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-CSS-pixels/)
