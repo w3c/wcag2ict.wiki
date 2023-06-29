@@ -1,5 +1,12 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
 
+## 6 July Agenda
+* Announcements
+* Project standup and planning
+* Survey results: [Review of Proposals for SC 1.4.10 Reflow](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Reflow-2nd-round/results)
+* Survey results: [Review of "style property" definition](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-style-property/results)
+* Get started on survey results: [Review of proposed updates to SC Problematic for Closed Functionality](https://www.w3.org/2002/09/wbs/55145/wcag2ict-sc-problematic-for-closed/results)
+
 ## 29 June Agenda
 * Announcements
 * Project standup and planning
