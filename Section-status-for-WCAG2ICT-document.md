@@ -21,7 +21,7 @@ The following table contains status of sections to be current with WCAG 2.1.
 | [Comments by Guideline and Success Criterion](https://w3c.github.io/wcag2ict/#comments-by-guideline-and-success-criterion) minor edits| Ready for AG review|Review when FPWD is being approved|
 | [1.3.4 Orientation](https://w3c.github.io/wcag2ict/#orientation)|**Done**|**AG approved on 21 March**|
 | [1.3.5 Identify Input Purpose](https://w3c.github.io/wcag2ict/#identify-input-purpose)|**Done**|**AG approved on 21 March**|
-| [1.4.10 Reflow](https://w3c.github.io/wcag2ict/#reflow)|TF still working on|Based on survey, CSS pixel definition has been focused on first, and we decided to see how that definition and notes work with WCAG 2.2 SC 2.5.8 Target Size (Minimum). At this point we are continuing to refine the CSS pixel definition and will then return to this SC.|
+| [1.4.10 Reflow](https://w3c.github.io/wcag2ict/#reflow)|TF surveyed, discussing on 6 July|Completed CSS pixel definition work (TF approved 29 June), Completed SC 2.5.8 Target Size (Minimum). Surveyed, majority of comments are editorial, hope to reach consensus on 6 July.|
 | [1.4.11 Non-Text Contrast](https://w3c.github.io/wcag2ict/#non-text-contrast)|Ready for AG Review|TF approved on 6 April|
 | [1.4.12 Text Spacing](https://www.w3.org/TR/WCAG22/#text-spacing)|**Done**|**AG approved on 11 April**|
 | [1.4.13 Content on Hover or Focus](https://w3c.github.io/wcag2ict/#text-spacing)|**Done**|**AG approved on 11 April**|
@@ -35,7 +35,7 @@ The following table contains status of sections to be current with WCAG 2.1.
 | [Comments on Definitions in the WCAG 2.2 Glossary](https://w3c.github.io/wcag2ict/#comments-on-definitions-in-the-wcag-2-2-glossary), minor edits|Ready for AG review|Review when FPWD is being approved|
 | [Glossary Items that Apply to All Technologies](https://w3c.github.io/wcag2ict/#glossary-items-that-apply-to-all-technologies) Editing/reviewing as we add SC with new terms|Unchanged so far|Reviews of new terms to occur coinciding with SCs|
 | [Glossary Items Used only in AAA Success Criteria](https://w3c.github.io/wcag2ict/#glossary-items-used-only-in-aaa-success-criteria)|Ready for AG review|Review in next AG survey|
-| [Glossary Items with Specific Guidance](https://w3c.github.io/wcag2ict/#glossary-items-with-specific-guidance) Editing/reviewing as we add SC with new/changed terms|Ongoing|(keyboard shortcut, down-event, up-event, name) AG approved as of 11 April|
+| [Glossary Items with Specific Guidance](https://w3c.github.io/wcag2ict/#glossary-items-with-specific-guidance) Editing/reviewing as we add SC with new/changed terms|Ongoing|(keyboard shortcut, down-event, up-event, name) AG approved as of 11 April; Ready for AG review (CSS Pixel, target); Ready for TF review (style property)|
 |[Success Criteria Problematic for Closed Functionality](https://w3c.github.io/wcag2ict/#success-criteria-problematic-for-closed-functionality), adding bullets for problematic SC as we add new SC|Assigned|Laura, Sam, Phil, Gregg, and Olivia Assigned. Need to determine if additional guidance is needed beyond adding new SC. Have created a [Google spreadsheet](https://docs.google.com/spreadsheets/d/109GqdIBvvL1WRBryJOis7kS6pRGyeIYKpl63QuTIPnI/edit?usp=sharing) for the analysis and we have gone through all Level A and AA SC. Will be drafting additional notes the week of 12 June.|
 |[Background on Text / Command-line / Terminal Applications and Interfaces](https://w3c.github.io/wcag2ict/#background-on-text-command-line-terminal-applications-and-interfaces) and its sub-sections|Assigned|Janina Sajka, Jason White, Matthew Atkinson, will work with TF members Mitch and Mary Jo. Janina confirmed there's new information to provide, will take 10 weeks to complete. Work has begun with first draft of changes being reviewed by the team. We have completed an analysis of all Level A and AA criteria and are drafting potential notes per SC, that will be reviewed by the sub-group starting 9 June.|
 |[Acknowledgements](https://w3c.github.io/wcag2ict/#acknowledgements)|Update list of AG WG contributors|Initial content for all sections complete. Will need to update list of AG WG contributors periodically.|
@@ -47,7 +47,7 @@ WCAG 2.2 New/Changed criteria are listed in the following table, as we will not 
 | ----------------------------------|---------|-----------|
 | [2.4.12 Focus Not Obscured (Minimum)](https://w3c.github.io/wcag2ict/#focus-not-obscured-minimum)|Unassigned|Develop draft|
 | [2.5.7 Dragging Movements](https://w3c.github.io/wcag2ict/#dragging-movements)|Unassigned|Develop draft|
-| [2.5.8 Target Size (Minimum)](https://w3c.github.io/wcag2ict/#target-size-minimum)|Ready for AG WG review|TF approved on 8 June. Will need to incorporate into the document prior to AG review.|
+| [2.5.8 Target Size (Minimum)](https://w3c.github.io/wcag2ict/#target-size-minimum)|Ready for AG review|TF approved on 8 June, with an update to one note approved on 29 June.|
 | [3.2.6 Consistent Help](https://w3c.github.io/wcag2ict/#consistent-help)|Unassigned|Develop draft|
 | [3.3.7 Accessible Authentication](https://w3c.github.io/wcag2ict/#accessible-authentication)|Unassigned|Develop draft|
 | [3.3.9 Redundant Entry](https://w3c.github.io/wcag2ict/#redundant-entry)|Unassigned|Develop draft|
