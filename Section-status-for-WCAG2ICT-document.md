@@ -7,50 +7,50 @@ The following table contains status of sections to be current with WCAG 2.1.
 | WCAG2ICT Document Section         | Status  | Next Goal |
 | ----------------------------------|---------|-----------|
 | [Abstract](https://wcag2ict.netlify.app/#abstract)|Ready for AG review|Review in next AG survey|
-| [Status of This Document](https://w3c.github.io/wcag2ict/#sotd)|Ready for AG review|Review when FPWD is being approved|
-| [Introduction - Background](https://w3c.github.io/wcag2ict/#background)|**Done**|**AG approved 21 March**|
-| [Guidance in this document](https://w3c.github.io/wcag2ict/#guidance-in-this-document)|First pass of updates done|Update and AG WG review before public draft released|
-| [Excluded from Scope](https://w3c.github.io/wcag2ict/#excluded-from-scope)|Ready for AG review|Review in next AG survey|
-| [Document Overview](https://w3c.github.io/wcag2ict/#document-overview)|Ready for AG review|Review in next AG survey|
-| [Document Conventions](https://w3c.github.io/wcag2ict/#document-conventions)|Ready for AG review|Conventions are current with the current document. If formatting changes, this will need to be updated again.|
-| [Comparison with the 2013 WCAG2ICT Note](https://w3c.github.io/wcag2ict/#comparison-with-the-2013-wcag2ict-note)|Ready for AG review|Will be updated for each AG review with added content|
-| [Key Terms and sub-sections](https://w3c.github.io/wcag2ict/#key-terms) minor edits, links fixed|TF approved| TF approved on 2 March|
-| [Closed Functionality](https://w3c.github.io/wcag2ict/#closed-functionality) minor edits|Ready for AG review|Review with Closed Functionality appendix, when ready|
-| [Text / Command-line / Terminal Applications and Interfaces](https://w3c.github.io/wcag2ict/#closed-functionality)|Content changes approved by sub-group|This is in a pull request for the full TF to review & approve.|
-| [Comments on Conformance](https://w3c.github.io/wcag2ict/#comments-on-conformance) minor edits|Ready for AG review|Review when FPWD is being approved|
-| [Comments by Guideline and Success Criterion](https://w3c.github.io/wcag2ict/#comments-by-guideline-and-success-criterion) minor edits| Ready for AG review|Review when FPWD is being approved|
-| [1.3.4 Orientation](https://w3c.github.io/wcag2ict/#orientation)|**Done**|**AG approved on 21 March**|
-| [1.3.5 Identify Input Purpose](https://w3c.github.io/wcag2ict/#identify-input-purpose)|**Done**|**AG approved on 21 March**|
-| [1.4.10 Reflow](https://w3c.github.io/wcag2ict/#reflow)|TF surveyed, discussing on 6 July|Completed CSS pixel definition work (TF approved 29 June), Completed SC 2.5.8 Target Size (Minimum). Surveyed, majority of comments are editorial, hope to reach consensus on 6 July.|
-| [1.4.11 Non-Text Contrast](https://w3c.github.io/wcag2ict/#non-text-contrast)|Ready for AG Review|TF approved on 6 April|
-| [1.4.12 Text Spacing](https://www.w3.org/TR/WCAG22/#text-spacing)|**Done**|**AG approved on 11 April**|
-| [1.4.13 Content on Hover or Focus](https://w3c.github.io/wcag2ict/#text-spacing)|**Done**|**AG approved on 11 April**|
-| [2.1.4 Character Key Shortcuts](https://w3c.github.io/wcag2ict/#character-key-shortcuts)|**Done**|**AG approved on 21 March**|
-| [Guideline 2.5 Input Modalities](https://w3c.github.io/wcag2ict/#input-modalities)|**Done**|**AG approved on 21 March**|
-| [2.5.1 Pointer Gestures](https://w3c.github.io/wcag2ict/#pointer-gestures)|Ready for AG Review|TF approved on 27 April|
-| [2.5.2 Pointer Cancellation](https://w3c.github.io/wcag2ict/#pointer-cancellation)|**Done**|**AG approved on 11 April**|
-| [2.5.3 Label in Name](https://w3c.github.io/wcag2ict/#label-in-name)|**Done**|**AG approved on 11 April**|
-| [2.5.4 Motion Actuation](https://w3c.github.io/wcag2ict/#motion-actuation)|**Done**|**AG approved on 21 March**|
-| [4.1.3 Status Messages](https://w3c.github.io/wcag2ict/#status-messages)|Ready for AG Review|TF Approved on 30 March|
-| [Comments on Definitions in the WCAG 2.2 Glossary](https://w3c.github.io/wcag2ict/#comments-on-definitions-in-the-wcag-2-2-glossary), minor edits|Ready for AG review|Review when FPWD is being approved|
-| [Glossary Items that Apply to All Technologies](https://w3c.github.io/wcag2ict/#glossary-items-that-apply-to-all-technologies) Editing/reviewing as we add SC with new terms|Unchanged so far|Reviews of new terms to occur coinciding with SCs|
-| [Glossary Items Used only in AAA Success Criteria](https://w3c.github.io/wcag2ict/#glossary-items-used-only-in-aaa-success-criteria)|Ready for AG review|Review in next AG survey|
-| [Glossary Items with Specific Guidance](https://w3c.github.io/wcag2ict/#glossary-items-with-specific-guidance) Editing/reviewing as we add SC with new/changed terms|Ongoing|(keyboard shortcut, down-event, up-event, name) AG approved as of 11 April; Ready for AG review (CSS Pixel, target); Ready for TF review (style property)|
-|[Success Criteria Problematic for Closed Functionality](https://w3c.github.io/wcag2ict/#success-criteria-problematic-for-closed-functionality), adding bullets for problematic SC as we add new SC|In progress|Laura, Sam, Phil, Gregg, Mary Jo and Olivia Assigned. Completed the [Google spreadsheet](https://docs.google.com/spreadsheets/d/109GqdIBvvL1WRBryJOis7kS6pRGyeIYKpl63QuTIPnI/edit?usp=sharing) analysis of all Level A and AA SC. Updates to per-SC notes has been drafted in a pull request and in a TF survey due 12 July.|
-|[Background on Text / Command-line / Terminal Applications and Interfaces](https://w3c.github.io/wcag2ict/#background-on-text-command-line-terminal-applications-and-interfaces) and its sub-sections|In progress|Janina Sajka, Jason White, Matthew Atkinson, will work with TF members Mitch, Shadi and Mary Jo. Janina updated the existing content in a pull request that needs review/approval of the full TF. We have completed an analysis of all Level A and AA criteria and Mary Jo is drafting potential notes per SC, that will be reviewed by the sub-group starting mid-July.|
-|[Acknowledgements](https://w3c.github.io/wcag2ict/#acknowledgements)|Update list of AG WG contributors|Initial content for all sections complete and up-to-date with contributors as of the 2nd AG WG content review. Will need to update list of AG WG contributors as more reviews are completed.|
+| [Status of This Document](https://wcag2ict.netlify.app/wcag2ict/#sotd)|Ready for AG review|Review when FPWD is being approved|
+| [Introduction - Background](https://wcag2ict.netlify.app/#background)|**Done**|**AG approved 21 March**|
+| [Guidance in this document](https://wcag2ict.netlify.app/#guidance-in-this-document)|First pass of updates done|Update and AG WG review before public draft released|
+| [Excluded from Scope](https://wcag2ict.netlify.app/#excluded-from-scope)|Ready for AG review|Review in next AG survey|
+| [Document Overview](https://wcag2ict.netlify.app/#document-overview)|Ready for AG review|Review in next AG survey|
+| [Document Conventions](https://wcag2ict.netlify.app/#document-conventions)|Ready for AG review|Conventions are current with the current document. If formatting changes, this will need to be updated again.|
+| [Comparison with the 2013 WCAG2ICT Note](https://wcag2ict.netlify.app/#comparison-with-the-2013-wcag2ict-note)|Ready for AG review|Will be updated for each AG review with added content|
+| [Key Terms and sub-sections](https://wcag2ict.netlify.app/wcag2ict/#key-terms) minor edits, links fixed|TF approved| TF approved on 2 March|
+| [Closed Functionality](https://wcag2ict.netlify.app/wcag2ict/#closed-functionality) minor edits|Ready for AG review|Review with Closed Functionality appendix, when ready|
+| [Text / Command-line / Terminal Applications and Interfaces](https://wcag2ict.netlify.app/wcag2ict/#closed-functionality)|Content changes approved by sub-group|This is in a pull request for the full TF to review & approve.|
+| [Comments on Conformance](https://wcag2ict.netlify.app/wcag2ict/#comments-on-conformance) minor edits|Ready for AG review|Review when FPWD is being approved|
+| [Comments by Guideline and Success Criterion](https://wcag2ict.netlify.app/#comments-by-guideline-and-success-criterion) minor edits| Ready for AG review|Review when FPWD is being approved|
+| [1.3.4 Orientation](https://wcag2ict.netlify.app/#orientation)|**Done**|**AG approved on 21 March**|
+| [1.3.5 Identify Input Purpose](https://wcag2ict.netlify.app/#identify-input-purpose)|**Done**|**AG approved on 21 March**|
+| [1.4.10 Reflow](https://wcag2ict.netlify.app/#reflow)|TF surveyed, discussing on 6 July|Completed CSS pixel definition work (TF approved 29 June), Completed SC 2.5.8 Target Size (Minimum). Surveyed, majority of comments are editorial, hope to reach consensus on 6 July.|
+| [1.4.11 Non-Text Contrast](https://wcag2ict.netlify.app/wcag2ict/#non-text-contrast)|Ready for AG Review|TF approved on 6 April|
+| [1.4.12 Text Spacing](https://wcag2ict.netlify.app/#text-spacing)|**Done**|**AG approved on 11 April**|
+| [1.4.13 Content on Hover or Focus](https://wcag2ict.netlify.app/#content-on-hover-or-focus)|**Done**|**AG approved on 11 April**|
+| [2.1.4 Character Key Shortcuts](https://wcag2ict.netlify.app/#character-key-shortcuts)|**Done**|**AG approved on 21 March**|
+| [Guideline 2.5 Input Modalities](https://wcag2ict.netlify.app/#input-modalities)|**Done**|**AG approved on 21 March**|
+| [2.5.1 Pointer Gestures](https://wcag2ict.netlify.app/#pointer-gestures)|Ready for AG Review|TF approved on 27 April|
+| [2.5.2 Pointer Cancellation](https://wcag2ict.netlify.app/#pointer-cancellation)|**Done**|**AG approved on 11 April**|
+| [2.5.3 Label in Name](https://wcag2ict.netlify.app/#label-in-name)|**Done**|**AG approved on 11 April**|
+| [2.5.4 Motion Actuation](https://wcag2ict.netlify.app/#motion-actuation)|**Done**|**AG approved on 21 March**|
+| [4.1.3 Status Messages](https://wcag2ict.netlify.app/#status-messages)|Ready for AG Review|TF Approved on 30 March|
+| [Comments on Definitions in the WCAG 2.2 Glossary](https://wcag2ict.netlify.app/#comments-on-definitions-in-the-wcag-2-2-glossary), minor edits|Ready for AG review|Review when FPWD is being approved|
+| [Glossary Items that Apply to All Technologies](https://wcag2ict.netlify.app/#glossary-items-that-apply-to-all-technologies) Editing/reviewing as we add SC with new terms|Unchanged so far|Reviews of new terms to occur coinciding with SCs|
+| [Glossary Items Used only in AAA Success Criteria](https://wcag2ict.netlify.app/#glossary-items-used-only-in-aaa-success-criteria)|Ready for AG review|Review in next AG survey|
+| [Glossary Items with Specific Guidance](https://wcag2ict.netlify.app/#glossary-items-with-specific-guidance) Editing/reviewing as we add SC with new/changed terms|Ongoing|(keyboard shortcut, down-event, up-event, name) AG approved as of 11 April; Ready for AG review (CSS Pixel, target); Ready for TF review (style property)|
+|[Success Criteria Problematic for Closed Functionality](https://wcag2ict.netlify.app/#success-criteria-problematic-for-closed-functionality), adding bullets for problematic SC as we add new SC|In progress|Laura, Sam, Phil, Gregg, Mary Jo and Olivia Assigned. Completed the [Google spreadsheet](https://docs.google.com/spreadsheets/d/109GqdIBvvL1WRBryJOis7kS6pRGyeIYKpl63QuTIPnI/edit?usp=sharing) analysis of all Level A and AA SC. Updates to per-SC notes has been drafted in a pull request and in a TF survey due 12 July.|
+|[Background on Text / Command-line / Terminal Applications and Interfaces](https://wcag2ict.netlify.app/#background-on-text-command-line-terminal-applications-and-interfaces) and its sub-sections|In progress|Janina Sajka, Jason White, Matthew Atkinson, will work with TF members Mitch, Shadi and Mary Jo. Janina updated the existing content in a pull request that needs review/approval of the full TF. We have completed an analysis of all Level A and AA criteria and Mary Jo is drafting potential notes per SC, that will be reviewed by the sub-group starting mid-July.|
+|[Acknowledgements](https://wcag2ict.netlify.app/#acknowledgements)|Update list of AG WG contributors|Initial content for all sections complete and up-to-date with contributors as of the 2nd AG WG content review. Will need to update list of AG WG contributors as more reviews are completed.|
 
 ## Second Public Working Draft content
 
 WCAG 2.2 New/Changed criteria are listed in the following table, as we will not address them until all new WCAG 2.1 SC have been incorporated and WCAG 2.2 reaches Recommendation.
 | WCAG2ICT Document Section         | Status  | Next Goal |
 | ----------------------------------|---------|-----------|
-| [2.4.12 Focus Not Obscured (Minimum)](https://w3c.github.io/wcag2ict/#focus-not-obscured-minimum)|Unassigned|Develop draft|
-| [2.5.7 Dragging Movements](https://w3c.github.io/wcag2ict/#dragging-movements)|Unassigned|Develop draft|
-| [2.5.8 Target Size (Minimum)](https://w3c.github.io/wcag2ict/#target-size-minimum)|Ready for AG review|TF approved on 8 June, with an update to one note approved on 29 June.|
-| [3.2.6 Consistent Help](https://w3c.github.io/wcag2ict/#consistent-help)|Unassigned|Develop draft|
-| [3.3.7 Accessible Authentication](https://w3c.github.io/wcag2ict/#accessible-authentication)|Unassigned|Develop draft|
-| [3.3.9 Redundant Entry](https://w3c.github.io/wcag2ict/#redundant-entry)|Unassigned|Develop draft|
-| [4.1.1 Parsing (Obsolete and removed)](https://w3c.github.io/wcag2ict/#parsing)|Unassigned|Develop draft|
+| [2.4.12 Focus Not Obscured (Minimum)](https://wcag2ict.netlify.app/#focus-not-obscured-minimum)|Unassigned|Develop draft|
+| [2.5.7 Dragging Movements](https://wcag2ict.netlify.app/#dragging-movements)|Unassigned|Develop draft|
+| [2.5.8 Target Size (Minimum)](https://wcag2ict.netlify.app/#target-size-minimum)|Ready for AG review|TF approved on 8 June, with an update to one note approved on 29 June.|
+| [3.2.6 Consistent Help](https://wcag2ict.netlify.app/#consistent-help)|Unassigned|Develop draft|
+| [3.3.7 Accessible Authentication](https://wcag2ict.netlify.app/#accessible-authentication)|Unassigned|Develop draft|
+| [3.3.9 Redundant Entry](https://wcag2ict.netlify.app/#redundant-entry)|Unassigned|Develop draft|
+| [4.1.1 Parsing (Obsolete and removed)](https://wcag2ict.netlify.app/#parsing)|Unassigned|Develop draft|
 
 NOTE: Removed 2.4.11 Focus Appearance from the table since WCAG 2.2 is moving it to AAA. Also removed 2.4.7 Focus Visible from the table since WCAG 2.2 didn't change the text or level as originally planned. 
