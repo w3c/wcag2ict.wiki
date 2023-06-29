@@ -1,10 +1,14 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 
+## Preparation for the 6 July meeting
+* Complete the survey [Review "style property" definition draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-style-property)
+* At least partially complete the survey - it's long! (not due until July 11) [Review draft updates to SC Problematic for Closed Functionality](https://www.w3.org/2002/09/wbs/55145/wcag2ict-sc-problematic-for-closed/).
+
 ## Preparation for the 29 June meeting
 * Complete the survey [Continue CSS pixel definition draft review](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-CSS-pixel-definition-round-2/)
 * Complete the survey [Update to non-web document note on 2.5.8 Target Size (minimum)](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Target-size-update-note)
 * Complete the survey [Review of Proposals for SC 1.4.10 Reflow](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Reflow-2nd-round/)
-* Due 5 July ["style property" draft review](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-style-property)
+* Due 5 July [Review "style property" definition draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-style-property)
 * Due 11 July [Review draft updates to SC Problematic for Closed Functionality](https://www.w3.org/2002/09/wbs/55145/wcag2ict-sc-problematic-for-closed/). This is a long survey, so we will likely get started on the first 10 questions for the 6 July meeting and the rest for the following meeting on 12 July.
 
 ## Preparation for the 22 June meeting
