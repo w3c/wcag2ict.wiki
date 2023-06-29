@@ -11,7 +11,7 @@ The following table contains status of sections to be current with WCAG 2.1.
 | [Introduction - Background](https://w3c.github.io/wcag2ict/#background)|**Done**|**AG approved 21 March**|
 | [Guidance in this document](https://w3c.github.io/wcag2ict/#guidance-in-this-document)|First pass of updates done|Update and AG WG review before public draft released|
 | [Excluded from Scope](https://w3c.github.io/wcag2ict/#excluded-from-scope)|Ready for AG review|Review in next AG survey|
-| [Document Overview](https://w3c.github.io/wcag2ict/#document-overview)|Ready for AG review|Review delayed until includes fixed|
+| [Document Overview](https://w3c.github.io/wcag2ict/#document-overview)|Ready for AG review|Review in next AG survey|
 | [Document Conventions](https://w3c.github.io/wcag2ict/#document-conventions)|Not ready until document formatting is known|Dependency on includes/scripting/formatting adjustments decided|
 | [Comparison with the 2013 WCAG2ICT Note](https://w3c.github.io/wcag2ict/#comparison-with-the-2013-wcag2ict-note)|Ready for AG review|Will be updated for each AG review with added content|
 | [Key Terms and sub-sections](https://w3c.github.io/wcag2ict/#key-terms) minor edits, links fixed|TF approved| TF approved on 2 March|
