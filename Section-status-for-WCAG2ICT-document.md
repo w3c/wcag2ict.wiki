@@ -16,7 +16,7 @@ The following table contains status of sections to be current with WCAG 2.1.
 | [Comparison with the 2013 WCAG2ICT Note](https://w3c.github.io/wcag2ict/#comparison-with-the-2013-wcag2ict-note)|Ready for AG review|Will be updated for each AG review with added content|
 | [Key Terms and sub-sections](https://w3c.github.io/wcag2ict/#key-terms) minor edits, links fixed|TF approved| TF approved on 2 March|
 | [Closed Functionality](https://w3c.github.io/wcag2ict/#closed-functionality) minor edits|Ready for AG review|Review with Closed Functionality appendix, when ready|
-| [Text / Command-line / Terminal Applications and Interfaces](https://w3c.github.io/wcag2ict/#closed-functionality)|May need to change|Janina has proposed updates, sub-group reviewed and made comments. Awaiting updates based on comments so we can re-review.|
+| [Text / Command-line / Terminal Applications and Interfaces](https://w3c.github.io/wcag2ict/#closed-functionality)|Content changes approved by sub-group|Mary Jo drafting per-SC additional guidance and sub-group will review before sending to full TF.|
 | [Comments on Conformance](https://w3c.github.io/wcag2ict/#comments-on-conformance) minor edits|Ready for AG review|Review when FPWD is being approved|
 | [Comments by Guideline and Success Criterion](https://w3c.github.io/wcag2ict/#comments-by-guideline-and-success-criterion) minor edits| Ready for AG review|Review when FPWD is being approved|
 | [1.3.4 Orientation](https://w3c.github.io/wcag2ict/#orientation)|**Done**|**AG approved on 21 March**|
