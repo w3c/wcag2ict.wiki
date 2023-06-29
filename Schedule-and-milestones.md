@@ -17,8 +17,8 @@ More detailed plan and schedule:
 |4 SC in editor's draft|WCAG2ICT TF|9 Feb. 2023|30 March 2023|**Done**|1.4.12, 1.4.13, 2.5.2 and 2.5.3, Level AAA-only terms, and Abstract.|
 |AG WG review|AG WG|31 March 2023|6 April 2023|**Done**|All content approved with no changes on 11 April 2023.|
 |4 SC in editor's draft|WCAG2ICT TF|9 March 2023|18 May 2023|In progress|Done: 1.4.11, 2.5.1, 4.1.3. In progress: 1.4.10.|
-|AG WG review|AG WG|18 May 2023|22 May 2023|Planned|Survey discussion on 23 May.|
-|Closed Functionality and Appendix A: SC Problematic for Closed Functionality sections|WCAG2ICT TF|13 April 2023|4 May 2023|Planned|Started adding bullets as we go along, analyzing existing guidance to see if additions are needed.|
+|AG WG review|AG WG|11 May 2023|18 May 2023|Planned|Survey discussion planned for 18 July.|
+|Closed Functionality and Appendix A: SC Problematic for Closed Functionality sections|WCAG2ICT TF|13 April 2023|14 July 2023|In progress|Analysis complete, update to existing content ready for TF review. Additional per-SC guidance being drafted and expected to be complete by 14 July. Will then take to the TF for review/approval.|
 |Update to Text / Command-line / Terminal Applications and Interfaces sections|Expert volunteers, WCAG2ICT TF|21 April 2023|30 June 2023|Planned|Weekly calls to work on analysis of applying WCAG SC to these UIs, coming to consensus on analysis results, and drafting content.|
 |Updates to: Comparison, intro, contributors|WCAG2ICT TF|4 May 2023|11 May 2023|Planned|Initial changes done in Feb., needs a 2nd pass|
 |TF CfC for wide review|WCAG2ICT TF|11 May 2023|18 May 2023|Planned|Send to AG WG for approval to publish draft for wide review|
