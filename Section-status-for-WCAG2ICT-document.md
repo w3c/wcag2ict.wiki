@@ -6,7 +6,7 @@ The following table contains status of sections to be current with WCAG 2.1.
 
 | WCAG2ICT Document Section         | Status  | Next Goal |
 | ----------------------------------|---------|-----------|
-| [Abstract](https://w3c.github.io/wcag2ict/#abstract)|Ready for AG review|Review in next AG survey|
+| [Abstract](https://wcag2ict.netlify.app/#abstract)|Ready for AG review|Review in next AG survey|
 | [Status of This Document](https://w3c.github.io/wcag2ict/#sotd)|Ready for AG review|Review when FPWD is being approved|
 | [Introduction - Background](https://w3c.github.io/wcag2ict/#background)|**Done**|**AG approved 21 March**|
 | [Guidance in this document](https://w3c.github.io/wcag2ict/#guidance-in-this-document)|First pass of updates done|Update and AG WG review before public draft released|
