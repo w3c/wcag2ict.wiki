@@ -3,6 +3,7 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 ## Preparation for the 6 July meeting
 * Complete the survey [Review "style property" definition draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-style-property)
 * At least partially complete the survey - it's long! (not due until July 11) [Review draft updates to SC Problematic for Closed Functionality](https://www.w3.org/2002/09/wbs/55145/wcag2ict-sc-problematic-for-closed/).
+* Please complete the survey [WCAG2ICT Weekly Meeting Availability](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-weeks-available/) to indicate what weeks you'll be available for meeting. I've updated the existing availability survey with dates through the end of 2023.
 
 ## Preparation for the 29 June meeting
 * Complete the survey [Continue CSS pixel definition draft review](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-CSS-pixel-definition-round-2/)
