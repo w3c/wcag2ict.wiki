@@ -16,7 +16,7 @@ The following table contains status of sections to be current with WCAG 2.1.
 | [Comparison with the 2013 WCAG2ICT Note](https://wcag2ict.netlify.app/#comparison-with-the-2013-wcag2ict-note)|Ready for AG review|Will be updated for each AG review with added content|
 | [Key Terms and sub-sections](https://wcag2ict.netlify.app/wcag2ict/#key-terms) minor edits, links fixed|TF approved| TF approved on 2 March|
 | [Closed Functionality](https://wcag2ict.netlify.app/wcag2ict/#closed-functionality) minor edits|Ready for AG review|Review with Closed Functionality appendix, when ready|
-| [Text / Command-line / Terminal Applications and Interfaces](https://wcag2ict.netlify.app/wcag2ict/#closed-functionality)|Content changes approved by sub-group|This is in a pull request for the full TF to review & approve.|
+| [Text / Command-line / Terminal Applications and Interfaces](https://wcag2ict.netlify.app/wcag2ict/#closed-functionality)|Content changes approved by sub-group|The first pass is in a pull request for the full TF to review & approve.|
 | [Comments on Conformance](https://wcag2ict.netlify.app/wcag2ict/#comments-on-conformance) minor edits|Ready for AG review|Review when FPWD is being approved|
 | [Comments by Guideline and Success Criterion](https://wcag2ict.netlify.app/#comments-by-guideline-and-success-criterion) minor edits| Ready for AG review|Review when FPWD is being approved|
 | [1.3.4 Orientation](https://wcag2ict.netlify.app/#orientation)|**Done**|**AG approved on 21 March**|
