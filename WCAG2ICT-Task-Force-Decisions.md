@@ -1,12 +1,18 @@
 WCAG2ICT Task Force decisions on this page are recorded as indicted in the [WCAG Decision Policy](http://www.w3.org/WAI/GL/decision-policy).
 ## 2023
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
-
+* 6 July: The following decisions were made regarding notes reviewed in the [1.4.10 Reflow survey](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Reflow-2nd-round/results)
+    * [Do not include additional examples](https://www.w3.org/2023/07/06-wcag2ict-minutes.html#r01) for non-web documentation.
+    * [Incorporate combined proposal for Non-web documents Note 2, copied above.](https://www.w3.org/2023/07/06-wcag2ict-minutes.html#r02)
+    * [Add in Software Note 1 as-is, with an editor's note asking whether the guidance for software is good.](https://www.w3.org/2023/07/06-wcag2ict-minutes.html#r03)
+    *[For software note 2, use option 3 (but save option 1 in case public review or AG WG prefer less fuzzy language)](https://www.w3.org/2023/07/06-wcag2ict-minutes.html#r04)
+    * [Remove Note 2 bullet 1 and incorporate text in Option 3 above, as-is.](https://www.w3.org/2023/07/06-wcag2ict-minutes.html#r05)
+    * [Incorporate edited version of Note 2's 3rd bullet.](https://www.w3.org/2023/07/06-wcag2ict-minutes.html#r06)
+    * [Incorporate Note 3 using option 2 as-is.](https://www.w3.org/2023/07/06-wcag2ict-minutes.html#r07) However, this note has "should" so needs an edit.
 * 29 June: [Replace existing non-web document note for 2.4.8 Target Size (Minimum) with the above version.](https://www.w3.org/2023/06/29-wcag2ict-minutes.html#r01) Exact verbiage is noted in the meeting minutes.
 * 29 June: Regarding survey on CSS Pixel definition (NOTE: Exact verbiage to incorporate is documented in the meeting minutes)
     * [Incorporate Note 2 with edits and the explanation of where 2688 came from, as shown above.](https://www.w3.org/2023/06/29-wcag2ict-minutes.html#r02)
-    * [Incorporate Note 3 with Loic's changes to remove normative language.](https://www.w3.org/2023/06/29-wcag2ict-minutes.html#r03)
-
+    * [Incorporate Note 3 with Loïc's changes to remove normative language.](https://www.w3.org/2023/06/29-wcag2ict-minutes.html#r03)
 * 22 June: Regarding survey on CSS Pixel definition
     * [Incorporate Note 1, as above, provided the examples given do approximate the CSS pixel for the given platforms.](https://www.w3.org/2023/06/22-wcag2ict-minutes.html#r01) Text of the proposal: 
     >Note 1: Non-web software and its accompanying platform software do not use CSS pixel measurements. Therefore, platform-defined density-independent pixel measurements which approximate the CSS reference pixel should be used. Examples of platform-defined density-independent pixel measurements include: points (pt) in iOS and macOS, density-independent pixels (dp) for Android, and effective pixels (epx) for Windows.
