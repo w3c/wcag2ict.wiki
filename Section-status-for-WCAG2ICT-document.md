@@ -21,7 +21,7 @@ The following table contains status of sections to be current with WCAG 2.1.
 | [Comments by Guideline and Success Criterion](https://wcag2ict.netlify.app/#comments-by-guideline-and-success-criterion) minor edits| Ready for AG review|Review when FPWD is being approved|
 | [1.3.4 Orientation](https://wcag2ict.netlify.app/#orientation)|**Done**|**AG approved on 21 March**|
 | [1.3.5 Identify Input Purpose](https://wcag2ict.netlify.app/#identify-input-purpose)|**Done**|**AG approved on 21 March**|
-| [1.4.10 Reflow](https://wcag2ict.netlify.app/#reflow)|TF surveyed, discussing on 6 July|Completed CSS pixel definition work (TF approved 29 June), Completed SC 2.5.8 Target Size (Minimum). Surveyed, majority of comments are editorial, hope to reach consensus on 6 July.|
+| [1.4.10 Reflow](https://wcag2ict.netlify.app/#reflow)|TF surveyed, discussing on 6 July|Completed CSS pixel definition work (TF approved 29 June), Completed SC 2.5.8 Target Size (Minimum). All notes except 2 consensed on 6 July, which haven't been discussed. Will address in 13 July meeting.|
 | [1.4.11 Non-Text Contrast](https://wcag2ict.netlify.app/wcag2ict/#non-text-contrast)|Ready for AG Review|TF approved on 6 April|
 | [1.4.12 Text Spacing](https://wcag2ict.netlify.app/#text-spacing)|**Done**|**AG approved on 11 April**; TF is reviewing "style property" definition|
 | [1.4.13 Content on Hover or Focus](https://wcag2ict.netlify.app/#content-on-hover-or-focus)|**Done**|**AG approved on 11 April**|
