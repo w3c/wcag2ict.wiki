@@ -5,7 +5,7 @@ WCAG2ICT Task Force decisions on this page are recorded as indicted in the [WCAG
     * [Do not include additional examples](https://www.w3.org/2023/07/06-wcag2ict-minutes.html#r01) for non-web documentation.
     * [Incorporate combined proposal for Non-web documents Note 2, copied above.](https://www.w3.org/2023/07/06-wcag2ict-minutes.html#r02)
     * [Add in Software Note 1 as-is, with an editor's note asking whether the guidance for software is good.](https://www.w3.org/2023/07/06-wcag2ict-minutes.html#r03)
-    * [For software note 2, use option 3 (but save option 1 in case public review or AG WG prefer less fuzzy language)](https://www.w3.org/2023/07/06-wcag2ict-minutes.html#r04)
+    * [For software note 2, use option 3 (but save option 1 in case public review or AG WG prefer less fuzzy language)](https://www.w3.org/2023/07/06-wcag2ict-minutes.html#r04) - this is regarding the first sentence of the note.
     * [Remove Note 2 bullet 1 and incorporate text in Option 3 above, as-is.](https://www.w3.org/2023/07/06-wcag2ict-minutes.html#r05)
     * [Incorporate edited version of Note 2's 3rd bullet.](https://www.w3.org/2023/07/06-wcag2ict-minutes.html#r06)
     * [Incorporate Note 3 using option 2 as-is.](https://www.w3.org/2023/07/06-wcag2ict-minutes.html#r07) However, this note has "should" so needs an edit.
