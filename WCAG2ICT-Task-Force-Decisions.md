@@ -1,7 +1,7 @@
 WCAG2ICT Task Force decisions on this page are recorded as indicted in the [WCAG Decision Policy](http://www.w3.org/WAI/GL/decision-policy).
 ## 2023
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
-* 6 July: The following decisions were made regarding notes reviewed in the [1.4.10 Reflow survey](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Reflow-2nd-round/results)
+* 6 July: The following decisions were made regarding notes reviewed in the [1.4.10 Reflow survey](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Reflow-2nd-round/results). The exact verbiage is noted in the minutes.
     * [Do not include additional examples](https://www.w3.org/2023/07/06-wcag2ict-minutes.html#r01) for non-web documentation.
     * [Incorporate combined proposal for Non-web documents Note 2, copied above.](https://www.w3.org/2023/07/06-wcag2ict-minutes.html#r02)
     * [Add in Software Note 1 as-is, with an editor's note asking whether the guidance for software is good.](https://www.w3.org/2023/07/06-wcag2ict-minutes.html#r03)
