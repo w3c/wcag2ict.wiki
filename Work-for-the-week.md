@@ -1,9 +1,9 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 
 ## Preparation for the 13 July meeting
-* Review the [survey results reviewing "style property" definition](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-style-property/results) to prepare for the meeting discussion. 
+* Deadline extended to 12 July: Review the [survey results reviewing "style property" definition](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-style-property/results) to prepare for the meeting discussion. 
 * Complete the survey  - [Review proposal for "set of web pages" definition]() Do this before the next item, as this was a new WCAG 2.1 definition.
-* Complete the survey - Focus first on SC 1.4.10 Reflow and ! [Review draft updates to SC Problematic for Closed Functionality](https://www.w3.org/2002/09/wbs/55145/wcag2ict-sc-problematic-for-closed/)
+* Focus first on SC 1.4.10 Reflow and 2.5.8 Target Size (Minimum) questions in the survey [Review draft updates to SC Problematic for Closed Functionality](https://www.w3.org/2002/09/wbs/55145/wcag2ict-sc-problematic-for-closed/)
 
 ## Preparation for the 6 July meeting
 * Complete the survey [Review "style property" definition draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-style-property)
