@@ -3,7 +3,7 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 ## 13 July Agenda
 * Survey results for Notes 3 & 4: [Review of Proposals for SC 1.4.10 Reflow](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Reflow-2nd-round/results)
 * Survey results: [Review of "style property" definition](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-style-property/results)
-* Survey results: [Review of "set of web pages" definition]()
+* Survey results: [Review of "set of web pages" definition](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-set-of-web-pages-definition/results)
 * Get started on survey results: [Review of proposed updates to SC Problematic for Closed Functionality](https://www.w3.org/2002/09/wbs/55145/wcag2ict-sc-problematic-for-closed/results)
 
 ## 6 July Agenda
