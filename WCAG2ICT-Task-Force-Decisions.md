@@ -1,6 +1,11 @@
 WCAG2ICT Task Force decisions on this page are recorded as indicted in the [WCAG Decision Policy](http://www.w3.org/WAI/GL/decision-policy).
 ## 2023
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
+* 13 July: The following decisions were made:
+    * For 1.4.10 Reflow - [Incorporate Note 3 into the editor’s draft, as noted above in the minutes.](https://www.w3.org/2023/07/13-wcag2ict-minutes.html#r01) and [Incorporate Note 4 option 3 into the editor’s draft, as shown above.](https://www.w3.org/2023/07/13-wcag2ict-minutes.html#r02)
+    * [Incorporate “style property” draft into the editor’s draft, with the edits, as shown in the PR linked above.](https://www.w3.org/2023/07/13-wcag2ict-minutes.html#r03)
+    * For "set of Web pages" the survey indicated approval of "set of documents (non-web)" and "set of software programs" as-is and decided for the "set of Web pages" guidance to [Incorporate Option 3, as is into the editor’s draft.](https://www.w3.org/2023/07/13-wcag2ict-minutes.html#r04)
+    * [Add 1.4.10 Reflow bullet to the closed functionality section, as edited.](https://www.w3.org/2023/07/13-wcag2ict-minutes.html#r05)
 * 6 July: The following decisions were made regarding notes reviewed in the [1.4.10 Reflow survey](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Reflow-2nd-round/results). The exact verbiage is noted in the minutes.
     * [Do not include additional examples](https://www.w3.org/2023/07/06-wcag2ict-minutes.html#r01) for non-web documentation.
     * [Incorporate combined proposal for Non-web documents Note 2, copied above.](https://www.w3.org/2023/07/06-wcag2ict-minutes.html#r02)
