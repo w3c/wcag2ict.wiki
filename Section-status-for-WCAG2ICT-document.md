@@ -10,10 +10,10 @@ The following table contains status of sections to be current with WCAG 2.1.
 | [Status of This Document](https://wcag2ict.netlify.app/wcag2ict/#sotd)|Ready for AG review|Review when FPWD is being approved|
 | [Introduction - Background](https://wcag2ict.netlify.app/#background)|**Done**|**AG approved 21 March**|
 | [Guidance in this document](https://wcag2ict.netlify.app/#guidance-in-this-document)|First pass of updates done|Update and AG WG review before public draft released|
-| [Excluded from Scope](https://wcag2ict.netlify.app/#excluded-from-scope)|Ready for AG review|Review in next AG survey|
-| [Document Overview](https://wcag2ict.netlify.app/#document-overview)|Ready for AG review|Review in next AG survey|
-| [Document Conventions](https://wcag2ict.netlify.app/#document-conventions)|Ready for AG review|Conventions are current with the current document. If formatting changes, this will need to be updated again.|
-| [Comparison with the 2013 WCAG2ICT Note](https://wcag2ict.netlify.app/#comparison-with-the-2013-wcag2ict-note)|Ready for AG review|Will be updated for each AG review with added content|
+| [Excluded from Scope](https://wcag2ict.netlify.app/#excluded-from-scope)|Ready for FPWD|No major updates made.|
+| [Document Overview](https://wcag2ict.netlify.app/#document-overview)|Ready for FPWD|Review in next AG survey|
+| [Document Conventions](https://wcag2ict.netlify.app/#document-conventions)|Ready for publication|Conventions are current with the current document. If formatting changes, this will need to be updated again.|
+| [Comparison with the 2013 WCAG2ICT Note](https://wcag2ict.netlify.app/#comparison-with-the-2013-wcag2ict-note)|Ready for AG review|Gets updated for each AG review with added content|
 | [Key Terms and sub-sections](https://wcag2ict.netlify.app/wcag2ict/#key-terms) minor edits, links fixed|TF approved| TF approved on 2 March|
 | [Closed Functionality](https://wcag2ict.netlify.app/wcag2ict/#closed-functionality) minor edits|Ready for AG review|Review with Closed Functionality appendix, when ready|
 | [Text / Command-line / Terminal Applications and Interfaces](https://wcag2ict.netlify.app/wcag2ict/#closed-functionality)|Content changes approved by sub-group|The first pass is in a pull request for the full TF to review & approve.|
