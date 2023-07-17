@@ -27,7 +27,7 @@ The following table contains status of sections to be current with WCAG 2.1.
 | [1.4.13 Content on Hover or Focus](https://wcag2ict.netlify.app/#content-on-hover-or-focus)|**Done**|**AG approved on 11 April**|
 | [2.1.4 Character Key Shortcuts](https://wcag2ict.netlify.app/#character-key-shortcuts)|**Done**|**AG approved on 21 March**|
 | [Guideline 2.5 Input Modalities](https://wcag2ict.netlify.app/#input-modalities)|**Done**|**AG approved on 21 March**|
-| [2.5.1 Pointer Gestures](https://wcag2ict.netlify.app/#pointer-gestures)|Ready for AG Review|TF approved on 27 April|
+| [2.5.1 Pointer Gestures](https://wcag2ict.netlify.app/#pointer-gestures)|AG Surveying, due 21 July|TF approved on 27 April|
 | [2.5.2 Pointer Cancellation](https://wcag2ict.netlify.app/#pointer-cancellation)|**Done**|**AG approved on 11 April**|
 | [2.5.3 Label in Name](https://wcag2ict.netlify.app/#label-in-name)|**Done**|**AG approved on 11 April**|
 | [2.5.4 Motion Actuation](https://wcag2ict.netlify.app/#motion-actuation)|**Done**|**AG approved on 21 March**|
