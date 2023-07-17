@@ -23,7 +23,7 @@ The following table contains status of sections to be current with WCAG 2.1.
 | [1.3.5 Identify Input Purpose](https://wcag2ict.netlify.app/#identify-input-purpose)|**Done**|**AG approved on 21 March**|
 | [1.4.10 Reflow](https://wcag2ict.netlify.app/#reflow)|AG Surveying, due 21 July|TF approved on 13 July|
 | [1.4.11 Non-Text Contrast](https://wcag2ict.netlify.app/wcag2ict/#non-text-contrast)|AG Surveying, due 21 July|TF approved on 6 April|
-| [1.4.12 Text Spacing](https://wcag2ict.netlify.app/#text-spacing)|**Done**|**AG approved on 11 April**; TF is reviewing "style property" definition|
+| [1.4.12 Text Spacing](https://wcag2ict.netlify.app/#text-spacing)|**Done**|**AG approved on 11 April**|
 | [1.4.13 Content on Hover or Focus](https://wcag2ict.netlify.app/#content-on-hover-or-focus)|**Done**|**AG approved on 11 April**|
 | [2.1.4 Character Key Shortcuts](https://wcag2ict.netlify.app/#character-key-shortcuts)|**Done**|**AG approved on 21 March**|
 | [Guideline 2.5 Input Modalities](https://wcag2ict.netlify.app/#input-modalities)|**Done**|**AG approved on 21 March**|
