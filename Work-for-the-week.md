@@ -3,7 +3,7 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 ## Preparation for the 20 July meeting
 * Complete the survey: [Review draft updates to Text / Command line / Terminal Emulator sections](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-text-cli-terminal-emulator/)
 * Deadline extended to 19 July [Review draft updates to SC Problematic for Closed Functionality](https://www.w3.org/2002/09/wbs/55145/wcag2ict-sc-problematic-for-closed/) 
-* Complete survey [AG WG 3rd content review](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Third-content-review-by-AGWG2/)
+* Due 21 July - Complete survey [AG WG 3rd content review](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Third-content-review-by-AGWG2/)
 
 ## Preparation for the 13 July meeting
 * Deadline extended to 12 July: Review the [survey results reviewing "style property" definition](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-style-property/results) to prepare for the meeting discussion. 
