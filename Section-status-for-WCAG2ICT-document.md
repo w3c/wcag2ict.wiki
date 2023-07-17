@@ -32,8 +32,8 @@ The following table contains status of sections to be current with WCAG 2.1.
 | [2.5.3 Label in Name](https://wcag2ict.netlify.app/#label-in-name)|**Done**|**AG approved on 11 April**|
 | [2.5.4 Motion Actuation](https://wcag2ict.netlify.app/#motion-actuation)|**Done**|**AG approved on 21 March**|
 | [4.1.3 Status Messages](https://wcag2ict.netlify.app/#status-messages)|AG Surveying, due 21 July|TF Approved on 30 March|
-| [Comments on Definitions in the WCAG 2.2 Glossary](https://wcag2ict.netlify.app/#comments-on-definitions-in-the-wcag-2-2-glossary), minor edits|Ready for AG review|Review when FPWD is being approved|
-| [Glossary Items that Apply to All Technologies](https://wcag2ict.netlify.app/#glossary-items-that-apply-to-all-technologies) Editing/reviewing as we add SC with new terms|Ready for AG WG review|Added bounding box, pointer inputs, process, single pointer, state, and  status message|
+| [Comments on Definitions in the WCAG 2.2 Glossary](https://wcag2ict.netlify.app/#comments-on-definitions-in-the-wcag-2-2-glossary)|Ready for FPWD|Minor edit (WCAG 2.2), added editor's note with section status and what's to come.|
+| [Glossary Items that Apply to All Technologies](https://wcag2ict.netlify.app/#glossary-items-that-apply-to-all-technologies)|Ready for FPWD|For WCAG 2.1, added bounding box, pointer inputs, process, single pointer, state, and  status message.|
 | [Glossary Items Used only in AAA Success Criteria](https://wcag2ict.netlify.app/#glossary-items-used-only-in-aaa-success-criteria)|Ready for AG review|Review in next AG survey. Added terms are: motion animation, region, and user inactivity|
 | [Glossary Items with Specific Guidance](https://wcag2ict.netlify.app/#glossary-items-with-specific-guidance) Editing/reviewing as we add SC with new/changed terms|Ongoing|(keyboard shortcut, down-event, up-event, name) AG approved as of 11 April; AG Surveying, due 21 July [CSS Pixel (TF approved 29 June), style property (TF approved 13 July), target, and update to set of web pages (TF approved 13 July)]|
 |[Success Criteria Problematic for Closed Functionality](https://wcag2ict.netlify.app/#success-criteria-problematic-for-closed-functionality), adding bullets for problematic SC as we add new SC|In progress|Laura, Sam, Phil, Gregg, Mary Jo and Olivia Assigned. Completed the [Google spreadsheet](https://docs.google.com/spreadsheets/d/109GqdIBvvL1WRBryJOis7kS6pRGyeIYKpl63QuTIPnI/edit?usp=sharing) analysis of all Level A and AA SC. Updates to per-SC notes has been drafted in a pull request and in a TF survey due 19 July.|
@@ -52,5 +52,6 @@ WCAG 2.2 New/Changed criteria are listed in the following table, as we will not 
 | [3.3.7 Accessible Authentication](https://wcag2ict.netlify.app/#accessible-authentication)|Unassigned|Develop draft|
 | [3.3.9 Redundant Entry](https://wcag2ict.netlify.app/#redundant-entry)|Unassigned|Develop draft|
 | [4.1.1 Parsing (Obsolete and removed)](https://wcag2ict.netlify.app/#parsing)|Unassigned|Develop draft|
+| [Glossary Items that Apply to All Technologies](https://wcag2ict.netlify.app/#glossary-items-that-apply-to-all-technologies)|Unassigned|Add as we add new SCs|There are a few new WCAG 2.2 terms that will be added to this section.|
 
 NOTE: Removed 2.4.11 Focus Appearance from the table since WCAG 2.2 is moving it to AAA. Also removed 2.4.7 Focus Visible from the table since WCAG 2.2 didn't change the text or level as originally planned. 
