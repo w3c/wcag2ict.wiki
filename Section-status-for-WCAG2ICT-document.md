@@ -21,8 +21,8 @@ The following table contains status of sections to be current with WCAG 2.1.
 | [Comments by Guideline and Success Criterion](https://wcag2ict.netlify.app/#comments-by-guideline-and-success-criterion) minor edits| Ready for AG review|Review when FPWD is being approved|
 | [1.3.4 Orientation](https://wcag2ict.netlify.app/#orientation)|**Done**|**AG approved on 21 March**|
 | [1.3.5 Identify Input Purpose](https://wcag2ict.netlify.app/#identify-input-purpose)|**Done**|**AG approved on 21 March**|
-| [1.4.10 Reflow](https://wcag2ict.netlify.app/#reflow)|TF surveyed, plan to complete on 13 July|Completed CSS pixel definition work (TF approved 29 June), Completed SC 2.5.8 Target Size (Minimum). All notes except 2 consensed on 6 July, which haven't been discussed. Will address in 13 July meeting.|
-| [1.4.11 Non-Text Contrast](https://wcag2ict.netlify.app/wcag2ict/#non-text-contrast)|Ready for AG Review|TF approved on 6 April|
+| [1.4.10 Reflow](https://wcag2ict.netlify.app/#reflow)|AG Surveying, due 21 July|Completed CSS pixel definition work (TF approved 29 June), TF approved on 13 July|
+| [1.4.11 Non-Text Contrast](https://wcag2ict.netlify.app/wcag2ict/#non-text-contrast)|AG Surveying, due 21 July|TF approved on 6 April|
 | [1.4.12 Text Spacing](https://wcag2ict.netlify.app/#text-spacing)|**Done**|**AG approved on 11 April**; TF is reviewing "style property" definition|
 | [1.4.13 Content on Hover or Focus](https://wcag2ict.netlify.app/#content-on-hover-or-focus)|**Done**|**AG approved on 11 April**|
 | [2.1.4 Character Key Shortcuts](https://wcag2ict.netlify.app/#character-key-shortcuts)|**Done**|**AG approved on 21 March**|
@@ -31,13 +31,13 @@ The following table contains status of sections to be current with WCAG 2.1.
 | [2.5.2 Pointer Cancellation](https://wcag2ict.netlify.app/#pointer-cancellation)|**Done**|**AG approved on 11 April**|
 | [2.5.3 Label in Name](https://wcag2ict.netlify.app/#label-in-name)|**Done**|**AG approved on 11 April**|
 | [2.5.4 Motion Actuation](https://wcag2ict.netlify.app/#motion-actuation)|**Done**|**AG approved on 21 March**|
-| [4.1.3 Status Messages](https://wcag2ict.netlify.app/#status-messages)|Ready for AG Review|TF Approved on 30 March|
+| [4.1.3 Status Messages](https://wcag2ict.netlify.app/#status-messages)|AG Surveying, due 21 July|TF Approved on 30 March|
 | [Comments on Definitions in the WCAG 2.2 Glossary](https://wcag2ict.netlify.app/#comments-on-definitions-in-the-wcag-2-2-glossary), minor edits|Ready for AG review|Review when FPWD is being approved|
 | [Glossary Items that Apply to All Technologies](https://wcag2ict.netlify.app/#glossary-items-that-apply-to-all-technologies) Editing/reviewing as we add SC with new terms|Ready for AG WG review|Added bounding box, pointer inputs, process, single pointer, state, and  status message|
 | [Glossary Items Used only in AAA Success Criteria](https://wcag2ict.netlify.app/#glossary-items-used-only-in-aaa-success-criteria)|Ready for AG review|Review in next AG survey. Added terms are: motion animation, region, and user inactivity|
-| [Glossary Items with Specific Guidance](https://wcag2ict.netlify.app/#glossary-items-with-specific-guidance) Editing/reviewing as we add SC with new/changed terms|Ongoing|(keyboard shortcut, down-event, up-event, name) AG approved as of 11 April; Ready for AG review (CSS Pixel, target); Ready for TF review (style property)|
-|[Success Criteria Problematic for Closed Functionality](https://wcag2ict.netlify.app/#success-criteria-problematic-for-closed-functionality), adding bullets for problematic SC as we add new SC|In progress|Laura, Sam, Phil, Gregg, Mary Jo and Olivia Assigned. Completed the [Google spreadsheet](https://docs.google.com/spreadsheets/d/109GqdIBvvL1WRBryJOis7kS6pRGyeIYKpl63QuTIPnI/edit?usp=sharing) analysis of all Level A and AA SC. Updates to per-SC notes has been drafted in a pull request and in a TF survey due 12 July.|
-|[Background on Text / Command-line / Terminal Applications and Interfaces](https://wcag2ict.netlify.app/#background-on-text-command-line-terminal-applications-and-interfaces) and its sub-sections|In progress|Janina Sajka, Jason White, Matthew Atkinson, will work with TF members Mitch, Shadi and Mary Jo. Janina updated the existing content in a pull request that needs review/approval of the full TF. We have completed an analysis of all Level A and AA criteria and Mary Jo is drafting potential notes per SC, that will be reviewed by the sub-group starting mid-July.|
+| [Glossary Items with Specific Guidance](https://wcag2ict.netlify.app/#glossary-items-with-specific-guidance) Editing/reviewing as we add SC with new/changed terms|Ongoing|(keyboard shortcut, down-event, up-event, name) AG approved as of 11 April; Ready for AG review (CSS Pixel, style property, target)|
+|[Success Criteria Problematic for Closed Functionality](https://wcag2ict.netlify.app/#success-criteria-problematic-for-closed-functionality), adding bullets for problematic SC as we add new SC|In progress|Laura, Sam, Phil, Gregg, Mary Jo and Olivia Assigned. Completed the [Google spreadsheet](https://docs.google.com/spreadsheets/d/109GqdIBvvL1WRBryJOis7kS6pRGyeIYKpl63QuTIPnI/edit?usp=sharing) analysis of all Level A and AA SC. Updates to per-SC notes has been drafted in a pull request and in a TF survey due 19 July.|
+|[Background on Text / Command-line / Terminal Applications and Interfaces](https://wcag2ict.netlify.app/#background-on-text-command-line-terminal-applications-and-interfaces) and its sub-sections|In progress|Janina Sajka, Jason White, Matthew Atkinson, will work with TF members Mitch, Shadi and Mary Jo. Janina updated the existing content in a pull request that needs review/approval of the full TF. We have completed an analysis of all Level A and AA criteria and Mary Jo is drafting potential notes per SC, that will be reviewed by the sub-group starting late July.|
 |[Acknowledgements](https://wcag2ict.netlify.app/#acknowledgements)|Update list of AG WG contributors|Initial content for all sections complete and up-to-date with contributors as of the 2nd AG WG content review. Will need to update list of AG WG contributors as more reviews are completed.|
 
 ## Second Public Working Draft content
@@ -47,7 +47,7 @@ WCAG 2.2 New/Changed criteria are listed in the following table, as we will not 
 | ----------------------------------|---------|-----------|
 | [2.4.12 Focus Not Obscured (Minimum)](https://wcag2ict.netlify.app/#focus-not-obscured-minimum)|Unassigned|Develop draft|
 | [2.5.7 Dragging Movements](https://wcag2ict.netlify.app/#dragging-movements)|Unassigned|Develop draft|
-| [2.5.8 Target Size (Minimum)](https://wcag2ict.netlify.app/#target-size-minimum)|Ready for AG review|TF approved on 8 June, with an update to one note approved on 29 June.|
+| [2.5.8 Target Size (Minimum)](https://wcag2ict.netlify.app/#target-size-minimum)|AG Surveying, due 21 July|TF approved on 8 June, with an update to one note approved on 29 June.|
 | [3.2.6 Consistent Help](https://wcag2ict.netlify.app/#consistent-help)|Unassigned|Develop draft|
 | [3.3.7 Accessible Authentication](https://wcag2ict.netlify.app/#accessible-authentication)|Unassigned|Develop draft|
 | [3.3.9 Redundant Entry](https://wcag2ict.netlify.app/#redundant-entry)|Unassigned|Develop draft|
