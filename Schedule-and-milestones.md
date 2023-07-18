@@ -16,8 +16,8 @@ More detailed plan and schedule:
 |AG WG review|AG WG|2 March 2023|16 March 2023|**Done**|All content approved, with proposed changes to address comments on 21 March 2023|
 |4 SC in editor's draft|WCAG2ICT TF|9 Feb. 2023|30 March 2023|**Done**|1.4.12, 1.4.13, 2.5.2 and 2.5.3, Level AAA-only terms, and Abstract.|
 |AG WG review|AG WG|31 March 2023|6 April 2023|**Done**|All content approved with no changes on 11 April 2023.|
-|4 SC in editor's draft|WCAG2ICT TF|9 March 2023|18 May 2023|In progress|Done: 1.4.11, 2.5.1, 4.1.3. In progress: 1.4.10.|
-|AG WG review|AG WG|11 May 2023|18 May 2023|Planned|Survey discussion planned for 18 July.|
+|4 SC in editor's draft|WCAG2ICT TF|9 March 2023|18 May 2023|In progress|Done: 1.4.10, 1.4.11, 2.5.1, 4.1.3.|
+|AG WG review|AG WG|14 July 2023|21 May 2023|Planned|Survey discussion planned for 28 July.|
 |Closed Functionality and Appendix A: SC Problematic for Closed Functionality sections|WCAG2ICT TF|13 April 2023|20 July 2023|In progress|Analysis, update to existing content, and additional SC guidance has been drafted. Survey for full TF review is open until 12 July. |
 |Update to Text / Command-line / Terminal Applications and Interfaces sections|Expert volunteers, WCAG2ICT TF|21 April 2023|14 July 2023 |In progress|Analysis complete, update to existing content ready for TF review. Additional per-SC guidance being drafted and expected to be complete by 14 July. Will then take to the TF for review/approval.|
 |Updates to: Comparison, intro, contributors|WCAG2ICT TF|26 June 2023|18 July 2023|In progress|Made another pass of changes 29 June, awaiting final AG WG survey to potentially update list of contributors.|
