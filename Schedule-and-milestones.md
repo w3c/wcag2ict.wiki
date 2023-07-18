@@ -17,12 +17,12 @@ More detailed plan and schedule:
 |4 SC in editor's draft|WCAG2ICT TF|9 Feb. 2023|30 March 2023|**Done**|1.4.12, 1.4.13, 2.5.2 and 2.5.3, Level AAA-only terms, and Abstract.|
 |AG WG review|AG WG|31 March 2023|6 April 2023|**Done**|All content approved with no changes on 11 April 2023.|
 |4 SC in editor's draft|WCAG2ICT TF|9 March 2023|13 July 2023|**Done**|Done: 1.4.10, 1.4.11, 2.5.1, 4.1.3.|
-|AG WG review|AG WG|14 July 2023|21 July 2023|Planned|Survey discussion planned for 28 July.|
+|AG WG review|AG WG|14 July 2023|21 July 2023|In progress|Survey discussion planned for 28 July.|
 |Closed Functionality and Appendix A: SC Problematic for Closed Functionality sections|WCAG2ICT TF|13 April 2023|20 July 2023|In progress|Analysis, update to existing content, and additional SC guidance has been drafted. Survey for full TF review is open until 19 July. |
 |Update to Text / Command-line / Terminal Applications and Interfaces sections|Expert volunteers, WCAG2ICT TF|21 April 2023|30 July 2023 |In progress|Analysis complete, first-pass of updates to existing content in TF review. Additional per-SC guidance being drafted and expected to be complete by 30 July. Will then take to the TF for review/approval.|
 |Updates to: Comparison, intro, contributors|WCAG2ICT TF|26 June 2023|18 July 2023|In progress|Made another pass of changes 29 June, awaiting final AG WG survey to potentially update list of contributors.|
 |TF CfC for wide review|WCAG2ICT TF|27 July 2023|3 August 2023|Planned|Send to AG WG for approval to publish draft for wide review|
-|AG WG review|AG WG|18 May 2023|25 May 2023|In progress|Survey discussion on 30 May.|
+|AG WG review|AG WG|18 May 2023|25 May 2023|Planned|Survey discussion on 30 May.|
 |CfC to publish FPWD|AG WG|30 May 2023|13 June 2023|Planned|Allowing 2 weeks for CfC.|
 |Transition Request for FPWD|TF Facilitator|13 June 2023|20 June 2023|Planned|Need to ensure this timeframe works OK with new process.|
 |FPWD publication process|Facilitator, W3C staff|20 June 2023|5 July 2023|Planned|Need to ensure this timeframe works with new process.|
