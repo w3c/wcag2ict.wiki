@@ -1,5 +1,8 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 
+## Preparation for the 27 July meeting
+* Due 26 July - Complete survey [Review draft updates to SC Problematic for Closed Functionality](https://www.w3.org/2002/09/wbs/55145/wcag2ict-sc-problematic-for-closed/) 
+
 ## Preparation for the 20 July meeting
 * Due 19 July - Complete survey [Review draft updates to Text / Command line / Terminal Emulator sections](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-text-cli-terminal-emulator/)
 * Due 19 July - Complete survey [Review draft updates to SC Problematic for Closed Functionality](https://www.w3.org/2002/09/wbs/55145/wcag2ict-sc-problematic-for-closed/) 
