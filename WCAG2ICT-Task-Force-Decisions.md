@@ -1,6 +1,8 @@
 WCAG2ICT Task Force decisions on this page are recorded as indicted in the [AG WG Decision Policy](http://www.w3.org/WAI/GL/decision-policy).
 ## 2023
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
+* 20 July: [Incorporate the introductory Text / CLI / Terminal Emulator content into the editor’s draft, with the edits and polls results above indicate.](https://www.w3.org/2023/07/20-wcag2ict-minutes#r01)
+* 20 July: [Incorporate the Background on Text / CLI / Terminal Emulators updates as-is into the editor’s draft, and capture proposed edits in Mitch’s GitHub content for a later update.](https://www.w3.org/2023/07/20-wcag2ict-minutes#r02)
 * 13 July: The following decisions were made:
     * For 1.4.10 Reflow - [Incorporate Note 3 into the editor’s draft, as noted above in the minutes.](https://www.w3.org/2023/07/13-wcag2ict-minutes.html#r01) and [Incorporate Note 4 option 3 into the editor’s draft, as shown above.](https://www.w3.org/2023/07/13-wcag2ict-minutes.html#r02)
     * [Incorporate “style property” draft into the editor’s draft, with the edits, as shown in the PR linked above.](https://www.w3.org/2023/07/13-wcag2ict-minutes.html#r03)
