@@ -1,6 +1,8 @@
 WCAG2ICT Task Force decisions on this page are recorded as indicted in the [AG WG Decision Policy](http://www.w3.org/WAI/GL/decision-policy).
 ## 2023
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
+* 27 July: [WCAG2ICT TF supports the publishing of the FPWD](https://www.w3.org/2023/07/27-wcag2ict-minutes.html#r01)
+* 27 July: [Incorporate the proposed updates for the above list of SC as-is.](https://www.w3.org/2023/07/27-wcag2ict-minutes.html#r02) (only item in list was 2.4.5 Motion Actuation)
 * 20 July: [Incorporate the introductory Text / CLI / Terminal Emulator content into the editor’s draft, with the edits and polls results above indicate.](https://www.w3.org/2023/07/20-wcag2ict-minutes#r01)
 * 20 July: [Incorporate the Background on Text / CLI / Terminal Emulators updates as-is into the editor’s draft, and capture proposed edits in Mitch’s GitHub content for a later update.](https://www.w3.org/2023/07/20-wcag2ict-minutes#r02)
 * 13 July: The following decisions were made:
