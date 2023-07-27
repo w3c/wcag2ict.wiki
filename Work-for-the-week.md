@@ -1,6 +1,6 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 
-## Preparation for the 27 July meeting
+## Preparation for the 3 August meeting
 * Due 2 August - Complete survey [Review draft definition for 'closed functionality'](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-closed-functionality/) 
 
 ## Preparation for the 27 July meeting
