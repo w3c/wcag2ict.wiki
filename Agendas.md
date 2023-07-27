@@ -2,7 +2,7 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 
 ## 3 August Agenda
 * Announcements
-* Survey results: [WCAG2ICT - Review proposed key term 'closed functionality'](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-closed-functionality/results)
+* Survey results: [Review proposed key term 'closed functionality'](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-closed-functionality/results)
 * Survey results: [Review draft updates to SC Problematic for Closed Functionality](https://www.w3.org/2002/09/wbs/55145/wcag2ict-sc-problematic-for-closed/results)
 
 
