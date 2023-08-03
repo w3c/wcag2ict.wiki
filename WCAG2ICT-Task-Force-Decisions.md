@@ -1,7 +1,7 @@
 WCAG2ICT Task Force decisions on this page are recorded as indicted in the [AG WG Decision Policy](http://www.w3.org/WAI/GL/decision-policy).
 ## 2023
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
-* 3 August: The following decisions were made regarding proposed content updates to the SC problematic for Closed Functionality section. The text in the options are documented in the [meeting minutes](https://www.w3.org/2023/08/03-wcag2ict-minutes.html):
+* 3 August: The following decisions were made regarding proposed content updates to the SC problematic for Closed Functionality section. The exact text in the options are documented in the [meeting minutes](https://www.w3.org/2023/08/03-wcag2ict-minutes.html):
     * [Incorporate the key term “closed functionality” as proposed.](https://www.w3.org/2023/08/03-wcag2ict-minutes.html#r01)
     * [Use the drafted Introductory sentence, with the edits in Option 2, shown above.](https://www.w3.org/2023/08/03-wcag2ict-minutes.html#r02)
     * [Use the drafted Introductory sentence Option 2 as-is, shown above.](https://www.w3.org/2023/08/03-wcag2ict-minutes.html#r03)
