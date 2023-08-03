@@ -1,6 +1,12 @@
 WCAG2ICT Task Force decisions on this page are recorded as indicted in the [AG WG Decision Policy](http://www.w3.org/WAI/GL/decision-policy).
 ## 2023
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
+* 3 August: The following decisions were made using text documented in the [meeting minutes](https://www.w3.org/2023/08/03-wcag2ict-minutes.html):
+    * [Incorporate the key term “closed functionality” as proposed.](https://www.w3.org/2023/08/03-wcag2ict-minutes.html#r01)
+    * [Use the drafted Introductory sentence, with the edits in Option 2, shown above.](https://www.w3.org/2023/08/03-wcag2ict-minutes.html#r02)
+    * [Use the drafted Introductory sentence Option 2 as-is, shown above.](https://www.w3.org/2023/08/03-wcag2ict-minutes.html#r03)
+    * [Incorporate 1.2.1 and 1.2.3 using option 3 above, as-is](https://www.w3.org/2023/08/03-wcag2ict-minutes.html#r04)
+    * [Update 1.3.4 Orientation bullet using Option 3 above](https://www.w3.org/2023/08/03-wcag2ict-minutes.html#r05)
 * 27 July: [WCAG2ICT TF supports the publishing of the FPWD](https://www.w3.org/2023/07/27-wcag2ict-minutes.html#r01)
 * 27 July: [Incorporate the proposed updates for the above list of SC as-is.](https://www.w3.org/2023/07/27-wcag2ict-minutes.html#r02) (only item in list was 2.4.5 Motion Actuation)
 * 20 July: [Incorporate the introductory Text / CLI / Terminal Emulator content into the editor’s draft, with the edits and polls results above indicate.](https://www.w3.org/2023/07/20-wcag2ict-minutes#r01)
