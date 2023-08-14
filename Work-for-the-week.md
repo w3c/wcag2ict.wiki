@@ -1,10 +1,10 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 
 ## Preparation for the 17 August meeting
-* Be familiar with suggested changes per the [closed functionality survey results](https://www.w3.org/2002/09/wbs/55145/wcag2ict-sc-problematic-for-closed/results) starting with SC 1.4.10 Reflow to help us move more quickly through the discussion and options for changes.
+* Be familiar with suggested changes per the [closed functionality survey results](https://www.w3.org/2002/09/wbs/55145/wcag2ict-sc-problematic-for-closed/results), starting with SC 1.4.10 Reflow, to help us move more quickly through the discussion and options for changes.
 
 ## Preparation for the 10 August meeting
-* Be familiar with suggested changes per the [closed functionality survey results](https://www.w3.org/2002/09/wbs/55145/wcag2ict-sc-problematic-for-closed/results) starting with SC 1.3.5 Identify Input Purpose to help us move more quickly through the discussion and options for changes.
+* Be familiar with suggested changes per the [closed functionality survey results](https://www.w3.org/2002/09/wbs/55145/wcag2ict-sc-problematic-for-closed/results), starting with SC 1.3.5 Identify Input Purpose, to help us move more quickly through the discussion and options for changes.
 
 ## Preparation for the 3 August meeting
 * Due 2 August - Complete survey [Review draft definition for 'closed functionality'](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-closed-functionality/) 
