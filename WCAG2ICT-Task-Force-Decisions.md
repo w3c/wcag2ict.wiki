@@ -1,7 +1,7 @@
 WCAG2ICT Task Force decisions on this page are recorded as indicted in the [AG WG Decision Policy](http://www.w3.org/WAI/GL/decision-policy).
 ## 2023
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
-* 10 August: The following decisions were made regarding proposed content updates to the SC problematic for Closed Functionality section. The exact text in the options are documented in the [meeting minutes](https://www.w3.org/2023/08/03-wcag2ict-minutes.html):
+* 10 August: The following decisions were made regarding proposed content updates to the SC problematic for Closed Functionality section. The exact text in the options are documented in the [meeting minutes](https://www.w3.org/2023/08/10-wcag2ict-minutes):
     * [Update 1.3.5 bullet as edited above](https://www.w3.org/2023/08/10-wcag2ict-minutes#r01)
     * [Update 1.4.2 Audio Control bullet using Option 2 above](https://www.w3.org/2023/08/10-wcag2ict-minutes#r02)
     * [Update 1.4.3 and 1.4.11 bullets using text posted above](https://www.w3.org/2023/08/10-wcag2ict-minutes#r03)
