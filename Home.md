@@ -19,6 +19,8 @@ Meetings are held weekly on Thursdays 10 AM Eastern. Please send any messages of
 ## Email Communication
 Task Force communication should go through the WCAG2ICT list [public-wcag2ict-tf@w3.org](public-wcag2ict-tf@w3.org) and is archived in the [public list server](http://lists.w3.org/Archives/Public/public-wcag2ict-tf/).
 
+Comments on our public drafts can be submitted either to our GitHub repository by opening a [new issue](https://github.com/w3c/wcag2ict/issues/new) or via email to the public-wcag2ict-comments@w3c.org email address. Anyone can view emailed comments in the W3C [public-wcag2ict-comments](https://lists.w3.org/Archives/Public/public-wcag2ict-comments) mail archive.
+
 ## WCAG2ICT Project
 * GitHub 
     * [WCAG2ICT repository](https://github.com/w3c/wcag2ict)
