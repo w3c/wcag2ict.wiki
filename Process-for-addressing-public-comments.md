@@ -10,7 +10,7 @@ As for responding to submitted comments, here's the process I propose, though I 
     * **Within 1 week of receipt** Open an issue in GitHub (if the submission came through the public comment email), and add in the text from the email submission, the contact email, and a link to the item in the public mailing list from where it originated.
     
         **NOTE:** If there are multiple comments listed in the email for multiple sections, we need to split the comments into multiple issues.
-    * **Within 2-3 weeks of receipt** Draft an answer and potentially propose changes to the draft to address the issue (either via a PR or in the issue, labeled **DRAFT RESPONSE**.) 
+    * **Within 2-3 weeks of receipt** Draft an answer and potentially propose changes to the draft to address the issue (In the issue, labeled **DRAFT RESPONSE** and if there's a draft PR, include a link to it.) 
     * **Within 3-5 weeks of receipt** The TF reviews and approves the answer and/or changes to the document. 
     * Once the TF has approved the response, add the response to the GitHub issue and send an email to the sender (if the issue was originally submitted via the comments email list).
     * Await a response from the submitter whether this is acceptable or not. 
