@@ -4,7 +4,7 @@ Whenever we have a draft under public review, time will be allotted in weekly me
  
 As for responding to submitted comments, a little process is necessary. Here’s what I propose, though I welcome feedback for improvements:
 1. The facilitator will make an initial generic response to the sender within 2-3 days of receiving notification of the comment. The generic response will be similar to the following, as is appropriate to the comment(s): 
->"Thank you for taking the time to review the WCAG2ICT public draft. Our task force will review your comment(s) and develop a response  that we hope will address your concern(s)." 
+    >"Thank you for taking the time to review the WCAG2ICT public draft. Our task force will review your comment(s) and develop a response  that we hope will address your concern(s)." 
 1. The facilitator will bring new issues submitted to the attention of the Task Force in the next weekly TF meeting.
 1. Someone from the Task Force will self-assign to:
     * If the submission came through the public comment email, open an issue in GitHub and add the text and link to the comment in the public mailing list where it originated.
