@@ -1,4 +1,4 @@
-The W3C has a published [Process for Formally Addressing an Issue](https://www.w3.org/2021/Process-20211102/#formal-address). This process uses the guidance there and makes the expectations for our TF and timing of responding to issues clearer.
+The W3C has a published [Process for Formally Addressing an Issue](https://www.w3.org/2021/Process-20211102/#formal-address). This process uses the guidance there and sets expectations for our TF and timing of responding to issues clearer.
 
 Whenever we have a draft under public review, time will be allotted in weekly meetings to address any public comments received. I will be monitoring for those, but if you wish to manually check, here is a link to the WCAG2ICT comments mailing list archives: https://lists.w3.org/Archives/Public/public-wcag2ict-comments/.  Comments also may appear in the GitHub issues list for our WCAG2ICT repository which I plan to tag with "public comment".
  
