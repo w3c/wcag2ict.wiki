@@ -7,7 +7,7 @@ As for responding to submitted comments, a little process is necessary. Here’s
     >"Thank you for taking the time to review the WCAG2ICT public draft. Our task force will review your comment(s) and develop a response  that we hope will address your concern(s)." 
 1. The facilitator will bring new issues submitted to the attention of the Task Force in the next weekly TF meeting.
 1. Someone from the Task Force will self-assign to:
-    * If the submission came through the public comment email, open an issue in GitHub and add the text and link to the comment in the public mailing list where it originated.
+    * Open an issue in GitHub (if the submission came through the public comment email), and add in the text of the email submission, the contact email, and a link to the item in the public mailing list from where it originated.
     * Draft an answer and potentially propose changes to the draft to address the issue (either via a PR or via our WIKI) NOTE: Please refrain from posting an answer on the issue until the Task Force has reviewed and approved the response.
     * Once the TF has approved the response, add the response to the GitHub issue and send an email to the sender (if the issue was originally submitted via the comments email list).
     * Await a response from the submitter whether this is acceptable or not. 
