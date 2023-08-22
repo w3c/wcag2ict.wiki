@@ -11,7 +11,7 @@ As for responding to submitted comments, here's the process I propose, though I 
     
         **NOTE:** If there are multiple comments listed in the email for multiple sections, we need to split the comments into multiple issues.
     * **Within 2-3 weeks of receipt** Draft an answer and potentially propose changes to the draft to address the issue (In the issue, labeled **DRAFT RESPONSE** and if there's a draft PR, include a link to it.) 
-    * **Within 3-5 weeks of receipt** The TF reviews and approves the answer and/or changes to the document. 
+    * **Within 3-5 weeks of receipt** The TF reviews and approves the answer and, if any, proposed changes to the document. 
     * Once the TF has approved the response, add the response to the GitHub issue and send an email to the sender (if the issue was originally submitted via the comments email list).
     * Await a response from the submitter whether this is acceptable or not. 
         * **If accepted:** Take appropriate action to either further tweak changes to the WCAG2ICT document and/or close the issue, if accepted. 
