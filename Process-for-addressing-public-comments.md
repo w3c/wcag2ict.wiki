@@ -5,16 +5,16 @@ The WCAG2ICT Task Force process for addressing public comments is as follows:
 Whenever we have a draft under public review, time will be allotted in weekly meetings to address any public comments received. I will be monitoring for those, but if you wish to manually check, here is a link to the WCAG2ICT comments mailing list archives: https://lists.w3.org/Archives/Public/public-wcag2ict-comments/.  Comments also may appear in the GitHub issues list for our WCAG2ICT repository which I plan to tag with "public comment".
  
 Responding to public comments:
-1. **Within 2-3 days of receipt** The facilitator will make an initial generic response to the sender. The generic response will be similar to the following, as is appropriate to the comment(s): 
+1. **[Within 2-3 days of receipt]** The facilitator will make an initial generic response to the sender. The generic response will be similar to the following, as is appropriate to the comment(s): 
     >"Thank you for taking the time to review the WCAG2ICT public draft. Our task force will review your comment(s) and develop a response  that we hope will address your concern(s)." 
-1. **Within 1 week of receipt** The facilitator will bring new issues submitted to the attention of the Task Force in the next weekly TF meeting.
+1. **[Within 1 week of receipt]** The facilitator will bring new issues submitted to the attention of the Task Force in the next weekly TF meeting.
 1. Someone from the Task Force will self-assign to:
-    * **Within 1 week of receipt** Open an issue in GitHub (if the submission came through the public comment email), and add in the text from the email submission, the contact email, and a link to the item in the public mailing list from where it originated.
+    * **[Within 1 week of receipt]** Open an issue in GitHub (if the submission came through the public comment email), and add in the text from the email submission, the contact email, and a link to the item in the public mailing list from where it originated.
     
         **NOTE:** If there are multiple comments listed in the email for multiple sections, we need to split the comments into multiple issues.
-    * **Within 2-3 weeks of receipt** Draft an answer and potentially propose changes to the draft to address the issue (In the issue, labeled **DRAFT RESPONSE** and if there's a draft PR, include a link to it.) 
-    * **Within 3-5 weeks of receipt** The TF reviews and approves the answer and, if any, proposed changes to the document. 
-    * Once the TF has approved the response, add the response to the GitHub issue and send an email to the sender (if the issue was originally submitted via the comments email list).
+    * **[Within 2-3 weeks of receipt]** Draft an answer and potentially propose changes to the draft to address the issue (In the issue, labeled **DRAFT RESPONSE** and if there's a draft PR, include a link to it.) 
+    * **[Within 3-5 weeks of receipt]** The TF reviews and approves the answer and, if any, proposed changes to the document. 
+    * Once the TF has approved the response, add the response to the GitHub issue. If the issue was originally submitted via the comments email list, also send an email addressed to the sender and copy the [public-wcag2ict-comments@w3.org](mailto:public-wcag2ict-comments@w3.org).
     * Await a response from the submitter whether this is acceptable or not. 
         * **If accepted:** Take appropriate action to either further tweak changes to the WCAG2ICT document and/or close the issue, if accepted. 
         * **If not accepted:** Try to further understand their concerns and attempt rework of response or document changes and, once again seek TF approval and send the response to the issue submitter once the TF approves the newer response.
