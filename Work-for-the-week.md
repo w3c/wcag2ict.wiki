@@ -2,7 +2,7 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 
 ## Preparation for the 31 August meeting
 * Read the two follow-up email from Craig Keefner and the proposed response which was added to the existing issue [comment](https://github.com/w3c/wcag2ict/issues/215#issuecomment-1693938952). Suggest edits or make comments by 30 Aug at midnight Eastern.
-* Due 30 Aug.: Complete the 2 question [Closed functionality survey - updated proposals](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-closed-number-2) that has newer proposed language for 1.3.2 Meaningful Sequence and 1.4.12 Text Spacing. 
+* Due 30 August: Complete the 2 question [Closed functionality survey - updated proposals](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-closed-number-2) that has newer proposed language for 1.3.2 Meaningful Sequence and 1.4.12 Text Spacing. 
 
 ## Preparation for the 24 August meeting
 * Read the proposed [process for addressing public comments](https://github.com/w3c/wcag2ict/wiki/Process-for-addressing-public-comments) and if you have suggested improvements or need clarification, we'll discuss in the meeting.
