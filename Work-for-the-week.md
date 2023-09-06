@@ -1,5 +1,9 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 
+## Preparation for the 7 September meeting
+* Read the [updated draft response](https://github.com/w3c/wcag2ict/issues/215#issuecomment-1693938952) to Craig Keefner and respond to CfC to send the response to him. 
+* Be familiar with suggested changes per the closed functionality survey results, starting with [SC 1.4.13 Content on Hover or Focus](https://www.w3.org/2002/09/wbs/55145/wcag2ict-sc-problematic-for-closed/results#xq14).
+
 ## Preparation for the 31 August meeting
 * Read the two follow-up email from Craig Keefner and the proposed response which was added to the existing issue [comment](https://github.com/w3c/wcag2ict/issues/215#issuecomment-1693938952). Suggest edits or make comments by 30 Aug at midnight Eastern.
 * Due 30 August: Complete the 2 question [Closed functionality survey - updated proposals](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-closed-number-2) that has newer proposed language for 1.3.2 Meaningful Sequence and 1.4.12 Text Spacing. 
