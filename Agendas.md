@@ -1,5 +1,10 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
 
+## 7 September Agenda
+* Announcements
+* Public comments on the FPWD, including resolution to send updated response to Craig Keefner 
+* Survey results: [Review draft updates to SC Problematic for Closed Functionality](https://www.w3.org/2002/09/wbs/55145/wcag2ict-sc-problematic-for-closed/results) - starting at [SC 1.4.13 Content on Hover or Focus](https://www.w3.org/2002/09/wbs/55145/wcag2ict-sc-problematic-for-closed/results#xq14)
+
 ## 31 August Agenda
 * Announcements
 * Public comments on the FPWD
