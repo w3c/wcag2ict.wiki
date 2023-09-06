@@ -105,7 +105,7 @@ For those who are assigned to the Closed Functionality issue, begin filling in t
 * Contribute to the [Closed Functionality discussion topic](https://github.com/w3c/wcag2ict/discussions/146)
 * Due 19 April - Complete the survey [2.5.1 Pointer Gestures readiness to incorporate into editor's draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-pointer-gestures/)
 
-## Preparation for the 6 April meeting
+## Preparation for the 13 April meeting
 Surveys due by Midnight Eastern on 12 April:
 * [SC 1.4.10 Reflow - readiness to incorporate into editor's draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Reflow)
 
