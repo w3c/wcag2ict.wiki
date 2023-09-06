@@ -53,7 +53,7 @@ WCAG 2.2 New/Changed criteria are listed in the following table, as we will not 
 |[Closed Functionality](https://www.w3.org/TR/wcag2ict-22/#closed-functionality)|Unassigned|Address Public comment from [Issue 217](https://github.com/w3c/wcag2ict/issues/217)|
 | [2.4.12 Focus Not Obscured (Minimum)](https://wcag2ict.netlify.app/#focus-not-obscured-minimum)|Unassigned|Develop draft|
 | [2.5.7 Dragging Movements](https://wcag2ict.netlify.app/#dragging-movements)|Unassigned|Develop draft|
-| [2.5.8 Target Size (Minimum)](https://wcag2ict.netlify.app/#target-size-minimum)|**Done**|AG approved on 25 July|
+| [2.5.8 Target Size (Minimum)](https://wcag2ict.netlify.app/#target-size-minimum)|**Done**|**AG approved on 25 July**|
 | [3.2.6 Consistent Help](https://wcag2ict.netlify.app/#consistent-help)|Unassigned|Develop draft|
 | [3.3.7 Accessible Authentication](https://wcag2ict.netlify.app/#accessible-authentication)|Unassigned|Develop draft|
 | [3.3.9 Redundant Entry](https://wcag2ict.netlify.app/#redundant-entry)|Unassigned|Develop draft|
