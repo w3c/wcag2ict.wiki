@@ -48,7 +48,7 @@ WCAG 2.2 New/Changed criteria are listed in the following table, as we will not 
 | [Document Conventions](https://wcag2ict.netlify.app/#document-conventions)|Editor's task|Update conventions so they are current with the current document.|
 | [2.4.12 Focus Not Obscured (Minimum)](https://wcag2ict.netlify.app/#focus-not-obscured-minimum)|Unassigned|Develop draft|
 | [2.5.7 Dragging Movements](https://wcag2ict.netlify.app/#dragging-movements)|Unassigned|Develop draft|
-| [2.5.8 Target Size (Minimum)](https://wcag2ict.netlify.app/#target-size-minimum)|AG surveying, due 21 July|TF approved on 8 June, with an update to one note approved on 29 June.|
+| [2.5.8 Target Size (Minimum)](https://wcag2ict.netlify.app/#target-size-minimum)|**Done**|AG approved on 25 July|
 | [3.2.6 Consistent Help](https://wcag2ict.netlify.app/#consistent-help)|Unassigned|Develop draft|
 | [3.3.7 Accessible Authentication](https://wcag2ict.netlify.app/#accessible-authentication)|Unassigned|Develop draft|
 | [3.3.9 Redundant Entry](https://wcag2ict.netlify.app/#redundant-entry)|Unassigned|Develop draft|
