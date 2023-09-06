@@ -55,7 +55,7 @@ WCAG 2.2 New/Changed criteria are listed in the following table, as we will not 
 | [1.4.12 Text Spacing](https://www.w3.org/TR/wcag2ict-22/#text-spacing)|Drafting|Draft started to address public comment in [Issue 216](https://github.com/w3c/wcag2ict/issues/216)|
 | [2.4.11 Focus Not Obscured (Minimum)](https://wcag2ict.netlify.app/#focus-not-obscured-minimum)|Unassigned|Develop draft|
 | [2.5.7 Dragging Movements](https://wcag2ict.netlify.app/#dragging-movements)|Unassigned|Develop draft|
-| [2.5.8 Target Size (Minimum)](https://wcag2ict.netlify.app/#target-size-minimum)|**Done - main SC guidance**; need Closed Functionality bullet update|**AG approved on 25 July*;Need to develop bullet for SC problematic for Closed Functionality section per [issue 80 comment](https://github.com/w3c/wcag2ict/issues/80#issuecomment-1634543924)|
+| [2.5.8 Target Size (Minimum)](https://wcag2ict.netlify.app/#target-size-minimum)|**Done - main SC guidance**; need Closed Functionality bullet update|**AG approved on 25 July**; Need to develop bullet for SC problematic for Closed Functionality section per [issue 80 comment](https://github.com/w3c/wcag2ict/issues/80#issuecomment-1634543924)|
 | [3.2.6 Consistent Help](https://wcag2ict.netlify.app/#consistent-help)|Assigned|Develop draft|
 | [3.3.7 Redundant Entry](https://wcag2ict.netlify.app/#redundant-entry)|Drafted|TF will review once WCAG 2.2 reaches Recommendation|
 | [3.3.8 Accessible Authentication (Minimum)](https://wcag2ict.netlify.app/#accessible-authentication-minimum)|Assigned, not drafted|Develop draft|
