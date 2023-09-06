@@ -1,5 +1,9 @@
 This page contains links to and status of all of the Editor's draft sections and new WCAG 2.1 SC guidance in the current Editor's draft so the group can easily see the status of just those items. Sections preceded by **Done** have completed all AG WG reviews and are ready to incorporate into the next public draft.
 
+Tables with work items for the working drafts and final version are below:
+- [First Public Working Draft plan](#first-public-working-draft-content)
+- [Second Public Working Draft plan](#second-public-working-draft-content)
+
 ## First Public Working Draft content
 
 The following table contains status of sections to be current with WCAG 2.1.
