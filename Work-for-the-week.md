@@ -1,7 +1,7 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 
 ## Preparation for the 7 September meeting
-* Read the [updated draft response](https://github.com/w3c/wcag2ict/issues/215#issuecomment-1693938952) to Craig Keefner and respond to CfC to send the response to him. 
+* Read the [clause to add to the draft response](https://github.com/w3c/wcag2ict/issues/215#issuecomment-1701571678) to Craig Keefner, based on our discussion last week, and respond to CfC to send the response to him. 
 * Be familiar with suggested changes per the closed functionality survey results, starting with [SC 1.4.13 Content on Hover or Focus](https://www.w3.org/2002/09/wbs/55145/wcag2ict-sc-problematic-for-closed/results#xq14).
 
 ## Preparation for the 31 August meeting
