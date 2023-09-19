@@ -1,5 +1,11 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 
+## Preparation for the 21 September meeting
+* Read the three additional follow-up responses from Craig Keefner which is on my [response thread](https://lists.w3.org/Archives/Public/public-wcag2ict-comments/2023Sep/thread.html). I'll be asking for agreement that these do not require further response other than to note their existence in the issue.
+* Be familiar with suggested changes per the closed functionality survey results, starting with [SC 2.4.1 Bypass Blocks](https://www.w3.org/2002/09/wbs/55145/wcag2ict-sc-problematic-for-closed/results#xq16)
+
+## NO MEETING 14 SEPTEMBER
+
 ## Preparation for the 7 September meeting
 * Read the [clause to add to the draft response](https://github.com/w3c/wcag2ict/issues/215#issuecomment-1701571678) to Craig Keefner, based on our discussion last week, and respond to CfC to send the response to him. 
 * Be familiar with suggested changes per the closed functionality survey results, starting with [SC 1.4.13 Content on Hover or Focus](https://www.w3.org/2002/09/wbs/55145/wcag2ict-sc-problematic-for-closed/results#xq14).
