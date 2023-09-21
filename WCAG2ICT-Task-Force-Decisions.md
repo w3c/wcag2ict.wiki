@@ -1,6 +1,8 @@
 WCAG2ICT Task Force decisions on this page are recorded as indicted in the [AG WG Decision Policy](http://www.w3.org/WAI/GL/decision-policy).
 ## 2023
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
+* 21 September: [Additional email in response to Mary Jo’s email on 7 Sept. need no further response.](https://www.w3.org/2023/09/21-wcag2ict-minutes.html#r01)
+* 21 September: [Update 2.4.1 Bypass Blocks bullet using Option 2 as shown in the minutes.](https://www.w3.org/2023/09/21-wcag2ict-minutes.html#r02)
 * 7 September: [Send response on kiosk comment received on 15 August, as updated with the additional comment.](https://www.w3.org/2023/09/07-wcag2ict-minutes.html#r01)
 * 7 September: [Update 1.4.13 Content on Hover or Focus - remove the bullet.](https://www.w3.org/2023/09/07-wcag2ict-minutes.html#r02)
 * 31 August: [Incorporate option 5 above, as is for 1.3.2 Meaningful Sequence. Editors will edit overall Closed functionality section for consistency later and bring those back to the group.](https://www.w3.org/2023/08/31-wcag2ict-minutes#r01)
