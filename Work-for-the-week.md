@@ -2,6 +2,7 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 
 ## Preparation for the 28 September meeting
 * Be familiar with suggested changes per the closed functionality survey results, starting with [SC 2.4.2 Page Titled](https://www.w3.org/2002/09/wbs/55145/wcag2ict-sc-problematic-for-closed/results#xq17)
+* Due 4 October: [Survey on 3.3.7 Redundant Entry](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-redundant-entry/)
 
 ## Preparation for the 21 September meeting
 * Read the three additional follow-up responses from Craig Keefner which is on my [response thread](https://lists.w3.org/Archives/Public/public-wcag2ict-comments/2023Sep/thread.html). I'll be asking for agreement that these do not require further response other than to note their existence in the issue.
