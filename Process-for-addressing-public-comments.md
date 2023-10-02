@@ -6,7 +6,7 @@ Whenever the TF has a draft under public review, time will be allotted in weekly
  
 Responding to public comments:
 1. **[Within 2-3 days of receipt]** The TF facilitator will make an initial generic response to the sender. The generic response will be similar to the following, as is appropriate to the comment(s): 
-    >"Thank you for taking the time to review the WCAG2ICT public draft. Our task force will review your comment(s) and develop a response  that we hope will address your concern(s)." 
+    >"Thank you for taking the time to review the WCAG2ICT public draft. Our task force will review your comment(s) and develop a response that we hope will address your concern(s). The response will be drafted in a comment on this issue, marked, **DRAFT RESPONSE** until the Task Force reaches consensus." 
 1. **[Within 1 week of receipt]** The TF facilitator will bring new issues submitted to the attention of the Task Force in the next weekly TF meeting.
 1. Someone from the Task Force will self-assign to:
     * **[Within 1 week of receipt]** Open an issue in GitHub (if the submission came through the public comment email), and add in the text from the email submission, the contact email, and a link to the item in the public mailing list from where it originated.
