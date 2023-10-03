@@ -1,5 +1,12 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
 
+## 5 October Agenda
+* Announcements
+* Public comments on the FPWD
+    * Topic: New issues opened last week
+    * Topic: [Issue #232 2.2.2 Pause, Stop Hide](https://github.com/w3c/wcag2ict/issues/232) and the draft response in Mary Jo's comment.
+* [Survey on 3.3.7 Redundant Entry](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-redundant-entry/)
+
 ## 28 September Agenda
 * Announcements
 * Public comments on the FPWD
