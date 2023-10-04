@@ -3,6 +3,7 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 ## Preparation for the 5 October meeting
 * Due 4 October: [Survey on 3.3.7 Redundant Entry](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-redundant-entry/)
 * Due by 5 October meeting: Review [Issue #232 2.2.2 Pause, Stop Hide](https://github.com/w3c/wcag2ict/issues/232) and the draft response in Mary Jo's comment.
+* Due by 5 October meeting: Review [Issue #231 1.4.12 Text Spacing](https://github.com/w3c/wcag2ict/issues/231), the draft response from Phil and further comments afterwards.
 
 **Other work:** Due 11 October: Complete survey on [Closed functionality: SCs 2.1.1, 2.4.2, and 2.4.5](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-closed-round2/) 
 
