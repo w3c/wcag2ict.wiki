@@ -2,6 +2,7 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 
 ## Preparation for the 12 October meeting
 * Due 11 Oct.: Complete survey on [Closed functionality: SCs 2.1.1, 2.4.2, and 2.4.5](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-closed-round2/)
+* Participate in [Discussion on 4.1.1 Parsing](https://github.com/w3c/wcag2ict/discussions/220)
 * Self-assign issues to address [FPWD public comments](https://github.com/w3c/wcag2ict/issues?q=is%3Aissue+is%3Aopen+label%3AFPWD) and [WCAG 2.2 SCs](https://github.com/w3c/wcag2ict/issues?q=is%3Aissue+is%3Aopen+label%3A%22WCAG+2.2%22)
 
 ## Preparation for the 5 October meeting
