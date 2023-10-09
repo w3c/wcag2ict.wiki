@@ -1,6 +1,10 @@
 WCAG2ICT Task Force decisions on this page are recorded as indicted in the [AG WG Decision Policy](http://www.w3.org/WAI/GL/decision-policy).
 ## 2023
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
+* 5 October: [For Issue 232 - open a WCAG issue on the verbiage "information", adjust the response per Chuck's suggestion, and add reference to the WCAG issue to the response.](https://www.w3.org/2023/10/05-wcag2ict-minutes#r01)
+* 5 October: [Send response with the addition in IRC above labeled "Add" and send.](https://www.w3.org/2023/10/05-wcag2ict-minutes#r02)
+* 5 October: [No bullet needed for 3.3.7 Redundant Entry in the SC Problematic for Closed Functionality section.](https://www.w3.org/2023/10/05-wcag2ict-minutes#r03)
+* 5 October: [Incorporate 3.3.7 Redundant Entry, using the alternate proposal in the survey, as-is (no word substitution).](https://www.w3.org/2023/10/05-wcag2ict-minutes#r04)
 * 21 September: [Additional email in response to Mary Jo’s email on 7 Sept. need no further response.](https://www.w3.org/2023/09/21-wcag2ict-minutes.html#r01)
 * 21 September: [Update 2.4.1 Bypass Blocks bullet using Option 2 as shown in the minutes.](https://www.w3.org/2023/09/21-wcag2ict-minutes.html#r02)
 * 7 September: [Send response on kiosk comment received on 15 August, as updated with the additional comment.](https://www.w3.org/2023/09/07-wcag2ict-minutes.html#r01)
