@@ -3,8 +3,10 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 ## 12 October Agenda
 * Announcements
 * Public comments on the FPWD
-* Results for [Survey on Closed Functionality 2.1.1, 2.4.2 and 2.4.5](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-closed-round2/results)
-* Proposed change to Guidance heading text
+    * Proposed [response to Issue 228 on 2.1 Accessibility Services of Platform Software](https://github.com/w3c/wcag2ict/issues/228#issuecomment-1757456384)
+    * Triage unassigned issues
+* Proposed change to Guidance heading text in [Issue 238](https://github.com/w3c/wcag2ict/issues/238)
+* Survey results on [Closed functionality: SCs 2.1.1, 2.4.2, and 2.4.5](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-closed-round2/results)
 
 ## 5 October Agenda
 * Announcements
