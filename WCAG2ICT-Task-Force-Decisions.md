@@ -1,7 +1,7 @@
 WCAG2ICT Task Force decisions on this page are recorded as indicted in the [AG WG Decision Policy](http://www.w3.org/WAI/GL/decision-policy).
 ## 2023
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
-* 5 October: Regarding public comments [Send response for issue 228 as-is.](https://www.w3.org/2023/10/12-wcag2ict-minutes.html#r01)
+* 12 October: Regarding public comments [Send response for issue 228 as-is.](https://www.w3.org/2023/10/12-wcag2ict-minutes.html#r01)
 * 12 October: Regarding changing the section names:
     * [Change Guideline and principle headings as posted above.](https://www.w3.org/2023/10/12-wcag2ict-minutes.html#r02)
     * [Update the headings for the SC guidance using option 1 above.](https://www.w3.org/2023/10/12-wcag2ict-minutes.html#r03)
