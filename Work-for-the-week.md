@@ -7,6 +7,7 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 * Self-assign issues to address [FPWD public comments](https://github.com/w3c/wcag2ict/issues?q=is%3Aissue+is%3Aopen+label%3AFPWD) and [WCAG 2.2 SCs](https://github.com/w3c/wcag2ict/issues?q=is%3Aissue+is%3Aopen+label%3A%22WCAG+2.2%22)
 * Due 18 Oct.: Complete survey on [Review of Proposed Changes to Definitions](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-add-definitions/)
 * Due 18 Oct.: Participate in [Discussion on 1.4.4 Resize Text](https://github.com/w3c/wcag2ict/discussions/220)
+* Due 18 Oct.: Complete survey on [Review proposed changes for 4.1.1 Parsing](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-review-parsing/)
 
 ## Preparation for the 5 October meeting
 * Due 4 Oct.: [Survey on 3.3.7 Redundant Entry](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-redundant-entry/)
