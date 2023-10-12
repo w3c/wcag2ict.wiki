@@ -1,13 +1,15 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 
+## Preparation for the 19 October meeting
+* Due 18 Oct.: Complete survey on [Review of Proposed Changes to Definitions](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-add-definitions/)
+* Due 18 Oct.: Participate in [Discussion on 1.4.4 Resize Text](https://github.com/w3c/wcag2ict/discussions/220)
+* Due 18 Oct.: Complete survey on [Review proposed changes for 4.1.1 Parsing](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-review-parsing/)
+
 ## Preparation for the 12 October meeting
 * Review proposed updates to the heading titles in [Issue 238](https://github.com/w3c/wcag2ict/issues/238) and weigh in on your preference(s).
 * Review proposed [response to Issue 228 on 2.1 Accessibility Services of Platform Software](https://github.com/w3c/wcag2ict/issues/228#issuecomment-1757456384)
 * Due 11 Oct.: Complete survey on [Closed functionality: SCs 2.1.1, 2.4.2, and 2.4.5](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-closed-round2/)
 * Self-assign issues to address [FPWD public comments](https://github.com/w3c/wcag2ict/issues?q=is%3Aissue+is%3Aopen+label%3AFPWD) and [WCAG 2.2 SCs](https://github.com/w3c/wcag2ict/issues?q=is%3Aissue+is%3Aopen+label%3A%22WCAG+2.2%22)
-* Due 18 Oct.: Complete survey on [Review of Proposed Changes to Definitions](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-add-definitions/)
-* Due 18 Oct.: Participate in [Discussion on 1.4.4 Resize Text](https://github.com/w3c/wcag2ict/discussions/220)
-* Due 18 Oct.: Complete survey on [Review proposed changes for 4.1.1 Parsing](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-review-parsing/)
 
 ## Preparation for the 5 October meeting
 * Due 4 Oct.: [Survey on 3.3.7 Redundant Entry](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-redundant-entry/)
