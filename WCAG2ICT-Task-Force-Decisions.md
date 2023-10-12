@@ -1,6 +1,14 @@
 WCAG2ICT Task Force decisions on this page are recorded as indicted in the [AG WG Decision Policy](http://www.w3.org/WAI/GL/decision-policy).
 ## 2023
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
+* 5 October: Regarding public comments [Send response for issue 228 as-is.](https://www.w3.org/2023/10/12-wcag2ict-minutes.html#r01)
+* 12 October: Regarding changing the section names:
+    * [Change Guideline and principle headings as posted above.](https://www.w3.org/2023/10/12-wcag2ict-minutes.html#r02)
+    * [Update the headings for the SC guidance using option 1 above.](https://www.w3.org/2023/10/12-wcag2ict-minutes.html#r03)
+    * [update term definitions to be consistent such as "Applying “accessibility supported” to Non-Web Documents and Software"](https://www.w3.org/2023/10/12-wcag2ict-minutes.html#r04)
+* 12 October: Regarding closed functionality:
+    * [Incorporate 2.1.1 Keyboard option 3 with edits, as above.](https://www.w3.org/2023/10/12-wcag2ict-minutes.html#r06)
+    * [Accept Option 2 for 2.4.2 Page Titled, as-is.](https://www.w3.org/2023/10/12-wcag2ict-minutes.html#r07)
 * 5 October: [For Issue 232 - open a WCAG issue on the verbiage "information", adjust the response per Chuck's suggestion, and add reference to the WCAG issue to the response.](https://www.w3.org/2023/10/05-wcag2ict-minutes#r01)
 * 5 October: [Send response with the addition in IRC above labeled "Add" and send.](https://www.w3.org/2023/10/05-wcag2ict-minutes#r02)
 * 5 October: [No bullet needed for 3.3.7 Redundant Entry in the SC Problematic for Closed Functionality section.](https://www.w3.org/2023/10/05-wcag2ict-minutes#r03)
