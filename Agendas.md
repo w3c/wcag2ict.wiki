@@ -3,6 +3,7 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 ## 19 October Agenda
 * Announcements
 * Public comments
+    * [Survey results for draft responses to FPWD comments](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-FPWD-comment-responses/results)
 * [Discussion on 1.4.4 Resize Text](https://github.com/w3c/wcag2ict/discussions/220)
 * Survey results for [Review of Proposed Changes to Definitions](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-add-definitions/results)
 * Survey results for [Review proposed changes for 4.1.1 Parsing](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-review-parsing/results)
