@@ -12,7 +12,7 @@ WCAG2ICT Task Force decisions on this page are recorded as indicted in the [AG W
     * [Change Guideline and principle headings as posted above.](https://www.w3.org/2023/10/12-wcag2ict-minutes.html#r02)
     * [Update the headings for the SC guidance using option 1 above.](https://www.w3.org/2023/10/12-wcag2ict-minutes.html#r03)
     * [update term definitions to be consistent such as "Applying “accessibility supported” to Non-Web Documents and Software"](https://www.w3.org/2023/10/12-wcag2ict-minutes.html#r04)
-* 12 October: Regarding closed functionality:
+* 12 October: Regarding SC problematic for closed functionality:
     * [Incorporate 2.1.1 Keyboard option 3 with edits, as above.](https://www.w3.org/2023/10/12-wcag2ict-minutes.html#r06)
     * [Accept Option 2 for 2.4.2 Page Titled, as-is.](https://www.w3.org/2023/10/12-wcag2ict-minutes.html#r07)
 * 5 October: [For Issue 232 - open a WCAG issue on the verbiage "information", adjust the response per Chuck's suggestion, and add reference to the WCAG issue to the response.](https://www.w3.org/2023/10/05-wcag2ict-minutes#r01)
