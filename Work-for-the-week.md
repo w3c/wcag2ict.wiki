@@ -4,6 +4,7 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 
 ## Preparation for the 26 October meeting
 * Participate in [Discussion on 1.4.4 Resize Text](https://github.com/w3c/wcag2ict/discussions/220)
+* Due 25 Oct.: [Review draft responses to FPWD comments](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-comments-3/)
 * Deadline extended to 25 Oct.: Complete survey on [Review of Proposed Changes to Definitions](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-add-definitions/)
 * Deadline extended to 25  Oct.: Complete survey on [Review proposed changes for 4.1.1 Parsing](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-review-parsing/)
 
