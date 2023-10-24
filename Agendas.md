@@ -1,7 +1,9 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
 ## 26 October Agenda
-* [Discussion on 1.4.4 Resize Text](https://github.com/w3c/wcag2ict/discussions/220)
-* [Survey results: Review draft responses and proposed changes due to open issues](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-comments-3/results)
+* Announcements
+* Public comments
+    * [Survey results: Review draft responses and proposed changes due to open issues](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-comments-3/results)
+    * [Discussion on 1.4.4 Resize Text](https://github.com/w3c/wcag2ict/discussions/220)
 * [Survey results: Review of Proposed Changes to Definitions](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-add-definitions/results)
 * [Survey results: Review proposed changes for 4.1.1 Parsing](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-review-parsing/results)
 
