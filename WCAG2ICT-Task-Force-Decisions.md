@@ -1,6 +1,13 @@
 WCAG2ICT Task Force decisions on this page are recorded as indicted in the [AG WG Decision Policy](http://www.w3.org/WAI/GL/decision-policy).
 ## 2023
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
+* 26 October: Approved WCAG2ICT Content updates:
+    * [Incorporate proposed changes for “satisfies a success criterion” as-is.](https://www.w3.org/2023/10/26-wcag2ict-minutes.html#r01)
+    * [Incorporate proposed changes for definition of “conformance” as-is.](https://www.w3.org/2023/10/26-wcag2ict-minutes.html#r02)
+    * [Incorporate proposed changes for definition of “structure”, with edit to remove “user”.](https://www.w3.org/2023/10/26-wcag2ict-minutes.html#r03)
+    * [Incorporate the proposed change for “not applicable” into the Comments on Conformance section, as edited in PR 247.](https://www.w3.org/2023/10/26-wcag2ict-minutes.html#r04)
+* 26 October: Regarding FPWD public comments:
+    * [Finalize response to Issue 226 with the edits proposed in the survey and adding a reference to the update to the Comments on Conformance section.](https://www.w3.org/2023/10/26-wcag2ict-minutes.html#r05)
 * 19 October: Regarding FPWD public comments:
     * [Finalize response to issue #231, with edits to improve first sentence repetitive "modification supported" and reiterate why "user" should not be added.](https://www.w3.org/2023/10/19-wcag2ict-minutes#r01)
     * [Finalize response to issue 224, with the addition of a reference to a new issue we open committing to re-evaluate inclusion of intent.](https://www.w3.org/2023/10/19-wcag2ict-minutes#r02)
