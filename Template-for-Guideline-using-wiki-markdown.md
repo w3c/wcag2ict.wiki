@@ -3,7 +3,7 @@ From [Guideline @@ x.x @@](@@ URL for guideline @@):
 
 > @@ Copy in text of the Guideline and format, if needed, using markdown. @@
 
-#### Guidance When Applying Guideline @@ x.x @@ to Non-Web Documents and Software:
+#### Applying Guideline @@ x.x shortname @@ to Non-Web Documents and Software:
 In WCAG 2.2, the Guidelines are provided for framing and understanding the success criteria under them but are not required for conformance to WCAG. Guideline @@ x.x @@ applies directly as written.
 
 Intent from [Understanding Guideline @@ x.x @@ in Understanding WCAG 2.2](@@ URL for Understanding Guideline x.x @@). 
@@ -17,7 +17,7 @@ From [Guideline 1.3](https://www.w3.org/TR/WCAG22/#adaptable):
 
 > Create content that can be presented in different ways (for example simpler layout) without losing information or structure.
 
-#### Additional Guidance When Applying Guideline 1.3 to Non-Web Documents and Software:
+#### Applying Guideline 1.3 Adaptable to Non-Web Documents and Software:
 In WCAG 2.2, the Guidelines are provided for framing and understanding the success criteria under them but are not required for conformance to WCAG. Guideline 1.3 applies directly as written.
 
 Intent from [Understanding Guideline 1.3 in Understanding WCAG 2.2](https://www.w3.org/WAI/WCAG22/Understanding/adaptable#intent). 
