@@ -3,6 +3,7 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 * Announcements
 * WCAG2ICT Project status and standup
 * Public comments
+    * [Survey results: Review draft update to closed functionality section due to open issues](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-fpwd-responses/results)
     * [Discussion on 1.4.4 Resize Text](https://github.com/w3c/wcag2ict/discussions/220)
 * [Survey results: Proposal for 2.5.7 Dragging Movements](https://www.w3.org/2002/09/wbs/55145/wcag2ict-dragging-movements/results)
 * [Survey results: Updated proposal for 4.1.1 Parsing](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-parsing-round2/results)
@@ -10,7 +11,7 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 ## 26 October Agenda
 * Announcements
 * Public comments
-    * [Survey results: Review draft update to closed functionality section due to open issues](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-fpwd-responses/results)
+    * [Survey results: Review draft responses and proposed changes due to open issues](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-comments-3/results)
     * [Discussion on 1.4.4 Resize Text](https://github.com/w3c/wcag2ict/discussions/220)
 * [Survey results: Review of Proposed Changes to Definitions](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-add-definitions/results)
 * [Survey results: Review proposed changes for 4.1.1 Parsing](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-review-parsing/results)
