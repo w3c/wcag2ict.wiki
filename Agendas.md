@@ -5,7 +5,7 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 * Public comments
     * [Discussion on 1.4.4 Resize Text](https://github.com/w3c/wcag2ict/discussions/220)
 * [Survey results: Proposal for 2.5.7 Dragging Movements](https://www.w3.org/2002/09/wbs/55145/wcag2ict-dragging-movements/results)
-* [Survey results: Review proposed changes for 4.1.1 Parsing](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-parsing-round2/results)
+* [Survey results: Review updated proposal for 4.1.1 Parsing](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-parsing-round2/results)
 
 ## 26 October Agenda
 * Announcements
