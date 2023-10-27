@@ -51,18 +51,19 @@ WCAG 2.2 New/Changed criteria are listed in the following table, as we will not 
 | WCAG2ICT Document Section         | Status  | Next Goal |
 | ----------------------------------|---------|-----------|
 | [Document Conventions](https://wcag2ict.netlify.app/#document-conventions)|Editor's task|Update conventions so they are current with the current document.|
-| [Closed Functionality](https://www.w3.org/TR/wcag2ict-22/#closed-functionality)|TF reviewing|Drafted update due to [Public comment Issue 217](https://github.com/w3c/wcag2ict/issues/217)|
-| [1.4.4 Resize Text](https://www.w3.org/TR/wcag2ict-22/#resize-text)|Discussion board topic|TF will be discussing 2 Nov. to decide how to address [issue 4](https://github.com/w3c/wcag2ict/issues/4)|
-| [1.4.12 Text Spacing](https://www.w3.org/TR/wcag2ict-22/#text-spacing)|Drafting|Draft started to address public comment in [Issue 216](https://github.com/w3c/wcag2ict/issues/216)|
-| [2.4.11 Focus Not Obscured (Minimum)](https://wcag2ict.netlify.app/#focus-not-obscured-minimum)|Unassigned|Develop draft|
-| [2.5.7 Dragging Movements](https://wcag2ict.netlify.app/#dragging-movements)|Unassigned|Develop draft|
+| [Comparison with the 2013 WCAG2ICT Note | Updated as content added | Need to add key terms "menu-driven-interface", "closed functionality", movement of "conformance" to the terms that apply to all technologies, update to "satisfies a criterion" and "structure" guidance, addition of other WCAG 2.2 definitions and the 6 new and 1 removed/obsolete SC. |
+| [Closed Functionality](https://www.w3.org/TR/wcag2ict-22/#closed-functionality)|TF reviewing|Drafted update due to [Public comment Issue 217](https://github.com/w3c/wcag2ict/issues/217), survey discussion on 2 Nov.|
+| [1.4.4 Resize Text - public comment](https://www.w3.org/TR/wcag2ict-22/#resize-text)|Discussion board topic|Scheduled for 2 Nov. TF meeting to decide how to address [issue 4](https://github.com/w3c/wcag2ict/issues/4)|
+| [1.4.12 Text Spacing - public comment](https://www.w3.org/TR/wcag2ict-22/#text-spacing)|Drafting|Draft started to address public comment in [Issue 216](https://github.com/w3c/wcag2ict/issues/216)|
+| [2.4.11 Focus Not Obscured (Minimum)](https://wcag2ict.netlify.app/#focus-not-obscured-minimum)|Drafting|Developing a draft|
+| [2.5.7 Dragging Movements](https://wcag2ict.netlify.app/#dragging-movements)|TF surveying|Discussion of survey results planned for 2 Nov.|
 | [2.5.8 Target Size (Minimum)](https://wcag2ict.netlify.app/#target-size-minimum)|**Done - main SC guidance**; need Closed Functionality bullet update|**AG approved on 25 July**; Need to develop bullet for SC problematic for Closed Functionality section per [issue 80 comment](https://github.com/w3c/wcag2ict/issues/80#issuecomment-1634543924)|
-| [3.2.6 Consistent Help](https://wcag2ict.netlify.app/#consistent-help)|Assigned|Develop draft|
-| [3.3.7 Redundant Entry](https://wcag2ict.netlify.app/#redundant-entry)|Drafted|TF will review once WCAG 2.2 reaches Recommendation|
-| [3.3.8 Accessible Authentication (Minimum)](https://wcag2ict.netlify.app/#accessible-authentication-minimum)|Assigned, not drafted|Develop draft|
-| [4.1.1 Parsing (Obsolete and removed)](https://wcag2ict.netlify.app/#parsing)|Mary Jo|2nd round of TF review in progress|
+| [3.2.6 Consistent Help](https://wcag2ict.netlify.app/#consistent-help)|Drafting|Developing a draft|
+| [3.3.7 Redundant Entry](https://wcag2ict.netlify.app/#redundant-entry)|Ready for AG review|To be reviewed by AG in next survey.|
+| [3.3.8 Accessible Authentication (Minimum)](https://wcag2ict.netlify.app/#accessible-authentication-minimum)|Drafting|Developing a draft|
+| [4.1.1 Parsing (Obsolete and removed)](https://wcag2ict.netlify.app/#parsing)|TF surveying|2nd draft survey in progress, TF discussion on 2 Nov.|
 | [4.1.2 Name, Role, Value]()|Unassigned|Address existing WCAG 2.0 [issue 5](https://github.com/w3c/wcag2ict/issues/5)|
-| [Glossary Items that Apply to All Technologies](https://wcag2ict.netlify.app/#glossary-items-that-apply-to-all-technologies)|Unassigned|Add as we add new SCs|There are a few new WCAG 2.2 terms that will be added to this section.|
+| [Glossary Items that Apply to All Technologies](https://wcag2ict.netlify.app/#glossary-items-that-apply-to-all-technologies)|Drafting|Add as we add new SCs|Moved "conformance" to this section, There are a few new WCAG 2.2 terms that will be added to this section.|
 | [Glossary Items with Specific Guidance](https://wcag2ict.netlify.app/#glossary-items-with-specific-guidance)|Unassigned|Edit/review as we add SC with new terms and add/modify other terms to address Issues [187](https://github.com/w3c/wcag2ict/issues/187), [189](https://github.com/w3c/wcag2ict/issues/189), and [190](https://github.com/w3c/wcag2ict/issues/190)|
 |[Success Criteria Problematic for Closed Functionality](https://wcag2ict.netlify.app/#success-criteria-problematic-for-closed-functionality)|TF surveyed, discussing and refining bullets|Pull request for additional Level A and AA SC notes/guidance for WCAG 2.0, 2.1 SC under review and refinement by TF. TF to discuss over several weeks. As of 6 Sept, have gone through 1.4.12 Text Spacing. Additional notes for new SC in WCAG 2.2 will be developed as SC are added.|
 |[Background on Text / Command-line / Terminal Applications and Interfaces](https://wcag2ict.netlify.app/#background-on-text-command-line-terminal-applications-and-interfaces) and its sub-sections|Drafting per-SC guidance|Using the analysis of all Level A and AA criteria to inform draft of potential notes per SC that the sub-group will review before taking to the full TF.|
