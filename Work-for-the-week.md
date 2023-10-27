@@ -1,6 +1,7 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 ## Preparation for the 2 November meeting
 * Due 1 Nov.: [Review proposal for 2.5.7 Dragging Movements](https://www.w3.org/2002/09/wbs/55145/wcag2ict-dragging-movements/)
+* Due 1 Nov.: [Review updated proposal for 4.1.1 Parsing](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-parsing-round2/)
 
 ## Preparation for the 26 October meeting
 * Participate in [Discussion on 1.4.4 Resize Text](https://github.com/w3c/wcag2ict/discussions/220)
