@@ -52,7 +52,7 @@ WCAG 2.2 New/Changed criteria are listed in the following table, as we will not 
 | ----------------------------------|---------|-----------|
 | [Document Conventions](https://wcag2ict.netlify.app/#document-conventions)|Editor's task|Update conventions so they are current with the current document.|
 | [Comparison with the 2013 WCAG2ICT Note](https://w3c.github.io/wcag2ict/#comparison-with-the-2013-wcag2ict-note) | Updated as content added | Need to add key terms "menu-driven-interface", "closed functionality", movement of "conformance" to the terms that apply to all technologies, update to "satisfies a criterion" and "structure" guidance, addition of other WCAG 2.2 definitions and the 6 new and 1 removed/obsolete SC. |
-| [Closed Functionality](https://www.w3.org/TR/wcag2ict-22/#closed-functionality)|TF reviewing|Drafted update due to [Public comment Issue 217](https://github.com/w3c/wcag2ict/issues/217), survey discussion on 2 Nov.|
+| [Closed Functionality](https://www.w3.org/TR/wcag2ict-22/#closed-functionality)|TF surveying|Drafted update due to [Public comment Issue 217](https://github.com/w3c/wcag2ict/issues/217), survey discussion on 2 Nov.|
 | [1.4.4 Resize Text - public comment](https://www.w3.org/TR/wcag2ict-22/#resize-text)|Discussion board topic|Scheduled for 2 Nov. TF meeting to decide how to address [issue 4](https://github.com/w3c/wcag2ict/issues/4)|
 | [1.4.12 Text Spacing - public comment](https://www.w3.org/TR/wcag2ict-22/#text-spacing)|Drafting|Draft started to address public comment in [Issue 216](https://github.com/w3c/wcag2ict/issues/216)|
 | [2.4.11 Focus Not Obscured (Minimum)](https://wcag2ict.netlify.app/#focus-not-obscured-minimum)|Drafting|Developing a draft|
