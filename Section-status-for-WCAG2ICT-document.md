@@ -68,3 +68,13 @@ WCAG 2.2 New/Changed criteria are listed in the following table, as we will not 
 [Acknowledgements](https://wcag2ict.netlify.app/#acknowledgements)|Ongoing until publication|Update list of AG WG contributors as more content reviews and CfC to publish is completed.
 
 NOTE: Removed 2.4.11 Focus Appearance from the table since WCAG 2.2 is moving it to AAA. Also removed 2.4.7 Focus Visible from the table since WCAG 2.2 didn't change the text or level as originally planned. 
+
+## Finalize Note
+These are the tasks that must be completed prior to finalizing the Working Group Note for all Level A and AA WCAG 2.2 criteria.
+| WCAG2ICT Document Section or Task | Status  | Next Goal |
+| ----------------------------------|---------|-----------|
+| Update abstract section | | |
+| Address public comments on 2nd draft | | |
+| Update [Acknowledgements](https://wcag2ict.netlify.app/#acknowledgements)| | | 
+| Test links | | |
+| Check for document misspellings and grammar | | |
