@@ -58,9 +58,9 @@ WCAG 2.2 New/Changed criteria are listed in the following table, as we will not 
 | [2.4.11 Focus Not Obscured (Minimum)](https://wcag2ict.netlify.app/#focus-not-obscured-minimum)|Drafting|Developing a draft|
 | [2.5.7 Dragging Movements](https://wcag2ict.netlify.app/#dragging-movements)|TF surveying|Discussion of survey results planned for 2 Nov.|
 | [2.5.8 Target Size (Minimum)](https://wcag2ict.netlify.app/#target-size-minimum)|**Done - main SC guidance**; need Closed Functionality bullet update|**AG approved on 25 July**; Need to develop bullet for SC problematic for Closed Functionality section per [issue 80 comment](https://github.com/w3c/wcag2ict/issues/80#issuecomment-1634543924)|
-| [3.2.6 Consistent Help](https://wcag2ict.netlify.app/#consistent-help)|Drafting|Developing a draft|
+| [3.2.6 Consistent Help](https://wcag2ict.netlify.app/#consistent-help)|Drafting|Developing a draft, expect TF to survey starting 9 Nov. |
 | [3.3.7 Redundant Entry](https://wcag2ict.netlify.app/#redundant-entry)|Ready for AG review|To be reviewed by AG in next survey.|
-| [3.3.8 Accessible Authentication (Minimum)](https://wcag2ict.netlify.app/#accessible-authentication-minimum)|Drafting|Developing a draft|
+| [3.3.8 Accessible Authentication (Minimum)](https://wcag2ict.netlify.app/#accessible-authentication-minimum)|Drafting|Developing a draft, expect TF to survey starting 7 Nov.|
 | [4.1.1 Parsing (Obsolete and removed)](https://wcag2ict.netlify.app/#parsing)|TF surveying|2nd draft survey in progress, TF discussion on 2 Nov.|
 | [4.1.2 Name, Role, Value]()|Unassigned|Address existing WCAG 2.0 [issue 5](https://github.com/w3c/wcag2ict/issues/5)|
 | [Glossary Items that Apply to All Technologies](https://wcag2ict.netlify.app/#glossary-items-that-apply-to-all-technologies)|Drafting|Add as we add new SCs|Moved "conformance" to this section, There are a few new WCAG 2.2 terms that will be added to this section.|
