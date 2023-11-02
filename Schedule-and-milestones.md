@@ -27,7 +27,7 @@ More detailed plan and schedule:
 |FPWD publication process|Facilitator, W3C staff|8 August 2023|15 August 2023|**Done**|Developed communication with Shawn and published.|
 |FPWD review|Public|15 August 2023|29 August 2023|**Done**|30 day review period (plus a few days because due date hadn't been communicated)|
 |Handle FPWD comments|WCAG2ICT TF|29 August 2023|17 November 2023|In progress|11 public comments received. As of 30 Oct., 4 responses complete, 2 under TF review, 5 in progress|
-|4 SC in editor's draft|WCAG2ICT TF|15 August 2023|12 December 2023|In progress|3.3.7, 4.1.1 ready for AG review; 2.5.7, 2.4.11 TF is reviewing for AG WG to survey.|
+|4 SC in editor's draft|WCAG2ICT TF|15 August 2023|12 December 2023|In progress|3.3.7, 4.1.1 ready for AG review; 2.5.7, 2.4.11 TF is reviewing to go int next AG WG to survey.|
 |AG WG review|AG WG|30 November 2023|8 December 2023|Planned|Survey discussion on 12 December.|
 |2 SC in editor's draft + SC problematic for closed functionality section update|WCAG2ICT TF|7 December 2023|25 January 2024|In progress|2.4.11, either 3.2.6 or 3.3.8, and closed functionality bullets|
 |AG WG review|AG WG|26 January 2024|2 February 2024|Planned|Survey discussion on 6 February.|
