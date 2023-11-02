@@ -4,8 +4,8 @@ Major milestones only:
 |Milestone|Date|Status|Description|
 |---------|----|------|-----------|
 |FPWD|15 August 2023|**Done**|Contains all WCAG 2.1 Level AA criteria, definitions. May get delayed by other AG WG publications that take precedence - worst case is mid-Sept.|
-|2nd public draft|5 March 2023|Planned|Contains all WCAG 2.2 Level AA criteria, definitions.|
-|Updated WCAG2ICT Note|30 April 2024|Planned|Addresses all issues raised in public reviews.|
+|2nd public draft|12 March 2023|Planned|Contains all WCAG 2.2 Level AA criteria, definitions, FPWD comment-driven updates.|
+|Updated WCAG2ICT Note|18 June 2024|Planned|Addresses all issues raised in public reviews.|
 
 
 More detailed plan and schedule:
@@ -27,7 +27,7 @@ More detailed plan and schedule:
 |FPWD publication process|Facilitator, W3C staff|8 August 2023|15 August 2023|**Done**|Developed communication with Shawn and published.|
 |FPWD review|Public|15 August 2023|29 August 2023|**Done**|30 day review period (plus a few days because due date hadn't been communicated)|
 |Handle FPWD comments|WCAG2ICT TF|29 August 2023|17 November 2023|In progress|11 public comments received. As of 30 Oct., 4 responses complete, 2 under TF review, 5 in progress|
-|4 SC in editor's draft|WCAG2ICT TF|15 August 2023|12 December 2023|In progress|3.3.7 ready for AG review; 2.5.7, 4.1.1 being reviewed by TF, either 3.2.6 or 3.3.8 to be 4th for AG WG to survey.|
+|4 SC in editor's draft|WCAG2ICT TF|15 August 2023|12 December 2023|In progress|3.3.7, 4.1.1 ready for AG review; 2.5.7, 4.1.1 TF is reviewing for AG WG to survey.|
 |AG WG review|AG WG|30 November 2023|8 December 2023|Planned|Survey discussion on 12 December.|
 |2 SC in editor's draft + SC problematic for closed functionality section update|WCAG2ICT TF|7 December 2023|25 January 2024|In progress|2.4.11, either 3.2.6 or 3.3.8, and closed functionality bullets|
 |AG WG review|AG WG|26 January 2024|2 February 2024|Planned|Survey discussion on 6 February.|
