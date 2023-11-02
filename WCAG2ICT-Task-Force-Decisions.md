@@ -1,6 +1,10 @@
 WCAG2ICT Task Force decisions on this page are recorded as indicted in the [AG WG Decision Policy](http://www.w3.org/WAI/GL/decision-policy).
 ## 2023
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
+* 2 November: Approved WCAG2ICT content updates:
+    * [Incorporate changes to 4.1.1 Parsing guidance as proposed, using Option 2 in the survey, as-is.](https://www.w3.org/2023/11/02-wcag2ict-minutes.html#r01)
+    * [Remove bullet for 4.1.1 Parsing from the SC Problematic for Closed Functionality section](https://www.w3.org/2023/11/02-wcag2ict-minutes.html#r02)
+* 2 November: Regarding public comment on [Issue 4](https://github.com/w3c/wcag2ict/issues/4) - [Respond to point 1 with option 2, as edited above with dates fixed.](https://www.w3.org/2023/11/02-wcag2ict-minutes.html#r03)
 * 26 October: Approved WCAG2ICT Content updates:
     * [Incorporate proposed changes for “satisfies a success criterion” as-is.](https://www.w3.org/2023/10/26-wcag2ict-minutes.html#r01)
     * [Incorporate proposed changes for definition of “conformance” as-is.](https://www.w3.org/2023/10/26-wcag2ict-minutes.html#r02)
