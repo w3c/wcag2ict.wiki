@@ -1,5 +1,6 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 ## Preparation for the 9 November meeting
+* Re-sign up for the Accessibility Guidelines Working Group (or contact Daniel for info about the invited expert application). Otherwise you will stop receiving email and meeting notices.
 * Due 8 Nov.: [Review proposal for 2.4.11 Focus Not Obscured (Minimum)](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-focus-not-obscured/)
 * Due 8 Nov.: [Review updated proposal for 2.5.7 Dragging Movements](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-dragging-proposal-2/)
 * Due 8 Nov.: [Review updated proposal for Closed functionality section](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-draft2-closed-functionality/)
