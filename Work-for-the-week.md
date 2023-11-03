@@ -2,7 +2,7 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 ## Preparation for the 9 November meeting
 * Due 8 Nov.: [Review proposal for 2.4.11 Focus Not Obscured (Minimum)](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-focus-not-obscured/)
 * Due 8 Nov.: [Review updated proposal for 2.5.7 Dragging Movements](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-dragging-proposal-2/)
-* Due 8 Nov.: [Review updated proposal for Closed functionality section]()
+* Due 8 Nov.: [Review updated proposal for Closed functionality section](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-draft2-closed-functionality/)
 
 ## Preparation for the 2 November meeting
 * Due 1 Nov.: [Review proposal for 2.5.7 Dragging Movements](https://www.w3.org/2002/09/wbs/55145/wcag2ict-dragging-movements/)
