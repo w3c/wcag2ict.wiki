@@ -4,7 +4,7 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 * Announcements
 * WCAG2ICT project status and standup
 * Public comments 
-    * TOPIC: Issue [Survey results updated proposal for Closed functionality section](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-draft2-closed-functionality/results)
+    * TOPIC: Issue 217 [Survey results updated proposal for Closed functionality section](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-draft2-closed-functionality/results)
 * [Survey results - 2.4.11 Focus Not Obscured (Minimum)](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-focus-not-obscured/results)
 * [Survey results - updated proposal for 2.5.7 Dragging Movements](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-dragging-proposal-2/results)
 
