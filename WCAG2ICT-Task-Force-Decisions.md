@@ -1,6 +1,15 @@
 WCAG2ICT Task Force decisions on this page are recorded as indicted in the [AG WG Decision Policy](http://www.w3.org/WAI/GL/decision-policy).
 ## 2023
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
+* 9 November: Approved proposed updates to add SC 2.5.7 Dragging Movements to the editor's draft:
+    * [Add 2.5.7 Dragging Movements SC guidance proposal 2 from the survey into the editor’s draft, as-is.](https://www.w3.org/2023/11/09-wcag2ict-minutes.html#r01)
+    * [Do not add a bullet for 2.5.7 Dragging Movements to the SC Problematic for Closed Functionality section.](https://www.w3.org/2023/11/09-wcag2ict-minutes.html#r02)
+    * [Add “dragging movements” term to the Glossary Items that Apply to All Technologies section.](https://www.w3.org/2023/11/09-wcag2ict-minutes.html#r03)
+* 9 November: Approved proposed updates to add SC 2.4.11 Focus Not Obscured (Minimum) to the editor's draft
+    * [Incorporate proposal for 2.4.11 Focus Not Obscured (Minimum), as-is.](https://www.w3.org/2023/11/09-wcag2ict-minutes.html#r04)
+    * [Do not add a bullet for 2.4.11 Focus Not Obscured (Minimum) to the SC Problematic for Closed Functionality section.](https://www.w3.org/2023/11/09-wcag2ict-minutes.html#r05)
+* 9 November: So that we can handle WCAG 2.0 and 2.1 updates to 4.1.1 Parsing in the document: [Publish one document to cover all three WCAG 2 versions and rename document to be for WCAG 2](https://www.w3.org/2023/11/09-wcag2ict-minutes.html#r06)
+* 9 November: [Rename section to Comments on Closed Functionality](https://www.w3.org/2023/11/09-wcag2ict-minutes.html#r07)
 * 2 November: Approved WCAG2ICT content updates:
     * [Incorporate changes to 4.1.1 Parsing guidance as proposed, using Option 2 in the survey, as-is.](https://www.w3.org/2023/11/02-wcag2ict-minutes.html#r01)
     * [Remove bullet for 4.1.1 Parsing from the SC Problematic for Closed Functionality section](https://www.w3.org/2023/11/02-wcag2ict-minutes.html#r02)
