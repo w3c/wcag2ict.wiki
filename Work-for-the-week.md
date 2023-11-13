@@ -1,6 +1,7 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 ## Preparation for the 16 November meeting
 * Re-sign up for the Accessibility Guidelines Working Group (or contact Daniel for info about the invited expert application). Otherwise you will stop receiving email and meeting notices.
+* Due 15 Nov.: [Review SC Parsing interpretation for WCAG 2.0 and 2.1](https://www.w3.org/2002/09/wbs/55145/WCAG2ICTparsing-update/)
 * Due 15 Nov.: [Review proposal for 3.3.8 Accessible Authentication](https://www.w3.org/2002/09/wbs/55145/WCAG2ICTauthentication/)
 
 ## Preparation for the 9 November meeting
