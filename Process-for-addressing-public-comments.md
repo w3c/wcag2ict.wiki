@@ -9,12 +9,12 @@ Responding to public comments:
     >"Thank you for taking the time to review the WCAG2ICT public draft. Our task force will review your comment(s) and develop a response that we hope will address your concern(s). The response will be drafted in a comment on this issue, marked, **DRAFT RESPONSE** until the Task Force reaches consensus." 
 1. **[Within 1 week of receipt]** The TF facilitator will bring new issues submitted to the attention of the Task Force in the next weekly TF meeting.
 1. Someone from the Task Force will self-assign to:
-    * **[Within 1 week of receipt]** Open an issue in GitHub (if the submission came through the public comment email), and add in the text from the email submission, the contact email, and a link to the item in the public mailing list from where it originated.
+    * **[Within 1 week of receipt]** Open an issue in GitHub (if the submission came through the public comment email), and add in the text from the email submission, the contact email, and a link to the item in the public mailing list from where it originated. Also add a label on the issue as to which draft this comment was on (FPWD, 2nd draft, etc.) to help with filtering.
     
         **NOTE:** If there are multiple comments listed in the email for multiple sections, we need to split the comments into multiple issues.
     * **[Time determined by assignee]** Draft an answer and potentially propose changes to the draft to address the issue (In the issue, labeled **DRAFT RESPONSE** and if there's a draft PR, include a link to it.) 
     * **[Within 2 weeks draft response completion]** The TF reviews and approves the answer and, if any, proposed changes to the document. 
-    * Once the TF has approved the response, add the response to the GitHub issue. If the issue was originally submitted via the comments email list, also send an email addressed to the sender and copy the [public-wcag2ict-comments@w3.org](mailto:public-wcag2ict-comments@w3.org).
+    * Once the TF has approved the response, add the response to the GitHub issue and add a label "TF answer completed". If the issue was originally submitted via the comments email list, also send an email addressed to the sender and copy the [public-wcag2ict-comments@w3.org](mailto:public-wcag2ict-comments@w3.org).
     * Await a response from the submitter whether this is acceptable or not. 
         * **If accepted:** Take appropriate action to either further tweak changes to the WCAG2ICT document and/or close the issue, if accepted. 
         * **If not accepted:** Try to further understand their concerns and attempt rework of response or document changes and, once again seek TF approval and send the response to the issue submitter once the TF approves the newer response.
