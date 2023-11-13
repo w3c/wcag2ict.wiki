@@ -12,8 +12,8 @@ Responding to public comments:
     * **[Within 1 week of receipt]** Open an issue in GitHub (if the submission came through the public comment email), and add in the text from the email submission, the contact email, and a link to the item in the public mailing list from where it originated.
     
         **NOTE:** If there are multiple comments listed in the email for multiple sections, we need to split the comments into multiple issues.
-    * **[Within 2-3 weeks of receipt]** Draft an answer and potentially propose changes to the draft to address the issue (In the issue, labeled **DRAFT RESPONSE** and if there's a draft PR, include a link to it.) 
-    * **[Within 3-5 weeks of receipt]** The TF reviews and approves the answer and, if any, proposed changes to the document. 
+    * **[Time determined by assignee]** Draft an answer and potentially propose changes to the draft to address the issue (In the issue, labeled **DRAFT RESPONSE** and if there's a draft PR, include a link to it.) 
+    * **[Within 2 weeks draft response completion]** The TF reviews and approves the answer and, if any, proposed changes to the document. 
     * Once the TF has approved the response, add the response to the GitHub issue. If the issue was originally submitted via the comments email list, also send an email addressed to the sender and copy the [public-wcag2ict-comments@w3.org](mailto:public-wcag2ict-comments@w3.org).
     * Await a response from the submitter whether this is acceptable or not. 
         * **If accepted:** Take appropriate action to either further tweak changes to the WCAG2ICT document and/or close the issue, if accepted. 
