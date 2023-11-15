@@ -61,7 +61,7 @@ WCAG 2.2 New/Changed criteria are listed in the following table, are addressing 
 | [2.5.8 Target Size (Minimum)](https://wcag2ict.netlify.app/#target-size-minimum)|**Done - main SC guidance**; need Closed Functionality bullet update|**AG approved on 25 July**; Need to develop bullet for SC problematic for Closed Functionality section and make a note update per [issue 258](https://github.com/w3c/wcag2ict/issues/258)|
 | [3.2.6 Consistent Help](https://wcag2ict.netlify.app/#consistent-help)|Drafting|Developing a draft, expect TF to survey starting 9 Nov. |
 | [3.3.7 Redundant Entry](https://wcag2ict.netlify.app/#redundant-entry)|Ready for AG review|To be reviewed by AG in next survey.|
-| [3.3.8 Accessible Authentication (Minimum)](https://wcag2ict.netlify.app/#accessible-authentication-minimum)|Drafting|Developing a draft, expect TF to survey starting 7 Nov.|
+| [3.3.8 Accessible Authentication (Minimum)](https://wcag2ict.netlify.app/#accessible-authentication-minimum)|TF surveying|Survey results discussion on 16 November.|
 | [4.1.1 Parsing (Obsolete and removed)](https://wcag2ict.netlify.app/#parsing)|TF surveying|WCAG 2.2 handling incorporated into document, WCAG 2.0 and 2.1 handling will is being surveyed - to be discussed on 16 Nov.|
 | [4.1.2 Name, Role, Value - public comment]()|Unassigned|Address existing WCAG 2.0 [issue 5](https://github.com/w3c/wcag2ict/issues/5)|
 | [Glossary Items that Apply to All Technologies](https://wcag2ict.netlify.app/#glossary-items-that-apply-to-all-technologies)|Drafting|Add as we add new SCs|Moved "conformance" to this section per [issue 189](https://github.com/w3c/wcag2ict/issues/189), added "dragging movements". There are a few more new WCAG 2.2 terms that will be added to this section.|
