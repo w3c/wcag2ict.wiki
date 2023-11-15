@@ -47,7 +47,7 @@ The following table contains status of sections to be current with WCAG 2.1.
 
 ## Second Public Working Draft content
 
-WCAG 2.2 New/Changed criteria are listed in the following table, as we will not address them until all new WCAG 2.1 SC have been incorporated and WCAG 2.2 reaches Recommendation.
+WCAG 2.2 New/Changed criteria are listed in the following table, are addressing them in our 2nd draft Note now that WCAG 2.2 reached Recommendation.
 | WCAG2ICT Document Section         | Status  | Next Goal |
 | ----------------------------------|---------|-----------|
 | [Document Conventions](https://wcag2ict.netlify.app/#document-conventions)|Editor's task|Update conventions so they are current with the current document.|
