@@ -7,7 +7,7 @@ Tables with work items for the working drafts and final version are below:
 
 ## First Public Working Draft content
 
-The following table contains status of sections to be current with WCAG 2.1. The [WCAG2ICT FPWD](https://www.w3.org/TR/2023/DNOTE-wcag2ict-20230815/) published on 15 August 2023.
+The following table contains status of sections for the First Public Working Draft (FPWD) which contains all WCAG 2.1 criteria and definitions. The [WCAG2ICT FPWD](https://www.w3.org/TR/2023/DNOTE-wcag2ict-20230815/) published on 15 August 2023.
 
 | WCAG2ICT Document Section         | Status  | Next Goal |
 | ----------------------------------|---------|-----------|
