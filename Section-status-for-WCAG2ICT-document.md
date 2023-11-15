@@ -76,8 +76,8 @@ NOTE: Removed 2.4.11 Focus Appearance from the table since WCAG 2.2 is moving it
 These are the tasks that must be completed prior to finalizing the Working Group Note for all Level A and AA WCAG 2.2 criteria.
 | WCAG2ICT Document Section or Task | Status  | Next Goal |
 | ----------------------------------|---------|-----------|
-| Update abstract section | | |
-| Address public comments on 2nd draft | | |
-| Update [Acknowledgements](https://wcag2ict.netlify.app/#acknowledgements)| | | 
-| Test links | | |
-| Check for document misspellings and grammar | | |
+| Update abstract section | Not started | Make sure the completion status is reflected.|
+| Address public comments on 2nd draft | Not started | Ensure the TF comes to resolution on the response to each, and incorporate any document changes due to the comment.|
+| Update [Acknowledgements](https://wcag2ict.netlify.app/#acknowledgements)| Not started | Will update once all TF work and AG WG reviews are complete| 
+| Test links | Not started | Editor's task |
+| Check for document misspellings and grammar | Not started | Have TF members read through things to ensure all content is good. |
