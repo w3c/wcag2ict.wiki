@@ -1,6 +1,8 @@
 WCAG2ICT Task Force decisions on this page are recorded as indicted in the [AG WG Decision Policy](http://www.w3.org/WAI/GL/decision-policy).
 ## 2023
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
+* 16 November: [Incorporate update to SC 4.1.1 changing first “should” to “is to” and second “should no longer” to “would no longer”.](https://www.w3.org/2023/11/16-wcag2ict-minutes#r01)
+* 16 November: [Add term “cognitive function test”, changing “Web sites” to “Web sites, non-web documents, and software”.](https://www.w3.org/2023/11/16-wcag2ict-minutes#r02)
 * 9 November: Approved proposed updates to add SC 2.5.7 Dragging Movements to the editor's draft:
     * [Add 2.5.7 Dragging Movements SC guidance proposal 2 from the survey into the editor’s draft, as-is.](https://www.w3.org/2023/11/09-wcag2ict-minutes.html#r01)
     * [Do not add a bullet for 2.5.7 Dragging Movements to the SC Problematic for Closed Functionality section.](https://www.w3.org/2023/11/09-wcag2ict-minutes.html#r02)
