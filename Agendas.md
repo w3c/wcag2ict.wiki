@@ -1,5 +1,14 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
 
+## 30 November Agenda
+* Announcements
+* WCAG2ICT project status and standup
+* [Survey results - 3.3.8 Accessible Authentication (Minimum)](https://www.w3.org/2002/09/wbs/55145/WCAG2ICTauthentication/results)
+* Public comments (continue from last week, starting with question 2)
+    * TOPIC: Issue 217 [Survey results - updated proposal for Closed functionality section](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-draft2-closed-functionality/results)
+
+## 23 November - NO MEETING
+
 ## 16 November Agenda
 * Announcements
 * WCAG2ICT project status and standup
