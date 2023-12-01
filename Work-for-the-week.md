@@ -1,8 +1,8 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 ## Preparation for the 7 December meeting
-* Complete survey: [Closed Functionality Bullets: SCS 2.5.2, 3.1.1, 3.1.2, 3.2.3, and 4.1.2](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-SC-problematic-last-5/)
-* Complete survey: [2.5.8 Target Size (Minimum) Updates](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-target-size-notes/)
-* Complete survey: [Review 3.2.6 Consistent Help proposal](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-consistent-help/)
+* Due 6 Dec.: [Closed Functionality Bullets: SCS 2.5.2, 3.1.1, 3.1.2, 3.2.3, and 4.1.2](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-SC-problematic-last-5/)
+* Due 6 Dec.: [2.5.8 Target Size (Minimum) Updates](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-target-size-notes/)
+* Due 6 Dec.: [Review 3.2.6 Consistent Help proposal](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-consistent-help/)
 
 ## Preparation for the 30 November meeting
 * If you have self-assigned an FPWD comment, please be sure to complete a draft response ASAP. These must be closed out prior to the next working draft.
