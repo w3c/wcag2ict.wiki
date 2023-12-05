@@ -1,5 +1,6 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 ## Preparation for the 14 December meeting
+NOTE: Links to surveys are coming soon.
 * Due 13 Dec.: Closed Functionality Bullets and introductory section
 * Due 13 Dec.: Review of draft responses to public comments
 * Due 13 Dec.: Review of remaining new term definitions
