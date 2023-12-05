@@ -1,4 +1,9 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
+## Preparation for the 14 December meeting
+* Due 13 Dec.: Closed Functionality Bullets and introductory section
+* Due 13 Dec.: Review of draft responses to public comments
+* Due 13 Dec.: Review of remaining new term definitions
+
 ## Preparation for the 7 December meeting
 * Due 6 Dec.: [Closed Functionality Bullets: SCS 2.5.2, 3.1.1, 3.1.2, 3.2.3, and 4.1.2](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-SC-problematic-last-5/)
 * Due 6 Dec.: [2.5.8 Target Size (Minimum) Updates](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-target-size-notes/)
