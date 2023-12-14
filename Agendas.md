@@ -2,6 +2,13 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 
 ## 7 December Agenda
 * Announcements
+* AG WG comments on our content review
+* Public comments (and upcoming survey to review proposed responses)
+* [Review of remaining new term definitions](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-term-definitions/)
+* Reopened the [Closed Functionality Bullets: SCS 2.5.2, 3.1.1, 3.1.2, 3.2.3, and 4.1.2](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-SC-problematic-last-5/). 
+
+## 7 December Agenda
+* Announcements
 * WCAG2ICT project status and standup
 * [Survey results - Closed Functionality Bullets: SCS 2.5.2, 3.1.1, 3.1.2, 3.2.3, and 4.1.2](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-SC-problematic-last-5/results)
 * [Survey results - Review of SC 2.5.8 Target Size (Minimum) proposed updates](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-target-size-notes/results)
