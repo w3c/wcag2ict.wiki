@@ -1,4 +1,8 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
+## Preparation for the 4 January meeting
+* Due 3 Jan.: [WCAG2ICT - Closed Functionality: Intro and bullets for 1.4.5, 2.4.3, and 4.1.3](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-closed-more-to-review/)
+* Due 3 Jan.: [WCAG2ICT - Review of proposed responses to public comments](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-comment-responses/)
+
 ## Preparation for the 14 December meeting
 * Due 13 Dec.: [Review of remaining new term definitions](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-term-definitions/)
 * Due 13 Dec.: Reopened the [Closed Functionality Bullets: SCS 2.5.2, 3.1.1, 3.1.2, 3.2.3, and 4.1.2](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-SC-problematic-last-5/) survey from last week to allow for proposals of the desired text. 
