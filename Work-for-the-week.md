@@ -3,6 +3,9 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 * Due 11 Jan.: [WCAG2ICT - Closed Functionality: Intro and bullets for 1.4.5, 2.4.3, and 4.1.3](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-closed-more-to-review/)
 * Due 11 Jan.: [WCAG2ICT - Review of proposed responses to public comments](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-comment-responses/)
 
+## Preparation for the 5 January (extra meeting to work on issues, content development)
+* Take a look at the [unassigned list of public comment issues](https://github.com/w3c/wcag2ict/issues?q=is%3Aissue+is%3Aopen+label%3A%22Public+Comment%22+no%3Aassignee). We will be working in-meeting on drafting responses starting at the top of the list.
+
 ## Preparation for the 4 January meeting
 * Be prepared to provide status of any open issues assigned to you.
 * Take a look at the [unassigned list of public comment issues](https://github.com/w3c/wcag2ict/issues?q=is%3Aissue+is%3Aopen+label%3A%22Public+Comment%22+no%3Aassignee). We will be working in-meeting on drafting responses starting at the top of the list.
