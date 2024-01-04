@@ -4,6 +4,7 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 * Due 11 Jan.: [WCAG2ICT - Review of proposed responses to public comments](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-comment-responses/)
 
 ## Preparation for the 5 January meeting (weekly Friday extra meeting for January)
+* Look at the survey comments on the SC Problematic for Closed Functionality bullets starting with question 4 for [3.2.3 Consistent Navigation AND 3.2.4 Consistent Identification](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-SC-problematic-last-5/results#xq4) and be prepared to propose alternate text/edits if you have any.
 * Take a look at the [unassigned list of public comment issues](https://github.com/w3c/wcag2ict/issues?q=is%3Aissue+is%3Aopen+label%3A%22Public+Comment%22+no%3Aassignee). We will be working in-meeting on drafting responses starting at the top of the list.
 
 ## Preparation for the 4 January meeting
