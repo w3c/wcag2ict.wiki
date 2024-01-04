@@ -1,6 +1,13 @@
 WCAG2ICT Task Force decisions on this page are recorded as indicted in the [AG WG Decision Policy](http://www.w3.org/WAI/GL/decision-policy).
-## 2023
+## 2024
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
+* 4 January the following decisions on bullets for the SC Problematic for Closed Functionality Section
+    * [Incorporate 2.5.2 Pointer Cancellation option 2, as above as-is, into the SC problematic for Closed Functionality section](https://www.w3.org/2024/01/04-wcag2ict-minutes#r01)
+    * [Incorporate 3.1.1 Language of Page bullet using Option 3 as-is into the SC problematic for closed functionality section.](https://www.w3.org/2024/01/04-wcag2ict-minutes#r02)
+    * [Incorporate 3.1.2 Language of Parts bullet using Option 3 as-is into the SC problematic for closed functionality section.](https://www.w3.org/2024/01/04-wcag2ict-minutes#r03)
+    * Adjustment to 3.1.1 approved for consistency - [update the text for 3.1.1 bullet to replace the phrase "this criterion does not apply" to "the intent of this success criterion would be met".](https://www.w3.org/2024/01/04-wcag2ict-minutes#r04)
+
+## 2023
 * 14 December: [Accept all 4 of the term definitions (encloses, focus indicator, minimum bounding box, and perimeter) proposed in the survey as-is.](https://www.w3.org/2023/12/14-wcag2ict-minutes#r01)
 * 7 December: While discussing 3.2.6 Consistent Help: [Do not add a bullet for 3.2.6 Consistent Help to the SC Problematic for Closed Functionality section.](https://www.w3.org/2023/12/07-wcag2ict-minutes#r03)
 * 16 November: [Incorporate update to SC 4.1.1 changing first “should” to “is to” and second “should no longer” to “would no longer”.](https://www.w3.org/2023/11/16-wcag2ict-minutes#r01)
