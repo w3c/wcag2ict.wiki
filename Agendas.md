@@ -5,6 +5,7 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 * [Survey results: Closed functionality bullets for SCs 2.1.2, 2.1.4, 2.4.7, 3.2.3 and 4.1.2](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-SC-problematic-last-5/results)
 
 ## 5 January Agenda (Friday extra working sessions)
+* Continue work on Closed functionality bullets starting where we left off on 4 Jan. [Survey results: Closed functionality bullets starting at question 4 for 3.2.3 Consistent Navigation and 3.2.4 Consistent Identification](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-SC-problematic-last-5/results#xq4)
 * Work on [unassigned list of public comment issues](https://github.com/w3c/wcag2ict/issues?q=is%3Aissue+is%3Aopen+label%3A%22Public+Comment%22+no%3Aassignee).
 
 ## 4 January Agenda
