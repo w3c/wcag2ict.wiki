@@ -1,7 +1,7 @@
 WCAG2ICT Task Force decisions on this page are recorded as indicted in the [AG WG Decision Policy](http://www.w3.org/WAI/GL/decision-policy).
 ## 2024
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
-* 4 January the following decisions on bullets for the SC Problematic for Closed Functionality Section. Proposed text for the options are contained in the meeting minutes.
+* 4 January the following decisions on bullets for the SC Problematic for Closed Functionality section. Proposed text for the options is contained in the meeting minutes.
     * [Incorporate 2.5.2 Pointer Cancellation option 2, as above as-is, into the SC problematic for Closed Functionality section](https://www.w3.org/2024/01/04-wcag2ict-minutes#r01)
     * [Incorporate 3.1.1 Language of Page bullet using Option 3 as-is into the SC problematic for closed functionality section.](https://www.w3.org/2024/01/04-wcag2ict-minutes#r02)
     * [Incorporate 3.1.2 Language of Parts bullet using Option 3 as-is into the SC problematic for closed functionality section.](https://www.w3.org/2024/01/04-wcag2ict-minutes#r03)
