@@ -1,5 +1,9 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
 
+## 11 January Agenda 
+* Announcements
+* [Survey results: Closed functionality bullets for SCs 2.1.2, 2.1.4, 2.4.7, 3.2.3 and 4.1.2](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-SC-problematic-last-5/results)
+
 ## 5 January Agenda (Friday extra working sessions)
 * Work on [unassigned list of public comment issues](https://github.com/w3c/wcag2ict/issues?q=is%3Aissue+is%3Aopen+label%3A%22Public+Comment%22+no%3Aassignee).
 
