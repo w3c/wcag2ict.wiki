@@ -3,7 +3,8 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 ## 4 January Agenda
 * Announcements
 * Project status and standup
-* AG WG comments on our content review
+* Status of AG WG comments on our content review
+* [Survey results: Closed functionality bullets for SCs 2.1.2, 2.1.4, 2.4.7, 2.5.2, 3.1.1, 3.1.2, 3.2.3 and 4.1.2](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-SC-problematic-last-5/results)
 * Work on [unassigned list of public comment issues](https://github.com/w3c/wcag2ict/issues?q=is%3Aissue+is%3Aopen+label%3A%22Public+Comment%22+no%3Aassignee).
 
 # 2023 Agendas
