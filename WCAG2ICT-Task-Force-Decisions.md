@@ -5,7 +5,7 @@ WCAG2ICT Task Force decisions on this page are recorded as indicted in the [AG W
     * [Incorporate 2.5.2 Pointer Cancellation option 2, as above as-is, into the SC problematic for Closed Functionality section](https://www.w3.org/2024/01/04-wcag2ict-minutes#r01)
     * [Incorporate 3.1.1 Language of Page bullet using Option 3 as-is into the SC problematic for closed functionality section.](https://www.w3.org/2024/01/04-wcag2ict-minutes#r02)
     * [Incorporate 3.1.2 Language of Parts bullet using Option 3 as-is into the SC problematic for closed functionality section.](https://www.w3.org/2024/01/04-wcag2ict-minutes#r03)
-    * Adjustment to 3.1.1 approved for consistency - [update the text for 3.1.1 bullet to replace the phrase "this criterion does not apply" to "the intent of this success criterion would be met".](https://www.w3.org/2024/01/04-wcag2ict-minutes#r04)
+    * Adjustment to 3.1.1 (above) approved for consistency - [update the text for 3.1.1 bullet to replace the phrase "this criterion does not apply" to "the intent of this success criterion would be met".](https://www.w3.org/2024/01/04-wcag2ict-minutes#r04)
 
 ## 2023
 * 14 December: [Accept all 4 of the term definitions (encloses, focus indicator, minimum bounding box, and perimeter) proposed in the survey as-is.](https://www.w3.org/2023/12/14-wcag2ict-minutes#r01)
