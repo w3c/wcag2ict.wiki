@@ -1,7 +1,8 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 ## Preparation for the 11 January meeting
-* Due 11 Jan.: [WCAG2ICT - Closed Functionality: Intro and bullets for 1.4.5, 2.4.3, and 4.1.3](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-closed-more-to-review/)
-* Due 11 Jan.: [WCAG2ICT - Review of proposed responses to public comments](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-comment-responses/)
+* Due 10 Jan.: [WCAG2ICT - Review of updated draft for 3.2.6 Consistent Help](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-2nd-review-consistent-help/)
+* Due 10 Jan.: [WCAG2ICT - Closed Functionality: Intro and bullets for 1.4.5, 2.4.3, and 4.1.3](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-closed-more-to-review/)
+* Due 10 Jan.: [WCAG2ICT - Review of proposed responses to public comments](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-comment-responses/)
 
 ## Preparation for the 5 January meeting (weekly Friday extra meeting for January)
 * Look at the survey comments on the SC Problematic for Closed Functionality bullets starting with question 4 for [3.2.3 Consistent Navigation AND 3.2.4 Consistent Identification](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-SC-problematic-last-5/results#xq4) and be prepared to propose alternate text/edits if you have any.
