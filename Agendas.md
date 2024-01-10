@@ -3,6 +3,7 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 ## 11 January Agenda 
 * Announcements
 * [Survey results: Review of updated draft for 3.2.6 Consistent Help](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-2nd-review-consistent-help/results)
+* [Survey results: Review of Closed functionality bullets for SCS 3.2.3 & 3.2.4, 4.1.2, 2.1.2, 2.1.4, and 2.4.7](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-SC-problematic-last-5/results#xq4)
 * [Survey results: Closed functionality bullets for SCs 2.1.2, 2.1.4, 2.4.7, 3.2.3 and 4.1.2](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-SC-problematic-last-5/results)
 * [Survey results: Review of TF responses to public comments](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-comment-responses/)
 
