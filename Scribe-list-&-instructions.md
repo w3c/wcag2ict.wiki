@@ -93,6 +93,7 @@ Here's some common scribe commands for you to use.
 To end the meeting, use the following commands.
 
 1. `rrsagent, draft minutes`
+
     **Note:** Be sure this command completes correctly and RRSagent responds with the link to the minutes before dismissing zakim.
 1. `zakim, bye`
 
