@@ -1,6 +1,12 @@
 WCAG2ICT Task Force decisions on this page are recorded as indicted in the [AG WG Decision Policy](http://www.w3.org/WAI/GL/decision-policy).
+
 ## 2024
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
+* 11 January: [Accept the proposed answers to public comments in Issues 5, 6, 77, 229, 261, and 268 as proposed in the survey, without changes.](https://www.w3.org/2024/01/11-wcag2ict-minutes#r01)
+* 11 January: Decisions regarding 3.2.6 Consistent Help:
+    * [Incorporate the proposal for Applying SC 3.2.6 Consistent Help to Non-Web Documents and Software section as-is.](https://www.w3.org/2024/01/11-wcag2ict-minutes#r02)
+    * [Incorporate proposed Note 3 for SC 3.2.6 Consistent Help as-is.](https://www.w3.org/2024/01/11-wcag2ict-minutes#r03)
+* 11 January: [Incorporate bullets for SC 3.2.3 and 3.2.4 into the SC Problematic for Closed Functionality, as-is.](https://www.w3.org/2024/01/11-wcag2ict-minutes#r04)
 * 4 January the following decisions on bullets for the SC Problematic for Closed Functionality section. Proposed text for the options is contained in the meeting minutes.
     * [Incorporate 2.5.2 Pointer Cancellation option 2, as above as-is, into the SC problematic for Closed Functionality section](https://www.w3.org/2024/01/04-wcag2ict-minutes#r01)
     * [Incorporate 3.1.1 Language of Page bullet using Option 3 as-is into the SC problematic for closed functionality section.](https://www.w3.org/2024/01/04-wcag2ict-minutes#r02)
