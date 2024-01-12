@@ -59,7 +59,7 @@ WCAG 2.2 New/Changed criteria are listed in the following table along with other
 | [2.4.11 Focus Not Obscured (Minimum)](https://wcag2ict.netlify.app/#focus-not-obscured-minimum)|**Done**|**Approved by AG WG on 19 Dec.**|
 | [2.5.7 Dragging Movements](https://wcag2ict.netlify.app/#dragging-movements)|AG WG reviewed, needs an update|AG review in Dec. 2023 indicates adjustments to notes needed. Draft change developed and under review of the TF in survey due 11 Jan 2024.|
 | [2.5.8 Target Size (Minimum)](https://wcag2ict.netlify.app/#target-size-minimum)|**Done - main SC guidance**; need Closed Functionality bullet update|**AG approved on 25 July**; Need to develop bullet for SC problematic for Closed Functionality section and make a note update per [issue 258](https://github.com/w3c/wcag2ict/issues/258)|
-| [3.2.6 Consistent Help](https://wcag2ict.netlify.app/#consistent-help)|Drafting|Developing a draft, expect TF to survey starting 9 Nov. |
+| [3.2.6 Consistent Help](https://wcag2ict.netlify.app/#consistent-help)|Ready for AG review|TF approved on 11 January |
 | [3.3.7 Redundant Entry](https://wcag2ict.netlify.app/#redundant-entry)|**Done**|**Approved by AG WG on 19 Dec.**|
 | [3.3.8 Accessible Authentication (Minimum)](https://wcag2ict.netlify.app/#accessible-authentication-minimum)|TF surveying|Survey results discussion on 16 November, and upcoming meeting on 30 November.|
 | [4.1.1 Parsing (Obsolete and removed)](https://wcag2ict.netlify.app/#parsing)|AG WG reviewed|Approved by TF on 16 Nov., some downvotes on handling of WCAG 2.0, 2.1 interpretation guidance. Working through issue with respondents. Will discuss in AG WG meeting 9 Jan. 2024.|
