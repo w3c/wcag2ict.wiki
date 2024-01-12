@@ -1,4 +1,7 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
+## Preparation for the 18 January meeting
+* Develop your preferred language for the bullet for the SC Problematic for Closed Functionality for SC 4.1.2 Name, Role Value. You can look to various proposals from last week's meeting minutes (3 options were discussed).
+
 ## Preparation for the 12 January meeting
 * Look at the [survey results - Closed Functionality: Intro and bullets for 1.4.5, 2.4.3, and 4.1.3](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-closed-more-to-review/results) and be prepared to discuss potential edits to resolve comments.
 * Take a look at the [unassigned list of public comment issues](https://github.com/w3c/wcag2ict/issues?q=is%3Aissue+is%3Aopen+label%3A%22Public+Comment%22+no%3Aassignee). We will be working in-meeting on drafting responses starting at the top of the list.
