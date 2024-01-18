@@ -2,6 +2,7 @@ WCAG2ICT Task Force decisions on this page are recorded as indicted in the [AG W
 
 ## 2024
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
+* 18 January: [Don't add a note to 2.1.4 Character Key Shortcuts general guidance.](https://www.w3.org/2024/01/18-wcag2ict-minutes.html#r01)
 * 11 January: [Accept the proposed answers to public comments in Issues 5, 6, 77, 229, 261, and 268 as proposed in the survey, without changes.](https://www.w3.org/2024/01/11-wcag2ict-minutes#r01)
 * 11 January: Decisions regarding 3.2.6 Consistent Help:
     * [Incorporate the proposal for Applying SC 3.2.6 Consistent Help to Non-Web Documents and Software section as-is.](https://www.w3.org/2024/01/11-wcag2ict-minutes#r02)
