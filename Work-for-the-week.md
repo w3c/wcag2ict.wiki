@@ -1,4 +1,12 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
+## Preparation for the 25 January meeting
+* Contribute to [discussion on 4.1.2 Name, Role, Value bullet](https://github.com/w3c/wcag2ict/discussions/302) for SC problematic for closed functionality section. 
+* Due 24 Jan.: Survey on public comment responses
+* Due 24 Jan.: Survey on closed functionality content
+
+## Preparation for the 19 January extra meeting
+* We'll be going through the list of public comments that have no response yet to discuss and develop what the response should include. 
+
 ## Preparation for the 18 January meeting
 * Develop your preferred language for the bullet for the SC Problematic for Closed Functionality for SC 4.1.2 Name, Role Value. You can look to various proposals from last week's meeting minutes (3 options were discussed).
 
