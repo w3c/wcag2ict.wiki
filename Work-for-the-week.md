@@ -1,8 +1,8 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 ## Preparation for the 25 January meeting
 * Contribute to [discussion on 4.1.2 Name, Role, Value bullet](https://github.com/w3c/wcag2ict/discussions/302) for SC problematic for closed functionality section. 
-* Due 30 Jan.: Survey on public comment responses
 * Due 30 Jan.: [Survey on update to 2.4.8 Target Size (Minimum) and new draft for 3.3.8 Accessible Authentication](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-miscellaneous-changes/)
+* Due 30 Jan.: Survey on public comment responses
 
 ## Preparation for the 19 January extra meeting
 * We'll be going through the list of public comments that have no response yet to discuss and develop what the response should include. 
