@@ -1,7 +1,7 @@
 * [ ] Closed functionality intro section (Split vote, needs TF discussion): Introductory section – getting close, as both proposals were liked with few edits. Phil incorporating what comments he can into PR from last [survey on introductory Closed Functionality section](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-closed-more-to-review/results). Then will discuss in TF meeting.
 * [ ] "Closed functionality" key term (Small edits, close to consensus): [Survey results on closed functionality definition](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-closed-more-to-review/results#xq8) – Phil handling edits in PR then we can send to TF.
 * SC Problematic for closed functionality (9 SCs):
-    * 1.3.1 Info and Relationships (Draft not started) – Delayed creating a draft, as it will likely be very similar to the one for 4.1.2 Name, Role, Value (below)
+    * [ ] 1.3.1 Info and Relationships (Draft not started) – Delayed creating a draft, as it will likely be very similar to the one for 4.1.2 Name, Role, Value (below)
     * [ ] 1.4.5 Images of Text (Needs small edits, TF may reach consensus in a meeting) – [Survey results on 1.4.5](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-closed-more-to-review/results#xq1) had some pretty easy edits.
     * [ ] 2.1.2 No Keyboard Trap (Updated draft needs TF discussion/review)– Very split [survey results on 2.1.2 draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-SC-problematic-last-5/results#xq6). Friday group drafted updated proposal. TF [discussed     
     * [ ] 2.1.2 updated draft on 18 January](https://www.w3.org/2024/01/18-wcag2ict-minutes#t03), no conclusion yet.
