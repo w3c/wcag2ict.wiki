@@ -3,8 +3,8 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 ## 25 January Agenda
 * Announcements
 * [Discussion on 4.1.2 Name, Role, Value bullet](https://github.com/w3c/wcag2ict/discussions/302) for SC problematic for closed functionality section.
-* [Latest proposal for Comments on Closed Functionality section](https://deploy-preview-307--wcag2ict.netlify.app/#comments-on-closed-functionality) based on the survey [Survey results](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-closed-more-to-review/results#xq4) 
-* [Latest proposal for key term "Closed functionality](https://deploy-preview-306--wcag2ict.netlify.app/#closed-functionality) based on [survey results for the key term "Closed functionality"](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-closed-more-to-review/results#xq8) 
+* [Latest proposal for Comments on Closed Functionality section](https://deploy-preview-307--wcag2ict.netlify.app/#comments-on-closed-functionality) based on [survey results on Closed intro](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-closed-more-to-review/results#xq4) 
+* [Latest proposal for key term "closed functionality"](https://deploy-preview-306--wcag2ict.netlify.app/#closed-functionality) based on [survey results - review of "closed functionality"](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-closed-more-to-review/results#xq8) 
 
 ## 12 January Agenda
 * Announcements
