@@ -1,6 +1,13 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
 
+## 25 January Agenda
+* Announcements
+* [Discussion on 4.1.2 Name, Role, Value bullet](https://github.com/w3c/wcag2ict/discussions/302) for SC problematic for closed functionality section.
+* [Latest proposal for Comments on Closed Functionality section](https://deploy-preview-307--wcag2ict.netlify.app/#comments-on-closed-functionality) based on the survey [Survey results](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-closed-more-to-review/results#xq4) 
+* [latest proposal for key term "Closed functionality](https://deploy-preview-306--wcag2ict.netlify.app/#closed-functionality) based on [survey results for the key term "Closed functionality"](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-closed-more-to-review/results#xq8) and the from [PR 306](https://github.com/w3c/wcag2ict/pull/306). 
+
 ## 12 January Agenda
+* Announcements
 * Closed functionality bullets and introductory section (See [survey results - Closed Functionality: Intro and bullets for 1.4.5, 2.4.3, and 4.1.3](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-closed-more-to-review/results).)
 * Work on [unassigned list of public comment issues](https://github.com/w3c/wcag2ict/issues?q=is%3Aissue+is%3Aopen+label%3A%22Public+Comment%22+no%3Aassignee).
 
