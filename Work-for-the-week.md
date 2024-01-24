@@ -2,7 +2,7 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 ## Preparation for the 16 January meeting
 * Look at the various [open public comment issues](https://github.com/w3c/wcag2ict/issues?q=is%3Aopen+is%3Aissue+label%3A%22Public+Comment%22) starting with the newest and be prepared to provide the pertinent points for the response. If you have the time and inclination assign yourself one and develop a response we can discuss in the meeting.
 
-**NOTE: Even the two issues with "TF answer completed" have some ongoing discussion that may require further changes to the document.
+**NOTE: Even the two issues with the label "TF answer completed" have some ongoing discussion that may require further changes to the document.
 
 ## Preparation for the 25 January meeting
 * Contribute to [discussion on 4.1.2 Name, Role, Value bullet](https://github.com/w3c/wcag2ict/discussions/302) for SC problematic for closed functionality section. 
