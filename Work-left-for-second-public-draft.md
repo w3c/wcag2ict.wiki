@@ -1,6 +1,6 @@
 The following work items will need to be completed and agreed upon before we can progress to publishing the next draft. The last status, in bold text, shows where we are and what needs to be done. 
 
-* [ ] Closed functionality intro section **(Split vote, needs TF discussion)**: Introductory section – getting close, as both proposals were liked with few edits. Last [survey on introductory Closed Functionality section](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-closed-more-to-review/results) in questions 4-6.
+* [ ] Closed functionality intro section **(Split vote, needs TF discussion)**: Introductory section – getting close, as both proposals were liked with few edits. Last [survey on introductory Closed Functionality section](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-closed-more-to-review/results) in questions 4-6. Phil updated in [PR 307(https://github.com/w3c/wcag2ict/pull/307)
 * [ ] "Closed functionality" key term **(Small edits made per survey, TF to discuss)**: [Survey results on closed functionality definition](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-closed-more-to-review/results#xq8) – Phil updated in [PR 306](https://github.com/w3c/wcag2ict/pull/306), ready for TF review.
 * SC Problematic for closed functionality (9 SCs):
     * [ ] 1.3.1 Info and Relationships **(Draft not started)** – Delayed creating a draft, as it will likely be very similar to the one for 4.1.2 Name, Role, Value (below).
