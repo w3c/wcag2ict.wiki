@@ -6,7 +6,8 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 
 ## Preparation for the 25 January meeting
 * Contribute to [discussion on 4.1.2 Name, Role, Value bullet](https://github.com/w3c/wcag2ict/discussions/302) for SC problematic for closed functionality section. 
-* Read the [survey results for the Closed functionality intro section](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-closed-more-to-review/results#xq5) and be prepared to choose a proposal option you are most comfortable with. Previous survey results were quite split.
+* Read the [survey results for the Closed functionality intro section](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-closed-more-to-review/results#xq4) and the [latest proposal](https://deploy-preview-307--wcag2ict.netlify.app/#comments-on-closed-functionality) on the section that incorporates comments from questions 5 and 6 of the survey. Be prepared to choose a proposal option you are most comfortable with. Previous survey results were quite split. The latest edits from the survey have been incorporated into [PR 307](https://github.com/w3c/wcag2ict/pull/307).
+* Read the [survey results for the "Closed functionality" key term](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-closed-more-to-review/results#xq8) and the [latest proposal](https://deploy-preview-306--wcag2ict.netlify.app/#closed-functionality) from [PR 306](https://github.com/w3c/wcag2ict/pull/306). Be prepared to discuss/reach consensus.
 * Due 30 Jan.: [Survey on update to 2.4.8 Target Size (Minimum) and new draft for 3.3.8 Accessible Authentication](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-miscellaneous-changes/)
 * Due 30 Jan.: [Survey on public comment responses - group 1](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Jan-public-responses/)
 
