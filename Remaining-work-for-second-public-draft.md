@@ -1,3 +1,5 @@
+The following work items will need to be completed and agreed upon before we can progress to publishing the next draft. 
+
 * [ ] Closed functionality intro section **(Split vote, needs TF discussion)**: Introductory section – getting close, as both proposals were liked with few edits. Phil incorporating what comments he can into PR from last [survey on introductory Closed Functionality section](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-closed-more-to-review/results). Then will discuss in TF meeting.
 * [ ] "Closed functionality" key term **(Small edits, close to consensus)**: [Survey results on closed functionality definition](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-closed-more-to-review/results#xq8) – Phil handling edits in PR then we can send to TF.
 * SC Problematic for closed functionality (9 SCs):
