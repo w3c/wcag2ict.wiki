@@ -1,4 +1,6 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
+## Preparation for the 1 February meeting
+* Contribute to the SC problematic for Closed Functionality discussion for [4.1.3 Status messages in the Google doc](https://docs.google.com/document/d/1ejuKX3cq06b3MY48h2wJPHJXfFYJLIjI0rUNf3PfoJQ/edit#heading=h.esh2qkal341s).
 ## Preparation for the 26 January meeting
 * Look at the various [open public comment issues](https://github.com/w3c/wcag2ict/issues?q=is%3Aopen+is%3Aissue+label%3A%22Public+Comment%22+-label%3A%22Surveying%22) starting with the newest and be prepared to provide the pertinent points for the response. If you have the time and inclination assign yourself one and develop a response we can discuss in the meeting.
 
