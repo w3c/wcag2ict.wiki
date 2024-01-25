@@ -111,7 +111,7 @@ WCAG2ICT Task Force decisions on this page are recorded as indicted in the [AG W
 * 6 April: [Incorporate 1.4.11 Non-text Contrast into the editor’s draft as proposed with the closed functionality content as surveyed without changes.](https://www.w3.org/2023/04/06-wcag2ict-minutes.html#r01)
 * 30 March: [Incorporate both 1.4.12 Non-text Contrast with the changes indicated in the linked comment above and Mary Jo’s editorial change.](https://www.w3.org/2023/03/30-wcag2ict-minutes.html#r01)
 * 30 March: [Merge 2.5.2 Pointer Cancellation into the editor’s draft with the changes Mitchell proposed and Bruce’s update to Note 1 (text above).](https://www.w3.org/2023/03/30-wcag2ict-minutes.html#r02)
-* 30 March: [Merge Mary Jo’s proposal with Fernanda’s proposed change and Mitchell’s edits for 4.1.2 Status Messages into the editor’s draft.](https://www.w3.org/2023/03/30-wcag2ict-minutes.html#r03)
+* 30 March: [Merge Mary Jo’s proposal with Fernanda’s proposed change and Mitchell’s edits for 4.1.3 Status Messages into the editor’s draft.](https://www.w3.org/2023/03/30-wcag2ict-minutes.html#r03)
 * 2 March: [Incorporate both the Key Terms and Level AAA-only definitions sections with the note and example changes as edited in the meeting.](https://www.w3.org/2023/03/02-wcag2ict-minutes#r01)
 * 2 March: [Merge the proposal for 1.4.13 into the editor’s draft with the edited text in Mary Jo’s comment on the issue (linked above)](https://www.w3.org/2023/03/02-wcag2ict-minutes#r02)
 * 23 February: [Incorporate SC 2.5.3 with the changes noted in the minutes: Change to note in the "name" and addition of closed functionality verbiage.](https://www.w3.org/2023/02/23-wcag2ict-minutes.html#r01)
