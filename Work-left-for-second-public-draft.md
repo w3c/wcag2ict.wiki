@@ -22,7 +22,7 @@ The following work items will need to be completed and agreed upon before we can
         * [ ] 196 **(Needs discussion, may need a proposal)**: Can a non-web software act as, or have, a conforming alternate version? Content needed.
         * [ ] 243 **(Needs discussion, decision, and possible doc changes)**: Revisit TF decision on inclusion of WCAG intent sections
         * [ ] 257 **(Needs draft answer, Document may need changes)**: Clarity on testing 1.4.10 Reflow on mobile devices. Draft answer was done, but further comments indicate Notes 6 and 7 seem to contradict each other.
-    * Public comments (FPWD and otherwise)**: 3 responses being surveyed for 30 January, and 7 issues to go.
+    * Public comments (FPWD and otherwise): 3 responses being surveyed for 30 January, and 7 issues to go.
         * [ ] 4 **(Needs draft answer)**: Looking for guidance for SC 1.4.4 Resize Text on mobile native apps
         * [ ] 77 **(New draft answer, needs review; Document may need further updating)**: Including WCAG supplements and Making Content Usable for People with Cognitive and Learning Disabilities  – TF settled on an answer and an update to the draft. However, Lisa asked for further changes. 
         * [ ] 200 **(Needs draft answer)**: CSS Pixels – Verify how density-independent pixels behave in Windows and Mac
