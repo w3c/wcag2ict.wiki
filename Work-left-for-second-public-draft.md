@@ -32,10 +32,10 @@ The following work items will need to be completed and agreed upon before we can
         * [ ] [225](https://github.com/w3c/wcag2ict/issues/225) **(Surveying)**: More affirmative examples – Survey due 30 January
         * [ ] [226](https://github.com/w3c/wcag2ict/issues/226) **(Needs draft answer)**: Where a technology does not support an SC – TF had previously answered this, then there was further conversation where Sam was not happy with changes made to address AG WG review comments from Detlev. May need to say where the underlying platform or technology does not support reflow, then the software would meet the essential exception. Changes are still to be discussed & drafted.
         * [ ] [227](https://github.com/w3c/wcag2ict/issues/227) **(Surveying)**: CSS pixels – How to measure CSS pixel equivalents for systems with closed functionality – Survey due 30 January.
-        * [ ] 230 **(Surveying)**: 2.6 Software – Survey due 30 January
-        * [ ] 308 **(NEW)**: Native application equivalent in set of documents vs set of software programs
+        * [ ] [230](https://github.com/w3c/wcag2ict/issues/230) **(Surveying)**: 2.6 Software – Survey due 30 January
+        * [ ] [308](https://github.com/w3c/wcag2ict/issues/308) **(NEW)**: Native application equivalent in set of documents vs set of software programs
 * Editor tasks – mostly pre-publication cleanup:
-    * [ ] 255 **(waiting for stable content)** Editorial changes/checks – there’s a list to be done once all content is in the document.
+    * [ ] [255](https://github.com/w3c/wcag2ict/issues/255) **(waiting for stable content)** Editorial changes/checks – there’s a list to be done once all content is in the document.
     * [ ] Clean up editor’s draft notes, add in any other editors notes.
     * [ ] Update acknowledgements
 * Publication preparation
