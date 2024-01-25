@@ -17,8 +17,7 @@ The following work items will need to be completed and agreed upon before we can
 * [ ] Add SC 3.3.8 Accessible Authentication (Minimum) **(Surveying new draft & new notes)** – Last WCAG 2.2 SC!! [Survey of 3.3.8](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-miscellaneous-changes/) is due 30 January. Unsure this will be all that’s needed.
 * [ ] 4.1.1 Parsing **(No conclusion, may draft different note)** – Handling of WCAG 2.0 and 2.1 and the AG WG thumbs down. TF agrees this shouldn’t be applied to non-web documents and software, as any alternate DOM is not directly accessible to test like it is on the Web. One can only test by probing accessibility API or using a screen reader and bad results are not easily attributable to bad markup. To test and fail this SC, one would have to pre-test the markup before it gets built/integrated into the non-web software. May change reasoning in document to reflect this.
 * Open issues:
-    * Issues from the TF (5 of them):
-        * [x] 54 **(Needs draft answer, no document change)**: Making the approach to the four “set of Web pages” SCs acceptable – asked Mike Pluke to handle, no action yet. Now complete, issue closed. 
+    * Issues from the TF (4 of them):
         * [ ] 145 **(Needs discussion, likely not to be done)**: Add info/content on the WCAG exemptions in regulatory work.
         * [ ] 196 **(Needs discussion, may need a proposal)**: Can a non-web software act as, or have, a conforming alternate version? Content needed.
         * [ ] 243 **(Needs discussion, decision, and possible doc changes)**: Revisit TF decision on inclusion of WCAG intent sections
