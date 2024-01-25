@@ -25,7 +25,7 @@ The following work items will need to be completed and agreed upon before we can
         * [ ] 257 **(Needs draft answer, Document may need changes)**: Clarity on testing 1.4.10 Reflow on mobile devices. Draft answer was done, but further comments indicate Notes 6 and 7 seem to contradict each other.
     * Public comments (FPWD and otherwise)**: 3 responses being surveyed for 30 January, and 7 issues to go.
         * [ ] 4 **(Needs draft answer)**: Looking for guidance for SC 1.4.4 Resize Text on mobile native apps
-        * [ ] 77 **(Needs draft answer)Document may need further updating)**: Including WCAG supplements and Making Content Usable for People with Cognitive and Learning Disabilities – TF settled on an answer and an update to the draft. However, Lisa doesn’t like the change and wants further changes to be drafted.
+        * [ ] 77 **(New draft answer, needs review; Document may need further updating)**: Including WCAG supplements and Making Content Usable for People with Cognitive and Learning Disabilities  – TF settled on an answer and an update to the draft. However, Lisa asked for further changes. 
         * [ ] 200 **(Needs draft answer)**: CSS Pixels – Verify how density-independent pixels behave in Windows and Mac
         * [ ] 216 **(Needs draft answer)**: Inconsistency between 1.4.12 Text Spacing and 4.1.3 Status Messages
         * [ ] 217 **(Getting close)**: Stale closed functionality examples – Phil drafting changes based on last survey
