@@ -25,7 +25,7 @@ The following work items will need to be completed and agreed upon before we can
         * [ ] [4](https://github.com/w3c/wcag2ict/issues/4) **(Needs draft answer)**: Looking for guidance for SC 1.4.4 Resize Text on mobile native apps
         * [ ] [77](https://github.com/w3c/wcag2ict/issues/77) **(New draft answer, needs review; Document may need further updating)**: Including WCAG supplements and Making Content Usable for People with Cognitive and Learning Disabilities  – TF settled on an answer and an update to the draft. However, Lisa asked for further changes. 
         * [ ] [200](https://github.com/w3c/wcag2ict/issues/200) **(Needs draft answer)**: CSS Pixels – Verify how density-independent pixels behave in Windows and Mac
-        * [ ] [216](https://github.com/w3c/wcag2ict/issues/216) **(Needs draft answer)**: Inconsistency between 1.4.12 Text Spacing and 4.1.3 Status Messages
+        * [ ] [216](https://github.com/w3c/wcag2ict/issues/216) **(Surveying)**: Inconsistency between 1.4.12 Text Spacing and 4.1.3 Status Messages
         * [ ] [217](https://github.com/w3c/wcag2ict/issues/217) **(Getting close)**: Stale closed functionality examples – Phil drafting changes based on last survey
         * [ ] [221](https://github.com/w3c/wcag2ict/issues/221) **(Needs draft answer)**: 1.4.10 Reflow applied to self-service terminals/kiosks – Not started, assigned to Gregg, but no action taken yet.
         * [ ] [225](https://github.com/w3c/wcag2ict/issues/225) **(Surveying)**: More affirmative examples – Survey due 30 January
