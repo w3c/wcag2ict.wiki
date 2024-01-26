@@ -21,18 +21,18 @@ The following work items will need to be completed and agreed upon before we can
         * [ ] [196](https://github.com/w3c/wcag2ict/issues/196) **(Needs discussion, may need a proposal)**: Can a non-web software act as, or have, a conforming alternate version? Content needed.
         * [ ] [243](https://github.com/w3c/wcag2ict/issues/243) **(Needs discussion, decision, and possible doc changes)**: Revisit TF decision on inclusion of WCAG intent sections
         * [ ] [257](https://github.com/w3c/wcag2ict/issues/257) **(Needs draft answer, Document may need changes)**: Clarity on testing 1.4.10 Reflow on mobile devices. Draft answer was done, but further comments indicate Notes 6 and 7 seem to contradict each other.
-    * Public comments (FPWD and otherwise): 3 responses being surveyed for 30 January, and 7 issues to go.
+    * Public comments (FPWD and otherwise): 3 responses being surveyed for 31 January, and 7 issues to go.
         * [ ] [4](https://github.com/w3c/wcag2ict/issues/4) **(Needs draft answer)**: Looking for guidance for SC 1.4.4 Resize Text on mobile native apps
         * [ ] [77](https://github.com/w3c/wcag2ict/issues/77) **(New draft answer, needs review; Document may need further updating)**: Including WCAG supplements and Making Content Usable for People with Cognitive and Learning Disabilities  – TF settled on an answer and an update to the draft. However, Lisa asked for further changes. 
         * [ ] [200](https://github.com/w3c/wcag2ict/issues/200) **(Needs draft answer)**: CSS Pixels – Verify how density-independent pixels behave in Windows and Mac
         * [ ] [216](https://github.com/w3c/wcag2ict/issues/216) **(Surveying)**: Inconsistency between 1.4.12 Text Spacing and 4.1.3 Status Messages
         * [ ] [217](https://github.com/w3c/wcag2ict/issues/217) **(Getting close)**: Stale closed functionality examples – Phil drafting changes based on last survey
         * [ ] [221](https://github.com/w3c/wcag2ict/issues/221) **(Needs draft answer)**: 1.4.10 Reflow applied to self-service terminals/kiosks – Not started, assigned to Gregg, but no action taken yet.
-        * [ ] [225](https://github.com/w3c/wcag2ict/issues/225) **(Surveying)**: More affirmative examples – Survey due 30 January
+        * [ ] [225](https://github.com/w3c/wcag2ict/issues/225) **(Surveying)**: More affirmative examples – Survey due 31 January
         * [ ] [226](https://github.com/w3c/wcag2ict/issues/226) **(Needs draft answer)**: Where a technology does not support an SC – TF had previously answered this, then there was further conversation where Sam was not happy with changes made to address AG WG review comments from Detlev. May need to say where the underlying platform or technology does not support reflow, then the software would meet the essential exception. Changes are still to be discussed & drafted.
-        * [ ] [227](https://github.com/w3c/wcag2ict/issues/227) **(Surveying)**: CSS pixels – How to measure CSS pixel equivalents for systems with closed functionality – Survey due 30 January.
-        * [ ] [230](https://github.com/w3c/wcag2ict/issues/230) **(Surveying)**: 2.6 Software – Survey due 30 January
-        * [ ] [308](https://github.com/w3c/wcag2ict/issues/308) **(Surveying)**: Native application equivalent in set of documents vs set of software programs
+        * [ ] [227](https://github.com/w3c/wcag2ict/issues/227) **(Surveying)**: CSS pixels – How to measure CSS pixel equivalents for systems with closed functionality – Survey due 31 January.
+        * [ ] [230](https://github.com/w3c/wcag2ict/issues/230) **(Surveying)**: 2.6 Software – Survey due 31 January
+        * [ ] [308](https://github.com/w3c/wcag2ict/issues/308) **(Surveying)**: Native application equivalent in set of documents vs set of software programs – Survey due 31 January
 * Editor tasks – mostly pre-publication cleanup:
     * [ ] [255](https://github.com/w3c/wcag2ict/issues/255) **(waiting for stable content)** Editorial changes/checks – there’s a list to be done once all content is in the document.
     * [ ] Clean up editor’s draft notes, add in any other editors notes.
