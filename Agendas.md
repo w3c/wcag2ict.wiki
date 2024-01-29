@@ -1,5 +1,12 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
 
+## 1 February Agenda
+* Announcements
+* Comments on Closed Functionality and definition of "closed functionality" per the [survey results](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-closed-more-to-review/results#xq8). 
+* Discussion on [4.1.3 Status messages in the Google doc](https://docs.google.com/document/d/1ejuKX3cq06b3MY48h2wJPHJXfFYJLIjI0rUNf3PfoJQ/edit#heading=h.esh2qkal341s).
+* Due 31 Jan.: [Survey results for 2.4.8 Target Size (Minimum) and new draft for 3.3.8 Accessible Authentication](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-miscellaneous-changes/results)
+* Due 31 Jan.: [Survey results for public comment responses - group 1](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Jan-public-responses/results)
+
 ## 25 January Agenda
 * Announcements
 * [Discussion on 4.1.2 Name, Role, Value bullet](https://github.com/w3c/wcag2ict/discussions/302) for SC problematic for closed functionality section.
