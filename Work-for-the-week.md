@@ -4,8 +4,7 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 * 
 
 ## Preparation for the 1 February meeting
-* Contribute to the SC problematic for Closed Functionality discussion for [4.1.3 Status messages in the Google doc]
-(https://docs.google.com/document/d/1ejuKX3cq06b3MY48h2wJPHJXfFYJLIjI0rUNf3PfoJQ/edit#heading=h.esh2qkal341s).
+* Contribute to the SC problematic for Closed Functionality discussion for [4.1.3 Status messages in the Google doc](https://docs.google.com/document/d/1ejuKX3cq06b3MY48h2wJPHJXfFYJLIjI0rUNf3PfoJQ/edit#heading=h.esh2qkal341s).
 * Due 30 Jan.: [Survey on update to 2.4.8 Target Size (Minimum) and new draft for 3.3.8 Accessible Authentication](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-miscellaneous-changes/)
 * Due 30 Jan.: [Survey on public comment responses - group 1](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Jan-public-responses/)
 
