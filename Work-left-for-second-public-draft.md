@@ -23,7 +23,7 @@ The following work items will need to be completed and agreed upon before we can
 
 
 ## Open issues
-*** AG WG review comments
+### AG WG review comments
 * [ ] AG Comment on 4.1.1 Parsing **([Issue 266](https://github.com/w3c/wcag2ict/issues/266): No conclusion, may draft different note)** – Handling of WCAG 2.0 and 2.1 and the AG WG thumbs down. TF agrees this shouldn’t be applied to non-web documents and software, as any alternate DOM is not directly accessible to test like it is on the Web. One can only test by probing accessibility API or using a screen reader and bad results are not easily attributable to bad markup. To test and fail this SC, one would have to pre-test the markup before it gets built/integrated into the non-web software. May change reasoning in document to reflect this.
 
 ### Issues from the TF (4 of them)
