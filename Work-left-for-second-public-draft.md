@@ -24,11 +24,19 @@ The following work items will need to be completed and agreed upon before we can
 
 ## Open issues
 ### AG WG review comments
-* [ ] AG Comment on 4.1.1 Parsing **([Issue 266](https://github.com/w3c/wcag2ict/issues/266): No conclusion, may draft different note)** – Handling of WCAG 2.0 and 2.1 and the AG WG thumbs down. TF agrees this shouldn’t be applied to non-web documents and software, as any alternate DOM is not directly accessible to test like it is on the Web. One can only test by probing accessibility API or using a screen reader and bad results are not easily attributable to bad markup. To test and fail this SC, one would have to pre-test the markup before it gets built/integrated into the non-web software. May change reasoning in document to reflect this.
+| Issue | Topic |Last TF activity Date | Status  | Google doc | Notes and/or Next Goal |
+|-------|-------|----------------------|---------|------------|------------------------|
+|[Issue 266](https://github.com/w3c/wcag2ict/issues/266)|Thumbs down on 4.1.1 Parsing|17 Jan.|No conclusion, may draft different note|TF agrees this shouldn’t be applied to non-web documents and software, as any alternate DOM is not directly accessible to test like it is on the Web. One can only test by probing accessibility API or using a screen reader and bad results are not easily attributable to bad markup. To test and fail this SC, one would have to pre-test the markup before it gets built/integrated into the non-web software. May change reasoning in WCAG2ICT to reflect this.|
+
 
 ### Issues from the TF (4 of them)
-* [ ] [145](https://github.com/w3c/wcag2ict/issues/145) **(Needs discussion, likely not to be done)**: Add info/content on the WCAG exemptions in regulatory work.
-* [ ] [196](https://github.com/w3c/wcag2ict/issues/196) **(Needs discussion, may need a proposal)**: Can a non-web software act as, or have, a conforming alternate version? Content needed.
+| Issue | Topic |Last TF activity Date | Status  | Google doc | Notes and/or Next Goal |
+|-------|-------|----------------------|---------|------------|------------------------|
+|[145](https://github.com/w3c/wcag2ict/issues/145)|Add info/content on the WCAG exemptions in regulatory work|14 Apr. 2023|Needs discussion|none|Not likely to be done, but need TF decision to close.|
+|[196](https://github.com/w3c/wcag2ict/issues/196)|Can a non-web software act as, or have, a conforming alternate version?|25 July 2023|Needs discussion|none|If agreed to do something in document, will need drafted content.|
+|[243](https://github.com/w3c/wcag2ict/issues/243)|Revisit TF decision on inclusion of WCAG intent sections|12 Dec.|On hold|Make decision before next publication.|
+|[257](https://github.com/w3c/wcag2ict/issues/257)|Clarity on testing 1.4.10 Reflow on mobile devices|26 Jan.|[Issue 257 doc](https://docs.google.com/document/d/1TbtNcNjrpog8-6OYloMcPILh2UsqUOXBjPwVwv7dPsw/edit?usp=sharing)|The notes 6 & 7 can feel contradictory, so determining if this SC applies is ambiguous.|
+
 * [ ] [243](https://github.com/w3c/wcag2ict/issues/243) **(Needs discussion, decision, and possible doc changes)**: Revisit TF decision on inclusion of WCAG intent sections
 * [ ] [257](https://github.com/w3c/wcag2ict/issues/257) **(Needs draft answer, Document may need changes)**: Clarity on testing 1.4.10 Reflow on mobile devices. Draft answer was done, but further comments indicate Notes 6 and 7 seem to contradict each other.
 
