@@ -5,18 +5,20 @@ The following work items will need to be completed and agreed upon before we can
 
 ## SC Problematic for closed functionality (9 SCs)
 
-| Success Criterion | Issue | Status Date | Status  | Google doc link | Next Goal |
+| Success Criterion | Issue | Status Date | Status  | Google doc link | Notes and/or Next Goal |
 | ----------------|-------|------|---------|-----------------|-----------|
 |1.3.1 Info and Relationships|[275](https://github.com/w3c/wcag2ict/issues/275)|31 Jan.|Draft not started|none|Delayed creating a draft, as it will likely be very similar to the one for 4.1.2 Name, Role, Value (below)|
 |1.4.5 Images of Text|[276](https://github.com/w3c/wcag2ict/issues/276)|31 Jan.|New proposals available|[1.4.5 doc](https://docs.google.com/document/d/1fpa7fX2Hdov3lduiJtSzb0EGSflSlxivtKmKGMsMobs/edit?usp=sharing)|TF needs to review, contribute edits or alternate proposals.|
+|2.1.2 No Keyboard Trap|[Issue 272](https://github.com/w3c/wcag2ict/issues/272)|18 Jan.|Updated draft available|none|Very split [survey results on 2.1.2 draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-SC-problematic-last-5/results#xq6). Friday group drafted updated proposal. TF [discussed     
+2.1.2 updated draft on 18 January](https://www.w3.org/2024/01/18-wcag2ict-minutes#t03), no conclusion yet.|
+|2.1.4 Character Key Shortcuts|[Issue 273](https://github.com/w3c/wcag2ict/issues/273)|31 Jan.|Updated draft available|none|Needs TF discussion/review. Last survey, split [survey results on 2.1.4 draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-SC-problematic-last-5/results#xq7). Friday group redrafted, Full TF [discussion on 2.1.4 at 18 Jan meeting](https://www.w3.org/2024/01/18-wcag2ict-minutes#t03), no conclusion yet. Some wanted to check on how this proposed bullet jives with 2.1.1 Keyboard.|
+|2.4.3 Link Purpose (In Context)|[Issue 274](https://github.com/w3c/wcag2ict/issues/274)|none|Needs edits before next review|Phil making the adjustments. TF may reach consensus in meeting, last [survey results on 2.4.3](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-closed-more-to-review/results#xq2).|
+|||||||
+|||||||
 |||||||
 |||||||
 |||||||
 
-    * [ ] 1.4.5 Images of Text **([Issue 276](https://github.com/w3c/wcag2ict/issues/276): (New proposals available, TF needs to review)** – See [Survey results on 1.4.5](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-closed-more-to-review/results#xq1). Developing options in [Google doc for 1.4.5](https://docs.google.com/document/d/1fpa7fX2Hdov3lduiJtSzb0EGSflSlxivtKmKGMsMobs/edit?usp=sharing)
-    * [ ] 2.1.2 No Keyboard Trap **([Issue 272](https://github.com/w3c/wcag2ict/issues/272): Updated draft needs TF discussion/review)** – Very split [survey results on 2.1.2 draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-SC-problematic-last-5/results#xq6). Friday group drafted updated proposal. TF [discussed     
-2.1.2 updated draft on 18 January](https://www.w3.org/2024/01/18-wcag2ict-minutes#t03), no conclusion yet.
-    * [ ] 2.1.4 Character Key Shortcuts **([Issue 273](https://github.com/w3c/wcag2ict/issues/273): Updated draft needs TF discussion/review)** – Very split [survey results on 2.1.4 draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-SC-problematic-last-5/results#xq7). Friday group redrafted, Full TF [discussion on 2.1.4 at 18 Jan meeting](https://www.w3.org/2024/01/18-wcag2ict-minutes#t03), no conclusion yet. Some wanted to check on how this proposed bullet jives with 2.1.1 Keyboard.
     * [ ] 2.4.3 Link Purpose (In Context) **([Issue 274](https://github.com/w3c/wcag2ict/issues/274): Needs small edits, TF may reach consensus in meeting)** – [Survey results on 2.4.3](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-closed-more-to-review/results#xq2) had few edits, Phil making the adjustments.
     * [ ] 2.4.7 Focus Visible **([Issue 271](https://github.com/w3c/wcag2ict/issues/271): Needs full TF discussion or survey)** - [Survey results on 2.4.7](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-SC-problematic-last-5/results#xq8) were mixed with one “something else” answer. Friday group redrafted, needs TF discussion.
     * [ ] 2.5.8 Target Size (Minimum) **([Issue 293](https://github.com/w3c/wcag2ict/issues/293): Surveying)** – [Survey of new draft for 2.5.8](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-miscellaneous-changes/) due 31 January.
