@@ -7,8 +7,12 @@ The following work items will need to be completed and agreed upon before we can
 
 | SC & issue link | Issue | Date | Status  | Google doc link | Next Goal |
 | ----------------|-------|------|---------|-----------------|-----------|
-|1.3.1 Info and Relationships|[Issue 275](https://github.com/w3c/wcag2ict/issues/275)|31 Jan.|Draft not started|none|Delayed creating a draft, as it will likely be very similar to the one for 4.1.2 Name, Role, Value (below)|
-    * [ ] 1.3.1 Info and Relationships **([Issue 275](https://github.com/w3c/wcag2ict/issues/275): Draft not started)** – Delayed creating a draft, as it will likely be very similar to the one for 4.1.2 Name, Role, Value (below).
+|1.3.1 Info and Relationships|[275](https://github.com/w3c/wcag2ict/issues/275)|31 Jan.|Draft not started|none|Delayed creating a draft, as it will likely be very similar to the one for 4.1.2 Name, Role, Value (below)|
+|1.4.5 Images of Text|[276](https://github.com/w3c/wcag2ict/issues/276)|31 Jan.|New proposals available, TF needs to review|[1.4.5 doc](https://docs.google.com/document/d/1fpa7fX2Hdov3lduiJtSzb0EGSflSlxivtKmKGMsMobs/edit?usp=sharing)|See [Survey results on 1.4.5](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-closed-more-to-review/results#xq1)|
+|||||||
+|||||||
+|||||||
+
     * [ ] 1.4.5 Images of Text **([Issue 276](https://github.com/w3c/wcag2ict/issues/276): (New proposals available, TF needs to review)** – See [Survey results on 1.4.5](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-closed-more-to-review/results#xq1). Developing options in [Google doc for 1.4.5](https://docs.google.com/document/d/1fpa7fX2Hdov3lduiJtSzb0EGSflSlxivtKmKGMsMobs/edit?usp=sharing)
     * [ ] 2.1.2 No Keyboard Trap **([Issue 272](https://github.com/w3c/wcag2ict/issues/272): Updated draft needs TF discussion/review)** – Very split [survey results on 2.1.2 draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-SC-problematic-last-5/results#xq6). Friday group drafted updated proposal. TF [discussed     
 2.1.2 updated draft on 18 January](https://www.w3.org/2024/01/18-wcag2ict-minutes#t03), no conclusion yet.
