@@ -1,5 +1,5 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
-## Preparation for the 2 February extra meeting
+## Preparation for the extra meeting on 2 February
 * Contribute to the [Google doc on proposed changes for 1.4.10 Reflow and proposed answer to Issue 226](https://docs.google.com/document/d/1TbtNcNjrpog8-6OYloMcPILh2UsqUOXBjPwVwv7dPsw/edit?usp=sharing) - Where a technology does not support an SC.
 * 
 
