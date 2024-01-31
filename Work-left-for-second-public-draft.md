@@ -5,7 +5,7 @@ The following work items will need to be completed and agreed upon before we can
 
 ## SC Problematic for closed functionality (9 SCs)
 
-| SC | Issue | Date | Status  | Google doc link | Next Goal |
+| Success Criterion | Issue | Date | Status  | Google doc link | Next Goal |
 | ----------------|-------|------|---------|-----------------|-----------|
 |1.3.1 Info and Relationships|[275](https://github.com/w3c/wcag2ict/issues/275)|31 Jan.|Draft not started|none|Delayed creating a draft, as it will likely be very similar to the one for 4.1.2 Name, Role, Value (below)|
 |1.4.5 Images of Text|[276](https://github.com/w3c/wcag2ict/issues/276)|31 Jan.|New proposals available|[1.4.5 doc](https://docs.google.com/document/d/1fpa7fX2Hdov3lduiJtSzb0EGSflSlxivtKmKGMsMobs/edit?usp=sharing)|TF needs to review, contribute edits or alternate proposals.|
