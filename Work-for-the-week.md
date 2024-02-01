@@ -1,10 +1,7 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 ## Preparation for the extra meeting on 2 February
 * Contribute to the [Google doc on proposed changes for 1.4.10 Reflow and proposed answer to Issue 226](https://docs.google.com/document/d/1TbtNcNjrpog8-6OYloMcPILh2UsqUOXBjPwVwv7dPsw/edit?usp=sharing) - Where a technology does not support an SC.
-* Continue the 1 Feb. discussion on 3.3.8 Accessible Authentication notes, starting with Note 3. See the [Google doc for 3.3.8]([Incorporate PRs 306 and 307 for Comments on Closed Functionality and “closed products” definition updates.](https://www.w3.org/2024/02/01-wcag2ict-minutes#r01)
-[Incorporate the above note proposed for 2.5.8 as-is to that SC and to 1.4.10 and "perimeter" definition.](https://www.w3.org/2024/02/01-wcag2ict-minutes#r02)
-[Incorporate Notes 1 and 2 as edited above into the SC problematic for Closed functionality for SC 2.5.8 Target Size (Minimum).](https://www.w3.org/2024/02/01-wcag2ict-minutes#r03)
-[Incorporate guidance for SC 3.3.8 Accessible Authentication up to the notes (per question 4 in the survey) as-is.](https://www.w3.org/2024/02/01-wcag2ict-minutes#r04)).
+* Continue the 1 Feb. discussion on 3.3.8 Accessible Authentication notes, starting with Note 3. See the [Google doc for 3.3.8](https://docs.google.com/document/d/1op2IO_LEUr9hafvX1doPkwZ2iV1928o_dKgBVl5UYQk/edit?usp=sharing)
 
 ## Preparation for the 1 February meeting
 * Prepare to reach consensus in the meeting for the [Comments on Closed Functionality section](https://deploy-preview-307--wcag2ict.netlify.app/#comments-on-closed-functionality) from [PR 307](https://github.com/w3c/wcag2ict/pull/307/files) and the [key term "closed functionality"](https://deploy-preview-306--wcag2ict.netlify.app/#closed-functionality) from [PR 306](https://github.com/w3c/wcag2ict/pull/306/files) which were updated per the [survey results questions 4-6](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-closed-more-to-review/results#xq8). There were two people who strongly preferred proposal 2. We'll discuss whether their reasoning sways your proposal preference and we'll decide in-meeting which to incorporate. 
