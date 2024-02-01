@@ -2,6 +2,10 @@ WCAG2ICT Task Force decisions on this page are recorded as indicted in the [AG W
 
 ## 2024
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
+* 1 February: [Incorporate PRs 306 and 307 for Comments on Closed Functionality and “closed products” definition updates.](https://www.w3.org/2024/02/01-wcag2ict-minutes#r01)
+* 1 February: [Incorporate the above note proposed for 2.5.8 Target Size (Minimum) as-is to that SC and to 1.4.10 Reflow and "perimeter" definition.](https://www.w3.org/2024/02/01-wcag2ict-minutes#r02)
+* 1 February: [Incorporate Notes 1 and 2 as edited above into the SC problematic for Closed functionality for SC 2.5.8 Target Size (Minimum).](https://www.w3.org/2024/02/01-wcag2ict-minutes#r03)
+* 1 February: [Incorporate guidance for SC 3.3.8 Accessible Authentication up to the notes (per question 4 in the survey) as-is.](https://www.w3.org/2024/02/01-wcag2ict-minutes#r04)
 * 18 January: [Don't add a note to 2.1.4 Character Key Shortcuts general guidance.](https://www.w3.org/2024/01/18-wcag2ict-minutes.html#r01)
 * 11 January: [Accept the proposed answers to public comments in Issues 5, 6, 77, 229, 261, and 268 as proposed in the survey, without changes.](https://www.w3.org/2024/01/11-wcag2ict-minutes#r01)
 * 11 January: Decisions regarding 3.2.6 Consistent Help:
