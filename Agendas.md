@@ -1,4 +1,8 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
+## 8 February Agenda
+* Announcements
+* Comments on Closed Functionality - CfC on which option to incorporate (results of email poll)
+* Survey results for 3.3.8 Accessible Authentication - Starting with [Question 4](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-miscellaneous-changes/results#xq4)
 
 ## 2 February Agenda
 * Work on 1.4.10 Reflow notes due to Issue 226
