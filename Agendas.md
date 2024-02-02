@@ -3,6 +3,7 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 * Announcements
 * Comments on Closed Functionality - CfC on which option to incorporate (results of 1 Feb. email poll)
 * Survey results for 3.3.8 Accessible Authentication - Starting with [Question 4](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-miscellaneous-changes/results#xq4)
+* [Survey results for public comment responses - group 1](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Jan-public-responses/results)
 
 ## 2 February Agenda
 * Work on 1.4.10 Reflow notes due to Issue 226
