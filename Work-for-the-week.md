@@ -1,4 +1,8 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
+## Preparation for the 8 Feb. meeting
+* Respond to email regarding Comments on Closed Functionality section (sent on 1 Feb.)
+*
+
 ## Preparation for the extra meeting on 2 February
 * Contribute to the [Google doc on proposed changes for 1.4.10 Reflow and proposed answer to Issue 226](https://docs.google.com/document/d/1TbtNcNjrpog8-6OYloMcPILh2UsqUOXBjPwVwv7dPsw/edit?usp=sharing) - Where a technology does not support an SC.
 * Continue the 1 Feb. discussion on 3.3.8 Accessible Authentication notes, starting with Note 3. See the [Google doc for 3.3.8](https://docs.google.com/document/d/1op2IO_LEUr9hafvX1doPkwZ2iV1928o_dKgBVl5UYQk/edit?usp=sharing)
