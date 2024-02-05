@@ -7,7 +7,7 @@ The following work items will need to be completed and agreed upon before we can
 |"Closed functionality" key term|[Issue 203](https://github.com/w3c/wcag2ict/issues/203)|1 Feb.|TF consensus on 1 Feb.|none|[PR 306](https://github.com/w3c/wcag2ict/pull/306) was approved by the TF on 1 Feb and content merged into [PR 254] (https://github.com/w3c/wcag2ict/pull/254). PR 254 merge into editor's draft is on hold until we agree upon which option to use for Comments on Closed Functionality.|
 |SC 3.3.8 Accessible Authentication (Minimum)|Issues [42](https://github.com/w3c/wcag2ict/issues/42) and [253](https://github.com/w3c/wcag2ict/issues/253)|1 Feb.|Surveying, TF to discuss 1 Feb.|[3.3.8 doc](https://docs.google.com/document/d/1op2IO_LEUr9hafvX1doPkwZ2iV1928o_dKgBVl5UYQk/edit?usp=sharing)|**Last WCAG 2.2 SC!!** [Survey of 3.3.8](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-miscellaneous-changes/) is due 31 January. Unsure this will be all that’s needed. Extra Friday meeting on 9 Feb. will be working on updates to notes per survey input. |
 
-## SC Problematic for closed functionality (9 SCs)
+## SC Problematic for closed functionality (1 done, 8 SCs left)
 
 | Success Criterion | Issue | Status Date | Status  | Google doc link | Notes and/or Next Goal |
 | ----------------|-------|------|---------|-----------------|-----------|
