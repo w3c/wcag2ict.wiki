@@ -2,6 +2,10 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 ## Preparation for the 8 Feb. meeting
 * Respond to email regarding Comments on Closed Functionality section (sent on 1 Feb.)
 * Due 7 Feb.: Complete the [Survey on public comment responses - group 1](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Jan-public-responses/). Even if you previously completed the survey, take a look at others' survey answers as well as re-examine question 2 (for Issue 227) since the draft answer was modified per Sam's and Mitch's survey input. The answer for question 5 (for Issue 302) was also changed per Mitch's comment.
+* Due 7 Feb.: Weigh in on the various options for the notes we're developing for 3.3.8 Accessible Authentication. Indicate in a comment which option is your preference and why (or draft your own proposal with a new option number).
+    * [Note 3 working area](https://docs.google.com/document/d/1op2IO_LEUr9hafvX1doPkwZ2iV1928o_dKgBVl5UYQk/edit#heading=h.e90gvbliooap)
+    * [Note 4 working area](https://docs.google.com/document/d/1op2IO_LEUr9hafvX1doPkwZ2iV1928o_dKgBVl5UYQk/edit#heading=h.z3essot4tqpy)
+    * [Note 5 working area](https://docs.google.com/document/d/1op2IO_LEUr9hafvX1doPkwZ2iV1928o_dKgBVl5UYQk/edit#heading=h.rkhvefkum5cm) 
 
 ## Preparation for the extra meeting on 2 February
 * Contribute to the [Google doc on proposed changes for 1.4.10 Reflow and proposed answer to Issue 226](https://docs.google.com/document/d/1TbtNcNjrpog8-6OYloMcPILh2UsqUOXBjPwVwv7dPsw/edit?usp=sharing) - Where a technology does not support an SC.
