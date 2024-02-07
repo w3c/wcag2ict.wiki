@@ -1,6 +1,6 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 ## Preparation for the 15 Feb. meeting
-* Due 15 Feb.: Complete the [survey on public and TF comments](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-comment-group2/)
+* Due 14 Feb.: Complete the [survey on public and TF comments](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-comment-group2/)
 
 ## Preparation for the 8 Feb. meeting
 * Respond to email regarding Comments on Closed Functionality section (sent on 1 Feb.)
