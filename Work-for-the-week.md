@@ -2,6 +2,12 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 ## Preparation for the 15 Feb. meeting
 * Due 14 Feb.: Complete the [survey on public and TF comments](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-comment-group2/)
 
+## Preparation for the 9 Feb. meeting
+Weigh in on the various proposals for the notes for SC 3.3.8 in the [Google document for 3.3.8 Accessible Authentication](https://docs.google.com/document/d/1op2IO_LEUr9hafvX1doPkwZ2iV1928o_dKgBVl5UYQk/edit?usp=sharing). Indicate in a comment which option is your preference and why (or draft your own proposal with a new option number). I also created heading sections for each proposed note to quickly link there.
+    * [Note 3 proposals](https://docs.google.com/document/d/1op2IO_LEUr9hafvX1doPkwZ2iV1928o_dKgBVl5UYQk/edit#heading=h.e90gvbliooap)
+    * [Note 4 proposals](https://docs.google.com/document/d/1op2IO_LEUr9hafvX1doPkwZ2iV1928o_dKgBVl5UYQk/edit#heading=h.z3essot4tqpy)
+    * [Note 5 proposals](https://docs.google.com/document/d/1op2IO_LEUr9hafvX1doPkwZ2iV1928o_dKgBVl5UYQk/edit#heading=h.rkhvefkum5cm) 
+
 ## Preparation for the 8 Feb. meeting
 * Respond to email regarding Comments on Closed Functionality section (sent on 1 Feb.)
 * Due 7 Feb.: Complete the [Survey on public comment responses - group 1](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Jan-public-responses/). Even if you previously completed the survey, take a look at others' survey answers as well as re-examine question 2 (for Issue 227) and question 5 (for Issue 302) which were changed per Mitch's and Sam's comments.
