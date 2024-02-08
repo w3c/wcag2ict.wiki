@@ -1,6 +1,7 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 ## Preparation for the 15 Feb. meeting
 * Due 14 Feb.: Complete the [survey on public and TF comments](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-comment-group2/)
+* Be familiar with the survey results regarding responses to public comments - Group 1, starting at [question 4 - Issue 216](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Jan-public-responses/results#xq6) with working to reach a consensus in mind.  
 
 ## Preparation for the 9 Feb. meeting
 Weigh in on the various proposals for the notes for SC 3.3.8 in the [Google document for 3.3.8 Accessible Authentication](https://docs.google.com/document/d/1op2IO_LEUr9hafvX1doPkwZ2iV1928o_dKgBVl5UYQk/edit?usp=sharing). Indicate in a comment which option is your preference and why (or draft your own proposal with a new option number). I also created heading sections for each proposed note to quickly link there.
