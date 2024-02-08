@@ -38,7 +38,7 @@ The following work items will need to be completed and agreed upon before we can
 |[257](https://github.com/w3c/wcag2ict/issues/257)|Clarity on testing 1.4.10 Reflow on mobile devices|26 Jan.|Needs draft, review|[Issue 226 doc](https://docs.google.com/document/d/1TbtNcNjrpog8-6OYloMcPILh2UsqUOXBjPwVwv7dPsw/edit?usp=sharing)|Related to issues 226 and and 221 in the table below. Potentially one answer to solve all 3 issues. Sub-group has been discussing/drafting. (Comment made) Notes 6 & 7 can feel contradictory, so determining if this SC applies is ambiguous. May also need an updated TF answer in the issue, once we settle on language changes.|
 
 ### Public comments (FPWD and otherwise)
-Summary: 4 done, 2 surveyed but not discussed, 1 being surveyed (due 15 Feb.), and 7 issues to go
+Summary: 4 done, 2 surveyed but not discussed, 1 being surveyed (due 15 Feb.), and 4 issues to go
 
 | Issue | Topic |Last TF activity Date | Status  | Google doc | Notes and/or Next Goal |
 |-------|-------|----------------------|---------|------------|------------------------|
