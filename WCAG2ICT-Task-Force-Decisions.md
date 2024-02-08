@@ -4,7 +4,7 @@ WCAG2ICT Task Force decisions on this page are recorded as indicted in the [AG W
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
 * 8 February: [Incorporate Option (proposal) 1 from pull request 254 to finish the update to Comments on Closed Functionality.](https://www.w3.org/2024/02/08-wcag2ict-minutes.html#r01)
 * 8 February: Regarding responses to public comments:
-    * [Finalize the proposed answer to Issue 225 with the edit to add “Conclusion:” to the last paragraph.](https://www.w3.org/2024/02/08-wcag2ict-minutes.html#r02)
+    * [Finalize the proposed answer to Issue 230 with the edit to add “Conclusion:” to the last paragraph.](https://www.w3.org/2024/02/08-wcag2ict-minutes.html#r02) NOTE: Resolution has the incorrect issue number **225** when we were actually discussing/working on 230, as shown in the topic in the meeting minutes.
     * [Finalize the proposed answer to Issue 227 as stated above.](https://www.w3.org/2024/02/08-wcag2ict-minutes.html#r03)
     * [Finalize the proposed answer to Issue 225 as proposed, making the edits Fernanda and Mitch suggest in the survey.](https://www.w3.org/2024/02/08-wcag2ict-minutes.html#r04)
 * 1 February: [Incorporate PRs 306 and 307 for Comments on Closed Functionality and “closed products” definition updates.](https://www.w3.org/2024/02/01-wcag2ict-minutes#r01)
