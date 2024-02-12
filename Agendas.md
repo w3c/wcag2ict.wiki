@@ -1,4 +1,10 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
+## 15 February Agenda
+* Announcements
+* * Survey results regarding responses to public comments - Group 1, starting at [question 4 - Issue 216](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Jan-public-responses/results#xq6)
+* [Survey results for public and TF comments](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-comment-group2/results)
+* [survey results for the Review of 3.3.8 Accessible Authentication notes and SC problematic for closed guidance](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Accessible-auth-round3/results)
+
 ## 8 February Agenda
 * Announcements
 * Comments on Closed Functionality - CfC on which option to incorporate (results of 1 Feb. email poll)
