@@ -1,6 +1,7 @@
 The following work items will need to be completed and agreed upon before we can progress to publishing the next draft. The last status, in bold text, shows where we are and what needs to be done. 
 
 ## New SC and updates to intro sections and definitions
+
 | Section name | Issue | Last TF activity Date | Status  | Google doc | Notes and/or Next Goal |
 | -------------|-------|-----------------------|---------|------------|------------------------|
 |Comments on Closed Functionality|Issues [139](https://github.com/w3c/wcag2ict/issues/139), [240](https://github.com/w3c/wcag2ict/issues/240)|8 Feb.|**Done**|none|[PR 254](https://github.com/w3c/wcag2ict/pull/254) has been merged. |
@@ -19,17 +20,19 @@ The following work items will need to be completed and agreed upon before we can
 |2.4.7 Focus Visible|[Issue 271](https://github.com/w3c/wcag2ict/issues/271)|Mitchell|31 Jan.|Needs full TF discussion or survey|none|[Survey results on 2.4.7](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-SC-problematic-last-5/results#xq8) were mixed with one “something else” answer. Friday group redrafted, needs TF discussion.|
 |2.5.8 Target Size (Minimum)|[Issue 293](https://github.com/w3c/wcag2ict/issues/293)|**Done**|5 Feb.|**Done**|none|Edited notes from the last [survey for 2.5.8](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-miscellaneous-changes/results) agreed and incorporated into the editor's draft.|
 |4.1.2 Name, Role Value|none|?|25 Jan.|Working on updating draft|[4.1.2 doc](https://docs.google.com/document/d/1wNs7-XobyZiBBnSH-85nLg6FXTK4okTdzHOLE_Jp4kw/edit)|Previous draft not accepted by TF in [survey on 4.1.2](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-SC-problematic-last-5/results#xq5). Two meeting discussions ([11 January](https://www.w3.org/2024/01/11-wcag2ict-minutes#t04) and [25 January](https://www.w3.org/2024/01/25-wcag2ict-minutes#t02)). Text not finalized; on 25 January we agreed to make a modification of Proposal 7 in the Google doc with different language for "helps to meet", and that would suffice.|
-|4.1.3 Status Messages|[Issue 277](https://github.com/w3c/wcag2ict/issues/277)|Bruce|31 Jan.|Needs updated draft|[4.1.3 doc](https://docs.google.com/document/d/1ejuKX3cq06b3MY48h2wJPHJXfFYJLIjI0rUNf3PfoJQ/edit?usp=sharing)|One “something else” in the [Survey results for 4.1.3](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-closed-more-to-review/results#xq3).|
-
+| 4.1.3 Status Messages | [Issue 277](https://github.com/w3c/wcag2ict/issues/277) | Bruce | 12 Feb | Updated drafts in Google doc | [4.1.3 doc](https://docs.google.com/document/d/1ejuKX3cq06b3MY48h2wJPHJXfFYJLIjI0rUNf3PfoJQ/edit?usp=sharing) | One “something else” in the [Survey results for 4.1.3](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-closed-more-to-review/results#xq3). |
 
 ## Open issues
+
 ### AG WG review comments
+
 | Issue | Topic |Last TF activity Date | Status  | Google doc | Notes and/or Next Goal |
 |-------|-------|----------------------|---------|------------|------------------------|
 |[Issue 266](https://github.com/w3c/wcag2ict/issues/266)|Thumbs down on 4.1.1 Parsing|17 Jan.|No conclusion, may draft different note|none|TF agrees this shouldn’t be applied to non-web documents and software, as any alternate DOM is not directly accessible to test like it is on the Web. One can only test by probing accessibility API or using a screen reader and bad results are not easily attributable to bad markup. To test and fail this SC, one would have to pre-test the markup before it gets built/integrated into the non-web software. May change reasoning in WCAG2ICT to reflect this.|
 
 
 ### Issues from the TF (4 of them)
+
 | Issue | Topic |Last TF activity Date | Status  | Google doc | Notes and/or Next Goal |
 |-------|-------|----------------------|---------|------------|------------------------|
 |[145](https://github.com/w3c/wcag2ict/issues/145)|Add info/content on the WCAG exemptions in regulatory work|8 Feb.|Surveying, due 14 Feb.|none|Polling using a survey to determine whether this info is considered necessary to include in the WCAG2ICT Note. [Survey results for Issue 145](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-comment-group2/results#xq2)|
@@ -38,6 +41,7 @@ The following work items will need to be completed and agreed upon before we can
 |[257](https://github.com/w3c/wcag2ict/issues/257)|Clarity on testing 1.4.10 Reflow on mobile devices|26 Jan.|Needs draft, review|[Issue 226 doc](https://docs.google.com/document/d/1TbtNcNjrpog8-6OYloMcPILh2UsqUOXBjPwVwv7dPsw/edit?usp=sharing)|Related to issues 226 and and 221 in the table below. Potentially one answer to solve all 3 issues. Sub-group has been discussing/drafting. (Comment made) Notes 6 & 7 can feel contradictory, so determining if this SC applies is ambiguous. May also need an updated TF answer in the issue, once we settle on language changes.|
 
 ### Public comments (FPWD and otherwise)
+
 Summary: 4 done, 2 surveyed but not discussed, 1 being surveyed (due 15 Feb.), and 4 issues to go
 
 | Issue | Topic |Last TF activity Date | Status  | Google doc | Notes and/or Next Goal |
@@ -55,10 +59,12 @@ Summary: 4 done, 2 surveyed but not discussed, 1 being surveyed (due 15 Feb.), a
 |[308](https://github.com/w3c/wcag2ict/issues/308)|Native application equivalent in set of documents vs set of software programs|8 Feb.|Survey ended 7 Feb.|none|TF needs to discuss [survey results for Issue 308](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Jan-public-responses/results#xq7)|
 
 ## Editor tasks – mostly pre-publication cleanup
+
 * [ ] [255](https://github.com/w3c/wcag2ict/issues/255) **(waiting for stable content)** Editorial changes/checks – there’s a list to be done once all content is in the document.
 * [ ] Clean up editor’s draft notes, add in any other editors notes.
 * [ ] Update acknowledgements and company affiliations
 
 ## Publication preparation
+
 * [ ] AG review and handling of the WG comments
 * [ ] Create communication for draft
