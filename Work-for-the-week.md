@@ -6,9 +6,9 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 
 ## Preparation for the 9 Feb. meeting
 Weigh in on the various proposals for the notes for SC 3.3.8 in the [Google document for 3.3.8 Accessible Authentication](https://docs.google.com/document/d/1op2IO_LEUr9hafvX1doPkwZ2iV1928o_dKgBVl5UYQk/edit?usp=sharing). Indicate in a comment which option is your preference and why (or draft your own proposal with a new option number). I also created heading sections for each proposed note to quickly link there.
-    * [Note 3 proposals](https://docs.google.com/document/d/1op2IO_LEUr9hafvX1doPkwZ2iV1928o_dKgBVl5UYQk/edit#heading=h.e90gvbliooap)
-    * [Note 4 proposals](https://docs.google.com/document/d/1op2IO_LEUr9hafvX1doPkwZ2iV1928o_dKgBVl5UYQk/edit#heading=h.z3essot4tqpy)
-    * [Note 5 proposals](https://docs.google.com/document/d/1op2IO_LEUr9hafvX1doPkwZ2iV1928o_dKgBVl5UYQk/edit#heading=h.rkhvefkum5cm) 
+* [Note 3 proposals](https://docs.google.com/document/d/1op2IO_LEUr9hafvX1doPkwZ2iV1928o_dKgBVl5UYQk/edit#heading=h.e90gvbliooap)
+* [Note 4 proposals](https://docs.google.com/document/d/1op2IO_LEUr9hafvX1doPkwZ2iV1928o_dKgBVl5UYQk/edit#heading=h.z3essot4tqpy)
+* [Note 5 proposals](https://docs.google.com/document/d/1op2IO_LEUr9hafvX1doPkwZ2iV1928o_dKgBVl5UYQk/edit#heading=h.rkhvefkum5cm) 
 
 ## Preparation for the 8 Feb. meeting
 * Respond to email regarding Comments on Closed Functionality section (sent on 1 Feb.)
