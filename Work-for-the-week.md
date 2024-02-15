@@ -10,7 +10,6 @@ Be familiar with the survey and discussions on 1.4.12 Text Spacing and 4.1.3 Sta
     * [Original WCAG text for 4.1.3 Status Messages](https://www.w3.org/TR/WCAG22/#status-messages)
     * WCAG2ICT Editor's draft guidance [Applying SC 4.1.3 Status Messages to non-web documents and software)(https://w3c.github.io/wcag2ict/#applying-sc-4-1-3-status-messages-to-non-web-documents-and-software)
     * [Google doc for 4.1.3](https://docs.google.com/document/d/1ejuKX3cq06b3MY48h2wJPHJXfFYJLIjI0rUNf3PfoJQ/edit?usp=sharing) See Bruce's two proposals ["4.1.3 Taken Literally"](https://docs.google.com/document/d/1ejuKX3cq06b3MY48h2wJPHJXfFYJLIjI0rUNf3PfoJQ/edit#heading=h.h23pqwfqw5cj) and ["4.1.3 Go Big"](https://docs.google.com/document/d/1ejuKX3cq06b3MY48h2wJPHJXfFYJLIjI0rUNf3PfoJQ/edit#heading=h.z2ugc5o5w7os)
-    * **Poll:** Option 1: Continue with the language as-is OR Option 2: Change the WCAG2ICT guidance similar to other situations noting it is a commonly supported feature of non-web software to have programmatically available error messages where the platform supports it.
 
 * For 1.4.12 Text Spacing 
     * Current [WCAG2ICT guidance for 1.4.12 Text Spacing](https://w3c.github.io/wcag2ict/#applying-sc-1-4-12-text-spacing-to-non-web-documents-and-software) in the editor's draft
