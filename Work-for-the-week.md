@@ -1,4 +1,21 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
+## Preparation for the 16 Feb. meeting
+Be familiar with the survey and discussions on 1.4.12 Text Spacing and 4.1.3 Status Messages:
+* Public comment [Issue 216 - Inconsistency between WCAG2ICT guidance for 1.4.12 and 4.1.3](https://github.com/w3c/wcag2ict/issues/216) and proposal.  **Note** 4.1.3 expands the scope outside of content implemented using markup languages where 1.4.12 does not. 
+    * **Consider these questions:** 
+        * Is it in the WCAG2ICT purview to expand the scope of the WCAG criteria beyond "content implemented using markup languages"? 
+        * For the SC that contain the language "content implemented using markup language" (1.4.12 Text Spacing, 4.1.3 Status Messages,  does WCAG2ICT expand the scope for either of them?
+       
+* For 4.1.3 Status Messages
+    * [Original WCAG text for 4.1.3 Status Messages](https://www.w3.org/TR/WCAG22/#status-messages)
+    * WCAG2ICT Editor's draft guidance [Applying SC 4.1.3 Status Messages to non-web documents and software)(https://w3c.github.io/wcag2ict/#applying-sc-4-1-3-status-messages-to-non-web-documents-and-software)
+    * [Google doc for 4.1.3](https://docs.google.com/document/d/1ejuKX3cq06b3MY48h2wJPHJXfFYJLIjI0rUNf3PfoJQ/edit?usp=sharing) See Bruce's two proposals ["4.1.3 Taken Literally"](https://docs.google.com/document/d/1ejuKX3cq06b3MY48h2wJPHJXfFYJLIjI0rUNf3PfoJQ/edit#heading=h.h23pqwfqw5cj) and ["4.1.3 Go Big"](https://docs.google.com/document/d/1ejuKX3cq06b3MY48h2wJPHJXfFYJLIjI0rUNf3PfoJQ/edit#heading=h.z2ugc5o5w7os)
+    * **Poll:** Option 1: Continue with the language as-is OR Option 2: Change the WCAG2ICT guidance similar to other situations noting it is a commonly supported feature of non-web software to have programmatically available error messages where the platform supports it.
+
+* For 1.4.12 Text Spacing 
+    * Current [WCAG2ICT guidance for 1.4.12 Text Spacing](https://w3c.github.io/wcag2ict/#applying-sc-1-4-12-text-spacing-to-non-web-documents-and-software) in the editor's draft
+    * [Survey results from the proposed change in language](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Jan-public-responses/results#xq6) which attempts to expand 1.4.12 to apply beyond content implemented using markup languages. 
+
 ## Preparation for the 15 Feb. meeting
 * Due 14 Feb.: Complete the [survey on public and TF comments](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-comment-group2/)
 * Due 14 Feb.: Complete the [survey on the Review of 3.3.8 Accessible Authentication notes and SC problematic for closed guidance](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Accessible-auth-round3/) 
