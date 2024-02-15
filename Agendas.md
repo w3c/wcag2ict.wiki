@@ -1,9 +1,17 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
+
+## 16 February Agenda
+* Handling of SC 4.1.3 Status Messages and 1.4.12 Text Spacing (Differing guidance, expansion of scope, etc.)
+
 ## 15 February Agenda
 * Announcements
 * Survey results regarding responses to public comments - Group 1, starting at [question 4 - Issue 216](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Jan-public-responses/results#xq6)
 * [Survey results for public and TF comments](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-comment-group2/results)
 * [Survey results for the Review of 3.3.8 Accessible Authentication notes and SC problematic for closed guidance](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Accessible-auth-round3/results)
+
+## 9 February Agenda
+* 3.3.8 Accessible Authentication Notes 3 & 4
+* 3.3.8 Accessible Authentication content in SC Problematic for Closed Functionality
 
 ## 8 February Agenda
 * Announcements
