@@ -4,7 +4,7 @@ Be familiar with the survey and discussions on 1.4.12 Text Spacing and 4.1.3 Sta
 * Public comment [Issue 216 - Inconsistency between WCAG2ICT guidance for 1.4.12 and 4.1.3](https://github.com/w3c/wcag2ict/issues/216) and proposal.  **Note** 4.1.3 expands the scope outside of content implemented using markup languages where 1.4.12 does not. 
     * **Consider these questions:** 
         * Is it in the WCAG2ICT purview to expand the scope of the WCAG criteria beyond "content implemented using markup languages"? 
-        * For the SC that contain the language "content implemented using markup language" (1.4.12 Text Spacing, 4.1.3 Status Messages,  does WCAG2ICT expand the scope for either of them?
+        * For the SC that contain the language "content implemented using markup language" (1.4.12 Text Spacing, 4.1.3 Status Messages,  does WCAG2ICT expand the scope for either or both of them?
        
 * For 4.1.3 Status Messages
     * [Original WCAG text for 4.1.3 Status Messages](https://www.w3.org/TR/WCAG22/#status-messages)
