@@ -2,6 +2,11 @@ WCAG2ICT Task Force decisions on this page are recorded as indicted in the [AG W
 
 ## 2024
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
+* 15 February: Decisions on remaining content for SC 3.3.8 Accessible Authentication (Minimum)
+    * [Incorporate Note 3 by adding “If the non-web software is an application” to the beginning of the sentence.](https://www.w3.org/2024/02/15-wcag2ict-minutes.html#r01)
+    * [Incorporate Note 4 as proposed in the survey.](https://www.w3.org/2024/02/15-wcag2ict-minutes.html#r02)
+    * [Incorporate part 1 of the SC problematic for closed functionality for SC 3.3.8 as proposed in Option 2 in the Google doc](https://www.w3.org/2024/02/15-wcag2ict-minutes.html#r03)
+    * [Incorporate part 2 of the SC problematic for closed functionality for SC 3.3.8 as edited in the text shown in IRC (Phil's entry).](https://www.w3.org/2024/02/15-wcag2ict-minutes.html#r04)
 * 8 February: [Incorporate Option (proposal) 1 from pull request 254 to finish the update to Comments on Closed Functionality.](https://www.w3.org/2024/02/08-wcag2ict-minutes.html#r01)
 * 8 February: Regarding responses to public comments:
     * [Finalize the proposed answer to Issue *230* with the edit to add “Conclusion:” to the last paragraph.](https://www.w3.org/2024/02/08-wcag2ict-minutes.html#r02) NOTE: Resolution has the incorrect issue number **225** when we were actually discussing/working on 230, as shown in the topic in the meeting minutes.
