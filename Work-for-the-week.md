@@ -1,4 +1,8 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
+## Preparation for the 23 Feb. meeting
+* Complete the survey on 4.1.3 Status Messages (Link coming soon!)
+* If you wish to help with proposing changes to 1.4.12 Text Spacing, here's the [Google doc for 1.4.12](https://docs.google.com/document/d/1_tw8vvXEESl2ybOCWw59psPq7so1oNj4LSghU0hgCZM/edit?usp=sharing). This is due to conversations we've been having regarding [Issue 216 - Inconsistency between 1.4.12 Text Spacing and 4.1.3 Status Messages](https://github.com/w3c/wcag2ict/issues/216)
+
 ## Preparation for the 16 Feb. meeting
 Be familiar with the survey and discussions on 1.4.12 Text Spacing and 4.1.3 Status Messages:
 * Public comment [Issue 216 - Inconsistency between WCAG2ICT guidance for 1.4.12 and 4.1.3](https://github.com/w3c/wcag2ict/issues/216) and proposal.  **Note** 4.1.3 expands the scope outside of content implemented using markup languages where 1.4.12 does not. The answer we surveyed proposed to change 1.4.12 Text Spacing to be more similar to 4.1.3 (though clunky language was used)
