@@ -1,10 +1,12 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 ## Preparation for the 24 Feb. meeting
 * Work on the proposals for the Status Messages SC in the [Google doc for 1.4.12](https://docs.google.com/document/d/1_tw8vvXEESl2ybOCWw59psPq7so1oNj4LSghU0hgCZM/edit?usp=sharing)
-* Provide input on the proposals Mitch has in the [Google doc for 1.4.5 Images of Text](https://docs.google.com/document/d/1fpa7fX2Hdov3lduiJtSzb0EGSflSlxivtKmKGMsMobs/edit#heading=h.qaseh5iistu0). We'll discuss at the meeting.
+* Provide and/or read input on the proposals Mitch has in the [Google doc for 1.4.5 Images of Text](https://docs.google.com/document/d/1fpa7fX2Hdov3lduiJtSzb0EGSflSlxivtKmKGMsMobs/edit#heading=h.qaseh5iistu0). We'll work on this in the meeting.
 
 ## Preparation for the 23 Feb. meeting
 * Due 21 Feb.: Complete the [survey on 4.1.3 Status Messages](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Status-Messages-update/)
+* Read survey results for [question 5 of the Review of proposed responses to public comments - group 1](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Jan-public-responses/results#xq7). This is the last question to finish out discussions of this survey. Goal is to agree on what changes are necessary and reach consensus.
+* Read the [Review of proposed responses to public comments survey results](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-comment-group2/results).
 * If you wish to help with proposing changes to 1.4.12 Text Spacing, here's the [Google doc for 1.4.12](https://docs.google.com/document/d/1_tw8vvXEESl2ybOCWw59psPq7so1oNj4LSghU0hgCZM/edit?usp=sharing). This is due to conversations we've been having regarding [Issue 216 - Inconsistency between 1.4.12 Text Spacing and 4.1.3 Status Messages](https://github.com/w3c/wcag2ict/issues/216)
 
 ## Preparation for the 16 Feb. meeting
