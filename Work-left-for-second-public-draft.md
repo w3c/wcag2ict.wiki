@@ -1,13 +1,5 @@
 The following work items will need to be completed and agreed upon before we can progress to publishing the next draft. The last status, in bold text, shows where we are and what needs to be done. 
 
-## New SC and updates to intro sections and definitions
-
-| Section name | Issue | Last TF activity Date | Status  | Google doc | Notes and/or Next Goal |
-| -------------|-------|-----------------------|---------|------------|------------------------|
-|Comments on Closed Functionality|Issues [139](https://github.com/w3c/wcag2ict/issues/139), [240](https://github.com/w3c/wcag2ict/issues/240)|8 Feb.|**Done**|none|[PR 254](https://github.com/w3c/wcag2ict/pull/254) has been merged. AG WG will need to review. |
-|"Closed functionality" key term|[Issue 203](https://github.com/w3c/wcag2ict/issues/203)|8 Feb.|**Done**|none|[PR 254](https://github.com/w3c/wcag2ict/pull/254) has been merged. AG WG will need to review.|
-|SC 3.3.8 Accessible Authentication (Minimum)|Issues [42](https://github.com/w3c/wcag2ict/issues/42) and [253](https://github.com/w3c/wcag2ict/issues/253)|20 Feb.|**Done**|[3.3.8 doc](https://docs.google.com/document/d/1op2IO_LEUr9hafvX1doPkwZ2iV1928o_dKgBVl5UYQk/edit?usp=sharing)|TF consensus on 15 Feb.[PR 259](https://github.com/w3c/wcag2ict/pull/259) has been merged. AG WG will need to review.|
-
 ## SC Problematic for closed functionality (1 done, 8 SCs left)
 
 | Success Criterion | Issue | Assigned to | Status Date | Status  | Google doc link | Notes and/or Next Goal |
@@ -57,6 +49,14 @@ Summary: 4 done, 2 surveyed but not discussed, 1 being surveyed (due 15 Feb.), a
 |[227](https://github.com/w3c/wcag2ict/issues/227)|CSS pixels – How to measure CSS pixel equivalents for systems with closed functionality|8 Feb.|**Done**|none|Response updated with TF agreed edits, and issue marked with "TF answer complete".| 
 |[230](https://github.com/w3c/wcag2ict/issues/230)|2.6 Software|8 Feb.|**Done**|none|Response updated with TF agreed edits, and issue marked with "TF answer complete".|
 |[308](https://github.com/w3c/wcag2ict/issues/308)|Native application equivalent in set of documents vs set of software programs|8 Feb.|Survey ended 7 Feb.|none|TF needs to discuss [survey results for Issue 308](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Jan-public-responses/results#xq7)|
+
+## New SC and updates to intro sections and definitions
+
+| Section name | Issue | Last TF activity Date | Status  | Google doc | Notes and/or Next Goal |
+| -------------|-------|-----------------------|---------|------------|------------------------|
+|Comments on Closed Functionality|Issues [139](https://github.com/w3c/wcag2ict/issues/139), [240](https://github.com/w3c/wcag2ict/issues/240)|8 Feb.|**Done**|none|[PR 254](https://github.com/w3c/wcag2ict/pull/254) has been merged. AG WG will need to review. |
+|"Closed functionality" key term|[Issue 203](https://github.com/w3c/wcag2ict/issues/203)|8 Feb.|**Done**|none|[PR 254](https://github.com/w3c/wcag2ict/pull/254) has been merged. AG WG will need to review.|
+|SC 3.3.8 Accessible Authentication (Minimum)|Issues [42](https://github.com/w3c/wcag2ict/issues/42) and [253](https://github.com/w3c/wcag2ict/issues/253)|20 Feb.|**Done**|[3.3.8 doc](https://docs.google.com/document/d/1op2IO_LEUr9hafvX1doPkwZ2iV1928o_dKgBVl5UYQk/edit?usp=sharing)|TF consensus on 15 Feb.[PR 259](https://github.com/w3c/wcag2ict/pull/259) has been merged. AG WG will need to review.|
 
 ## Editor tasks – mostly pre-publication cleanup
 
