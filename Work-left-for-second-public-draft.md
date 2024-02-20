@@ -6,7 +6,7 @@ The following work items will need to be completed and agreed upon before we can
 | -------------|-------|-----------------------|---------|------------|------------------------|
 |Comments on Closed Functionality|Issues [139](https://github.com/w3c/wcag2ict/issues/139), [240](https://github.com/w3c/wcag2ict/issues/240)|8 Feb.|**Done**|none|[PR 254](https://github.com/w3c/wcag2ict/pull/254) has been merged. AG WG will need to review. |
 |"Closed functionality" key term|[Issue 203](https://github.com/w3c/wcag2ict/issues/203)|8 Feb.|**Done**|none|[PR 254](https://github.com/w3c/wcag2ict/pull/254) has been merged. AG WG will need to review.|
-|SC 3.3.8 Accessible Authentication (Minimum)|Issues [42](https://github.com/w3c/wcag2ict/issues/42) and [253](https://github.com/w3c/wcag2ict/issues/253)|15 Feb.|Content consensus reached 15 Feb.|[3.3.8 doc](https://docs.google.com/document/d/1op2IO_LEUr9hafvX1doPkwZ2iV1928o_dKgBVl5UYQk/edit?usp=sharing)|Remaining content reached consensus, PR updated per the edits and awaiting review to be merged into the editor's draft.|
+|SC 3.3.8 Accessible Authentication (Minimum)|Issues [42](https://github.com/w3c/wcag2ict/issues/42) and [253](https://github.com/w3c/wcag2ict/issues/253)|20 Feb.|**Done**|[3.3.8 doc](https://docs.google.com/document/d/1op2IO_LEUr9hafvX1doPkwZ2iV1928o_dKgBVl5UYQk/edit?usp=sharing)|TF consensus on 15 Feb.|
 
 ## SC Problematic for closed functionality (1 done, 8 SCs left)
 
