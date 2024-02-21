@@ -1,4 +1,8 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
+## 23 February Agenda
+* Survey results - [Review of 4.1.3 Status Messages proposal](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Status-Messages-update/results)
+* Survey results - [Question 5 of the Review of proposed responses to public comments - group 1](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Jan-public-responses/results#xq7)
+* Survey results - [Review of proposed responses to public comments survey results](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-comment-group2/results)
 
 ## 16 February Agenda
 * Handling of SC 4.1.3 Status Messages and 1.4.12 Text Spacing (Differing guidance, expansion of scope, etc.)
