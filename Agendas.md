@@ -1,5 +1,5 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
-## 24 February Agenda
+## 24 February Agenda (Extra Friday call)
 * Adjustments to 1.4.10 Text Spacing guidance  
 * 1.4.5 Images of Text
 * 1.4.10 Reflow (if there's time)
@@ -10,7 +10,7 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 * Survey results - [Question 5 of the Review of proposed responses to public comments - group 1](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Jan-public-responses/results#xq7)
 * Survey results - [Review of proposed responses to public comments survey results](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-comment-group2/results)
 
-## 16 February Agenda
+## 16 February Agenda (Extra Friday call)
 * Handling of SC 4.1.3 Status Messages and 1.4.12 Text Spacing (Differing guidance, expansion of scope, etc.)
 
 ## 15 February Agenda
@@ -19,7 +19,7 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 * [Survey results for public and TF comments](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-comment-group2/results)
 * [Survey results for the Review of 3.3.8 Accessible Authentication notes and SC problematic for closed guidance](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Accessible-auth-round3/results)
 
-## 9 February Agenda
+## 9 February Agenda (Extra Friday call)
 * 3.3.8 Accessible Authentication Notes 3 & 4
 * 3.3.8 Accessible Authentication content in SC Problematic for Closed Functionality
 
@@ -29,7 +29,7 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 * Survey results for 3.3.8 Accessible Authentication - Starting with [Question 4](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-miscellaneous-changes/results#xq4)
 * [Survey results for public comment responses - group 1](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Jan-public-responses/results)
 
-## 2 February Agenda
+## 2 February Agenda (Extra Friday call)
 * Work on 1.4.10 Reflow notes due to Issue 226
 * Work on 3.3.8 Accessible Authentication notes (incorporating survey results)
 
