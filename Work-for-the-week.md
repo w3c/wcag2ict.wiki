@@ -1,7 +1,8 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 ## Preparation for the 24 Feb. meeting
-* Work on the proposals for the Status Messages SC in the [Google doc for 1.4.12](https://docs.google.com/document/d/1_tw8vvXEESl2ybOCWw59psPq7so1oNj4LSghU0hgCZM/edit?usp=sharing)
+* Work on the proposals for the Text Spacing SC in the [Google doc for 1.4.12](https://docs.google.com/document/d/1_tw8vvXEESl2ybOCWw59psPq7so1oNj4LSghU0hgCZM/edit?usp=sharing)
 * Provide and/or read input on the proposals Mitch has in the [Google doc for 1.4.5 Images of Text](https://docs.google.com/document/d/1fpa7fX2Hdov3lduiJtSzb0EGSflSlxivtKmKGMsMobs/edit#heading=h.qaseh5iistu0). We'll work on this in the meeting.
+* If there's time, we'll return to working on 1.4.10 Reflow in the [Google doc for 1.4.10](https://docs.google.com/document/d/1TbtNcNjrpog8-6OYloMcPILh2UsqUOXBjPwVwv7dPsw/edit?usp=sharing)
 
 ## Preparation for the 23 Feb. meeting
 * Due 21 Feb.: Complete the [survey on 4.1.3 Status Messages](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Status-Messages-update/)
