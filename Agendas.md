@@ -6,7 +6,7 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 ## 29 February Agenda
 * Announcements
 * Survey results - [Review of proposed responses to public comments - Group 2, starting with question 2](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-comment-group2/results#xq2)
-* Survey results - [Text spacing guidance changes]() **Link coming soon**
+* Survey results - [Review of Text spacing changes and response to Issue 216]() **Link coming soon**
 
 ## 24 February Agenda (Extra Friday call)
 * Status messages - new note?
