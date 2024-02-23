@@ -2,6 +2,12 @@ WCAG2ICT Task Force decisions on this page are recorded as indicted in the [AG W
 
 ## 2024
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
+* 22 February: Decisions on SC 4.1.3 Status Messages
+    * [Incorporate the word substitution (which is really no word substitution) as as shown in Option 1 as-is for SC 4.1.3.](https://www.w3.org/2024/02/22-wcag2ict-minutes#r01)
+    * [Incorporate Notes 1 and 2 for SC 4.1.3 as proposed in the survey.](https://www.w3.org/2024/02/22-wcag2ict-minutes#r02)
+    * [Incorporate into the proposed SC problematic for closed functionality, the proposed content for SC 3.3.8 (was actually 4.1.3 per the topic name) as-is.](https://www.w3.org/2024/02/22-wcag2ict-minutes#r03)
+* 22 February: [Finalize the proposed answer to Issue 308 with the changes proposed by Mitch (removing the two paragraphs polled above) and adding a link in the first sentence to the key term "software".](https://www.w3.org/2024/02/22-wcag2ict-minutes#r04)
+[Accept the changes and issue answer for Issue 77 as proposed in the survey.](https://www.w3.org/2024/02/22-wcag2ict-minutes#r05)
 * 15 February: Decisions on remaining content for SC 3.3.8 Accessible Authentication (Minimum)
     * [Incorporate Note 3 by adding “If the non-web software is an application” to the beginning of the sentence.](https://www.w3.org/2024/02/15-wcag2ict-minutes.html#r01)
     * [Incorporate Note 4 as proposed in the survey.](https://www.w3.org/2024/02/15-wcag2ict-minutes.html#r02)
