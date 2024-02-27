@@ -34,7 +34,7 @@ The following work items will need to be completed and agreed upon before we can
 
 ### Public comments (FPWD and otherwise)
 
-Summary: 4 done, 2 surveyed but not discussed, 1 being surveyed (due 15 Feb.), and 4 issues to go
+Summary: 6 done, 1 being surveyed (due 29 Feb.), and 4 issues to go
 
 | Issue | Topic |Last TF activity Date | Status  | Google doc | Notes and/or Next Goal |
 |-------|-------|----------------------|---------|------------|------------------------|
