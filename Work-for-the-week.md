@@ -1,4 +1,10 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
+## Preparation for the 29 Feb. meeting
+* Complete the [survey on 1.4.12 Text Spacing and 1.4.5 Images of Text](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-text-spacing-and-images/)
+* Participate in the [Discussion on Issue 196](https://github.com/w3c/wcag2ict/discussions/310) - Can a non-web software act as, or have, a conforming alternate version?
+* Read the results of the [survey question on Issue 243](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-comment-group2/results#xq3) to prepare for the discussion.
+
+
 ## Preparation for the 24 Feb. meeting
 * Work on [proposal for a new note](https://docs.google.com/document/d/1ejuKX3cq06b3MY48h2wJPHJXfFYJLIjI0rUNf3PfoJQ/edit#heading=h.3c37pduxsida) for 4.1.3 Status Messages based on the survey discussion yesterday
 * Work on the proposals for the Text Spacing SC in the [Google doc for 1.4.12](https://docs.google.com/document/d/1_tw8vvXEESl2ybOCWw59psPq7so1oNj4LSghU0hgCZM/edit?usp=sharing)
