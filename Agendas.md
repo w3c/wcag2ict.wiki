@@ -1,12 +1,13 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
+
 ## 1 March Agenda (Extra Friday call)
-* 1.4.5 Images of Text
-* 1.4.10 Reflow (if there's time)
+* 1.4.10 Reflow
+* TBD
 
 ## 29 February Agenda
 * Announcements
 * Survey results - [Review of proposed responses to public comments - Group 2, starting with question 2](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-comment-group2/results#xq2)
-* Survey results - [Review of Text spacing changes and response to Issue 216]() **Link coming soon**
+* Survey results - [Review of 1.4.12 Text Spacing and Images of Text proposals](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-text-spacing-and-images/results)
 
 ## 24 February Agenda (Extra Friday call)
 * Status messages - new note?
