@@ -8,6 +8,7 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 * Announcements
 * Survey results - [Review of proposed responses to public comments - Group 2, starting with question 2](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-comment-group2/results#xq2)
 * Survey results - [Review of 1.4.12 Text Spacing and Images of Text proposals](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-text-spacing-and-images/results)
+* [Discussion on Issue 196](https://github.com/w3c/wcag2ict/discussions/310) - Can a non-web software act as, or have, a conforming alternate version?
 
 ## 24 February Agenda (Extra Friday call)
 * Status messages - new note?
