@@ -1,7 +1,12 @@
-WCAG2ICT Task Force decisions on this page are recorded as indicted in the [AG WG Decision Policy](http://www.w3.org/WAI/GL/decision-policy).
+WCAG2ICT Task Force decisions on this page are recorded as indicated in the [AG WG Decision Policy](http://www.w3.org/WAI/GL/decision-policy).
 
 ## 2024
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
+* 29 February: [We will remove including the Understanding Intent sections starting with the next public draft.](https://www.w3.org/2024/02/29-wcag2ict-minutes#r01)
+* Regarding changes to SC 1.4.12 Text Spacing
+    * [Change draft to have no word substitutions on the SC 1.4.12 Text Spacing.](https://www.w3.org/2024/02/29-wcag2ict-minutes#r02)
+    * [Include Note 3, for SC 1.4.12 Text Spacing as edited in the minutes above.](https://www.w3.org/2024/02/29-wcag2ict-minutes#r03)
+    * [Update the SC Problematic for Closed for SC 1.4.12 Text Spacing, as edited by Bruce above.](https://www.w3.org/2024/02/29-wcag2ict-minutes#r04)
 * 22 February: Decisions on SC 4.1.3 Status Messages
     * [Incorporate the word substitution (which is really no word substitution) as as shown in Option 1 as-is for SC 4.1.3.](https://www.w3.org/2024/02/22-wcag2ict-minutes#r01)
     * [Incorporate Notes 1 and 2 for SC 4.1.3 as proposed in the survey.](https://www.w3.org/2024/02/22-wcag2ict-minutes#r02)
