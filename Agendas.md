@@ -359,7 +359,7 @@ Guidance development working session today on the following:
 * Discussion: Readiness of SC 2.1.4 proposal to incorporate into editor's draft (Continue from last week)
 * Discussion: Loïc's proposal for 1.4.12 Text Spacing
 
-## 26 January Agenda
+## 25 January Agenda
 * Announcements
 * Project standup (status of your assigned issues)
 * Survey: Readiness of SC 2.1.4 proposal to incorporate into editor's draft
