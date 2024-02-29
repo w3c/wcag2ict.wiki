@@ -1,4 +1,11 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
+## Preparation for the 6 March meeting
+* Complete the survey to [review answers to public comments - Group 3](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-responses-3/)
+
+## Preparation for the 1 March meeting
+* Work on 1.4.10 Reflow in the [Google doc for 1.4.10](https://docs.google.com/document/d/1TbtNcNjrpog8-6OYloMcPILh2UsqUOXBjPwVwv7dPsw/edit?usp=sharing) 
+* SC Problematic for Closed Functionality: Keyboard-related SCs ([2.1.4 Character Key Shortcuts proposal from Issue 273](https://github.com/w3c/wcag2ict/issues/273#issuecomment-1899446876), [2.4.7 Focus Visible](https://docs.google.com/document/d/1xPIPbvz5TPB_HHL0yjEExZ_Vg1l9diUHBCemt7TEFXs/edit#heading=h.qrce41b56du1) google doc, and [2.1.2 No Keyboard Trap](https://github.com/w3c/wcag2ict/issues/272#issuecomment-1907909391))
+
 ## Preparation for the 29 Feb. meeting
 * Complete the [survey on 1.4.12 Text Spacing and 1.4.5 Images of Text](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-text-spacing-and-images/)
 * Participate in the [Discussion on Issue 196](https://github.com/w3c/wcag2ict/discussions/310) - Can a non-web software act as, or have, a conforming alternate version?
