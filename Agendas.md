@@ -8,7 +8,7 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 
 ## 1 March Agenda (Extra Friday call)
 * 1.4.10 Reflow
-* TBD
+* Keyboard SCs: 2.1.4 Character Key Shortcuts, 2.4.7 Focus Visible, 2.1.2 No Keyboard Trap
 
 ## 29 February Agenda
 * Announcements
