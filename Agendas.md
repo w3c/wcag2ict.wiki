@@ -1,5 +1,11 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
 
+## 8 March Agenda (Extra Friday call)
+* SC Problematic for Closed Functionality: 4.1.2 Name, Role, Value
+* SC Problematic for Closed Functionality: 1.3.1 Info and Relationships
+* Any carry-over needing changes due to Thursday call
+
+
 ## 7 March Agenda
 * Announcements
 * [Survey results: SC Problematic for Closed Functionality - 1.4.5 Images of Text](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-text-spacing-and-images/results#xq5)
