@@ -1,6 +1,7 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 ## Preparation for the 7 March meeting
 * Complete the survey to [review answers to public comments - Group 3](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-responses-3/)
+* Complete the survey on the [proposed adjustments for the keyboard-related SCs](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-closed-keyboard-scs/)
 * Be prepared to discuss/reach consensus on the SC Problematic for Closed Functionality content for 1.4.5 Images of Text we surveyed last week. See the [Survey results on 1.4.5](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-text-spacing-and-images/results#xq5).
 
 ## Preparation for the 1 March meeting
