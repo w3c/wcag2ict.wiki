@@ -19,7 +19,7 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 * Read the results of the [survey question on Issue 243](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-comment-group2/results#xq3) to prepare for the discussion.
 
 
-## Preparation for the 24 Feb. meeting
+## Preparation for the 24 Feb. (extra Friday) meeting
 * Work on [proposal for a new note](https://docs.google.com/document/d/1ejuKX3cq06b3MY48h2wJPHJXfFYJLIjI0rUNf3PfoJQ/edit#heading=h.3c37pduxsida) for 4.1.3 Status Messages based on the survey discussion yesterday
 * Work on the proposals for the Text Spacing SC in the [Google doc for 1.4.12](https://docs.google.com/document/d/1_tw8vvXEESl2ybOCWw59psPq7so1oNj4LSghU0hgCZM/edit?usp=sharing)
 * Provide and/or read input on the proposals Mitch has in the [Google doc for 1.4.5 Images of Text](https://docs.google.com/document/d/1fpa7fX2Hdov3lduiJtSzb0EGSflSlxivtKmKGMsMobs/edit#heading=h.qaseh5iistu0). We'll work on this in the meeting.
@@ -31,7 +31,7 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 * Read the [Review of proposed responses to public comments survey results](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-comment-group2/results) to be prepared for the discussion.
 * If you wish to help with proposing changes to 1.4.12 Text Spacing, here's the [Google doc for 1.4.12](https://docs.google.com/document/d/1_tw8vvXEESl2ybOCWw59psPq7so1oNj4LSghU0hgCZM/edit?usp=sharing). This is due to conversations we've been having regarding [Issue 216 - Inconsistency between 1.4.12 Text Spacing and 4.1.3 Status Messages](https://github.com/w3c/wcag2ict/issues/216)
 
-## Preparation for the 16 Feb. meeting
+## Preparation for the 16 Feb. (extra Friday) meeting
 Be familiar with the survey and discussions on 1.4.12 Text Spacing and 4.1.3 Status Messages:
 * Public comment [Issue 216 - Inconsistency between WCAG2ICT guidance for 1.4.12 and 4.1.3](https://github.com/w3c/wcag2ict/issues/216) and proposal.  **Note** 4.1.3 expands the scope outside of content implemented using markup languages where 1.4.12 does not. The answer we surveyed proposed to change 1.4.12 Text Spacing to be more similar to 4.1.3 (though clunky language was used)
     * **Consider these questions:** 
@@ -52,7 +52,7 @@ Be familiar with the survey and discussions on 1.4.12 Text Spacing and 4.1.3 Sta
 * Due 14 Feb.: Complete the [survey on the Review of 3.3.8 Accessible Authentication notes and SC problematic for closed guidance](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Accessible-auth-round3/) 
 * Be familiar with the survey results regarding responses to public comments - Group 1, starting at [question 4 - Issue 216](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Jan-public-responses/results#xq6) with working to reach a consensus in mind.  
 
-## Preparation for the 9 Feb. meeting
+## Preparation for the 9 Feb. (extra Friday) meeting
 Weigh in on the various proposals for the notes for SC 3.3.8 in the [Google document for 3.3.8 Accessible Authentication](https://docs.google.com/document/d/1op2IO_LEUr9hafvX1doPkwZ2iV1928o_dKgBVl5UYQk/edit?usp=sharing). Indicate in a comment which option is your preference and why (or draft your own proposal with a new option number). I also created heading sections for each proposed note to quickly link there.
 * [Note 3 proposals](https://docs.google.com/document/d/1op2IO_LEUr9hafvX1doPkwZ2iV1928o_dKgBVl5UYQk/edit#heading=h.e90gvbliooap)
 * [Note 4 proposals](https://docs.google.com/document/d/1op2IO_LEUr9hafvX1doPkwZ2iV1928o_dKgBVl5UYQk/edit#heading=h.z3essot4tqpy)
@@ -66,7 +66,7 @@ Weigh in on the various proposals for the notes for SC 3.3.8 in the [Google docu
     * [Note 4 proposals](https://docs.google.com/document/d/1op2IO_LEUr9hafvX1doPkwZ2iV1928o_dKgBVl5UYQk/edit#heading=h.z3essot4tqpy)
     * [Note 5 proposals](https://docs.google.com/document/d/1op2IO_LEUr9hafvX1doPkwZ2iV1928o_dKgBVl5UYQk/edit#heading=h.rkhvefkum5cm) 
 
-## Preparation for the extra meeting on 2 February
+## Preparation for the 2 February (extra Friday) meeting
 * Contribute to the [Google doc on proposed changes for 1.4.10 Reflow and proposed answer to Issue 226](https://docs.google.com/document/d/1TbtNcNjrpog8-6OYloMcPILh2UsqUOXBjPwVwv7dPsw/edit?usp=sharing) - Where a technology does not support an SC.
 * Continue the 1 Feb. discussion on 3.3.8 Accessible Authentication notes, starting with Note 3. See the [Google doc for 3.3.8](https://docs.google.com/document/d/1op2IO_LEUr9hafvX1doPkwZ2iV1928o_dKgBVl5UYQk/edit?usp=sharing)
 
@@ -76,7 +76,7 @@ Weigh in on the various proposals for the notes for SC 3.3.8 in the [Google docu
 * Due 31 Jan.: [Survey on update to 2.4.8 Target Size (Minimum) and new draft for 3.3.8 Accessible Authentication](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-miscellaneous-changes/)
 * Due 31 Jan.: [Survey on public comment responses - group 1](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Jan-public-responses/)
 
-## Preparation for the 26 January meeting
+## Preparation for the 26 January (extra Friday) meeting
 * Look at the various [open public comment issues](https://github.com/w3c/wcag2ict/issues?q=is%3Aopen+is%3Aissue+label%3A%22Public+Comment%22+-label%3A%22Surveying%22) starting with the newest and be prepared to provide the pertinent points for the response. If you have the time and inclination assign yourself one and develop a response we can discuss in the meeting.
 
 **NOTE: Even the two issues with the label "TF answer completed" have some ongoing discussion that may require further changes to the document.
@@ -88,13 +88,13 @@ Weigh in on the various proposals for the notes for SC 3.3.8 in the [Google docu
 * Due 31 Jan.: [Survey on update to 2.4.8 Target Size (Minimum) and new draft for 3.3.8 Accessible Authentication](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-miscellaneous-changes/)
 * Due 31 Jan.: [Survey on public comment responses - group 1](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Jan-public-responses/)
 
-## Preparation for the 19 January extra meeting
+## Preparation for the 19 January (extra Friday) meeting
 * We'll be going through the list of public comments that have no response yet to discuss and develop what the response should include. 
 
 ## Preparation for the 18 January meeting
 * Develop your preferred language for the bullet for the SC Problematic for Closed Functionality for SC 4.1.2 Name, Role Value. You can look to various proposals from last week's meeting minutes (3 options were discussed).
 
-## Preparation for the 12 January meeting
+## Preparation for the 12 January (extra Friday) meeting
 * Look at the [survey results - Closed Functionality: Intro and bullets for 1.4.5, 2.4.3, and 4.1.3](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-closed-more-to-review/results) and be prepared to discuss potential edits to resolve comments.
 * Take a look at the [unassigned list of public comment issues](https://github.com/w3c/wcag2ict/issues?q=is%3Aissue+is%3Aopen+label%3A%22Public+Comment%22+no%3Aassignee). We will be working in-meeting on drafting responses starting at the top of the list.
 
@@ -103,7 +103,7 @@ Weigh in on the various proposals for the notes for SC 3.3.8 in the [Google docu
 * Due 10 Jan.: [WCAG2ICT - Closed Functionality: Intro and bullets for 1.4.5, 2.4.3, and 4.1.3](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-closed-more-to-review/)
 * Due 10 Jan.: [WCAG2ICT - Review of proposed responses to public comments](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-comment-responses/)
 
-## Preparation for the 5 January meeting (weekly Friday extra meeting for January)
+## Preparation for the 5 January (extra Friday) meeting
 * Look at the survey comments on the SC Problematic for Closed Functionality bullets starting with question 4 for [3.2.3 Consistent Navigation AND 3.2.4 Consistent Identification](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-SC-problematic-last-5/results#xq4) and be prepared to propose alternate text/edits if you have any.
 * Take a look at the [unassigned list of public comment issues](https://github.com/w3c/wcag2ict/issues?q=is%3Aissue+is%3Aopen+label%3A%22Public+Comment%22+no%3Aassignee). We will be working in-meeting on drafting responses starting at the top of the list.
 
