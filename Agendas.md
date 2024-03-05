@@ -2,9 +2,10 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 
 ## 7 March Agenda
 * Announcements
-* [Survey results on 1.4.5 Images of Text](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-text-spacing-and-images/results#xq5)
-* [Survey results for reviewing answers to public comments - Group 3](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-responses-3/results)
-* SC Problematic for Closed Functionality - Keyboard-related SCs (2.1.2 No Keyboard Trap, 2.1.4 Character Key Shortcuts, and 2.4.7 Focus Visible)
+* [Survey results: SC Problematic for Closed Functionality - 1.4.5 Images of Text](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-text-spacing-and-images/results#xq5)
+* [Survey results: SC Problematic for Closed Functionality - Keyboard SCs](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-closed-keyboard-scs/results)
+* [Survey results: Review answers to public comments - Group 3](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-responses-3/results)
+
 
 ## 1 March Agenda (Extra Friday call)
 * 1.4.10 Reflow
