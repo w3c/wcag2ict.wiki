@@ -1,10 +1,15 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
+## Preparation for the 8 March (extra Friday) meeting
+* SC Problematic for Closed Functionality: 4.1.2 Name, Role, Value - [Google doc for 4.1.2](https://docs.google.com/document/d/1wNs7-XobyZiBBnSH-85nLg6FXTK4okTdzHOLE_Jp4kw/edit?usp=sharing). The Background section of the doc has links to previous surveys and discussions if you want to familiarize yourself with its evolution.
+* SC Problematic for Closed Functionality: 1.3.1 Info and Relationships
+* Any carry-over needing changes due to Thursday call
+
 ## Preparation for the 7 March meeting
 * Complete the survey to [review answers to public comments - Group 3](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-responses-3/)
 * Complete the survey on the [proposed adjustments for the keyboard-related SCs](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-closed-keyboard-scs/)
 * Be prepared to discuss/reach consensus on the SC Problematic for Closed Functionality content for 1.4.5 Images of Text we surveyed last week. See the [Survey results on 1.4.5](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-text-spacing-and-images/results#xq5).
 
-## Preparation for the 1 March meeting
+## Preparation for the 1 March (extra Friday) meeting
 * Work on 1.4.10 Reflow in the [Google doc for 1.4.10](https://docs.google.com/document/d/1TbtNcNjrpog8-6OYloMcPILh2UsqUOXBjPwVwv7dPsw/edit?usp=sharing) 
 * SC Problematic for Closed Functionality: Keyboard-related SCs ([2.1.4 Character Key Shortcuts proposal from Issue 273](https://github.com/w3c/wcag2ict/issues/273#issuecomment-1899446876), [2.4.7 Focus Visible](https://docs.google.com/document/d/1xPIPbvz5TPB_HHL0yjEExZ_Vg1l9diUHBCemt7TEFXs/edit#heading=h.qrce41b56du1) google doc, and [2.1.2 No Keyboard Trap](https://github.com/w3c/wcag2ict/issues/272#issuecomment-1907909391))
 
