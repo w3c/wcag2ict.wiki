@@ -1,6 +1,6 @@
 The following work items will need to be completed and agreed upon before we can progress to publishing the next draft. The last status, in bold text, shows where we are and what needs to be done. 
 
-## SC Problematic for closed functionality (2 done, 1 surveying, 6 SCs left)
+## SC Problematic for closed functionality (2 done, 1 surveyed, 3 surveying, 1 ready to survey, 2 SCs left)
 
 | Success Criterion | Issue | Assigned to | Status Date | Status  | Google doc link | Notes and/or Next Goal |
 | ------------------|-------|-------------|-------------|---------|-----------------|-----------|
