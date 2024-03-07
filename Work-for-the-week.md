@@ -3,9 +3,10 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 * Complete the [survey on SC Problematic for Closed Functionality: Remaining proposals](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-SC-problematic-remaining-sc/) **NOTE: Survey not open yet, waiting on 8 March extra meeting to develop 2 of the proposals.**
 
 ## Preparation for the 8 March (extra Friday) meeting
+* Discuss [2.1.1 Keyboard survey results](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-closed-keyboard-scs/results#xq4) to see what the proposal changes to.
+* Discuss [1.4.10 Reflow survey results](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-responses-3/results#xq2) to see how the proposal might change due to concerns.
 * SC Problematic for Closed Functionality: 4.1.2 Name, Role, Value - [Google doc for 4.1.2](https://docs.google.com/document/d/1wNs7-XobyZiBBnSH-85nLg6FXTK4okTdzHOLE_Jp4kw/edit?usp=sharing). The Background section of the doc has links to previous surveys and discussions if you want to familiarize yourself with its evolution.
 * SC Problematic for Closed Functionality: 1.3.1 Info and Relationships
-* Discuss [survey results on 2.1.1 Keyboard](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-closed-keyboard-scs/results#xq4) to see what the proposal changes to.
 
 ## Preparation for the 7 March meeting
 * Complete the survey to [review answers to public comments - Group 3](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-responses-3/)
