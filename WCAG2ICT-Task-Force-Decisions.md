@@ -2,6 +2,9 @@ WCAG2ICT Task Force decisions on this page are recorded as indicated in the [AG 
 
 ## 2024
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
+* 7 March: [Incorporate the proposal for SC 2.1.2 No Keyboard Trap (linked above from the comment in issue 272) into the SC Problematic for Closed Functionality section, as-is.](https://www.w3.org/2024/03/07-wcag2ict-minutes#r01)
+* 7 March: [Incorporate the proposal for SC 2.1.4 Character Key Shortcuts into the SC Problematic for Closed Functionality section, as edited by Mitch (above).](https://www.w3.org/2024/03/07-wcag2ict-minutes#r02)
+* 7 March: [Incorporate the proposal for SC 2.4.7 Focus Visible into the SC Problematic for Closed Functionality section, as edited above.](https://www.w3.org/2024/03/07-wcag2ict-minutes#r03)
 * 29 February: [We will remove including the Understanding Intent sections starting with the next public draft.](https://www.w3.org/2024/02/29-wcag2ict-minutes#r01)
 * Regarding changes to SC 1.4.12 Text Spacing
     * [Change draft to have no word substitutions on the SC 1.4.12 Text Spacing.](https://www.w3.org/2024/02/29-wcag2ict-minutes#r02)
