@@ -1,6 +1,6 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 ## Preparation for the 14 March meeting
-* Complete the [survey on SC Problematic for Closed Functionality: Remaining proposals](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-SC-problematic-remaining-sc/) **NOTE: Survey not open yet, waiting on 8 March extra meeting to develop 2 of the proposals.**
+* Complete the [survey on SC Problematic for Closed Functionality: Remaining proposals](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-SC-problematic-remaining-sc/) **NOTE: Survey not open yet, waiting on 8 March extra meeting to develop proposals to survey.**
 
 ## Preparation for the 8 March (extra Friday) meeting
 * Read [2.1.1 Keyboard survey results](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-closed-keyboard-scs/results#xq4) and think about what changes are needed.
