@@ -5,7 +5,7 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 * SC Problematic for Closed Functionality: 1.3.1 Info and Relationships
 * 2.1.1 Keyboard - Work on changes due to [survey results](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-closed-keyboard-scs/results#xq4)
 * 1.4.10 Reflow - Work on changes due to [survey results](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-responses-3/results#xq2)
-* SC Problematic for Closed Functionality - SCs that require programmatic information (4.1.2, 1.3.1, 1.1.1, 1.3.2, 3.1.1, 3.1.2) OTHERS???
+* SC Problematic for Closed Functionality - SCs that require programmatic information (4.1.2, 1.3.1, 1.1.1, 1.3.2, 3.1.1, 3.1.2, others?)
 
 ## 7 March Agenda
 * Announcements
