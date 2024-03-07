@@ -5,9 +5,9 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 ## Preparation for the 8 March (extra Friday) meeting
 * Read [2.1.1 Keyboard survey results](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-closed-keyboard-scs/results#xq4) and think about what changes are needed.
 * Read [1.4.10 Reflow survey results](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-responses-3/results#xq2) and think about what changes are needed.
-* Prepare for conversation about SCs that require programmatic information:
-    * SC Problematic for Closed Functionality: 4.1.2 Name, Role, Value - [Google doc for 4.1.2](https://docs.google.com/document/d/1wNs7-XobyZiBBnSH-85nLg6FXTK4okTdzHOLE_Jp4kw/edit?usp=sharing). The Background section of the doc has links to previous surveys and discussions if you want to familiarize yourself with its evolution. 
-    * SC Problematic for Closed Functionality: 1.3.1 Info and Relationships
+* Prepare for conversation on SC Problematic for Closed Functionality regarding SCs that require programmatic information:
+    * 4.1.2 Name, Role, Value - [Google doc for 4.1.2](https://docs.google.com/document/d/1wNs7-XobyZiBBnSH-85nLg6FXTK4okTdzHOLE_Jp4kw/edit?usp=sharing). The Background section of the doc has links to previous surveys and discussions if you want to familiarize yourself with its evolution. 
+    * 1.3.1 Info and Relationships (nothing drafted yet), but is in [Issue 275](https://github.com/w3c/wcag2ict/issues/275#issuecomment-1907884441)
     * Read through the [SC Problematic for Closed Functionality](https://w3c.github.io/wcag2ict/#success-criteria-problematic-for-closed-functionality) for the other "programmatic info" SCs to ensure these are consistently worded (1.1.1 Non-text Content, 1.3.2 Meaningful Sequence, 3.1.1 Language of page, 3.1.2 Language of parts.
 
 ## Preparation for the 7 March meeting
