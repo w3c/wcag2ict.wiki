@@ -2,7 +2,7 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 
 ## 14 March
 * Announcements
-* Public comment responses
+* Approve public comment responses - [Issue 216](https://github.com/w3c/wcag2ict/issues/216#issuecomment-1971842036)
 * [Survey results](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-SC-problematic-remaining-sc/results) for remaining SC problematic for Closed Functionality content
 
 ## 8 March Agenda (Extra Friday call)
