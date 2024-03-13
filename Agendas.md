@@ -1,5 +1,9 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
 
+## 14 March
+* Announcements
+* [Survey results](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-SC-problematic-remaining-sc/results) for remaining SC problematic for Closed Functionality content
+
 ## 8 March Agenda (Extra Friday call)
 * 2.1.1 Keyboard - Work on changes due to [survey results](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-closed-keyboard-scs/results#xq4)
 * 1.4.10 Reflow - Work on changes due to [survey results](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-responses-3/results#xq2)
