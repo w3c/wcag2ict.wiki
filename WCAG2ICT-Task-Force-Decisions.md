@@ -2,6 +2,10 @@ WCAG2ICT Task Force decisions on this page are recorded as indicated in the [AG 
 
 ## 2024
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
+* 14 March: [Finalize the answer to issue 216, as-is.](https://www.w3.org/2024/03/14-wcag2ict-minutes#r01)
+* SC Problematic for closed functionality section - per SC guidance:
+    * [Keep text as-is (Option 0) for Name, Role, Value in the SC Problematic for Closed Functionality section, and add Option 5's additional text to the introductory paragraph of the section..](https://www.w3.org/2024/03/14-wcag2ict-minutes#r02)
+    * [Use text in Option 3 (Gregg's edit above) for Info and Relationships in the SC Problematic for Closed Functionality section, and add Option 1's additional text to the introductory paragraph of the section.](https://www.w3.org/2024/03/14-wcag2ict-minutes#r03)
 * 7 March: [Incorporate the proposal for SC 2.1.2 No Keyboard Trap (linked above from the comment in issue 272) into the SC Problematic for Closed Functionality section, as-is.](https://www.w3.org/2024/03/07-wcag2ict-minutes#r01) NOTE: The documented resolution from the meeting erroneously said only the "SC Problematic for Closed Functionality" content, but in the survey we also clearly reviewed an additional note for the "Applying..." section. Both were accepted unanimously in the survey (See the [survey results for 2.1.2 No Keyboard Trap](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-closed-keyboard-scs/results#xq1)).
 * 7 March: [Incorporate the proposal for SC 2.1.4 Character Key Shortcuts into the SC Problematic for Closed Functionality section, as edited by Mitch (above).](https://www.w3.org/2024/03/07-wcag2ict-minutes#r02)
 * 7 March: [Incorporate the proposal for SC 2.4.7 Focus Visible into the SC Problematic for Closed Functionality section, as edited above.](https://www.w3.org/2024/03/07-wcag2ict-minutes#r03)
