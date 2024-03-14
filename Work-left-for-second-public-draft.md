@@ -35,7 +35,7 @@ The following work items will need to be completed and agreed upon before we can
 
 ### Public comments (FPWD and otherwise)
 
-Summary: 6 done, 1 issue answer being surveyed (due 7 Mar.), 2 doc changes being surveyed (due 7 Mar., still need answers in issues), and 2 issues to go
+Summary: 7 done, 2 doc changes being surveyed (due 7 Mar., still need answers in issues), and 2 issues to go
 
 | Issue | Topic |Last TF activity Date | Status  | Google doc | Notes and/or Next Goal |
 |-------|-------|----------------------|---------|------------|------------------------|
