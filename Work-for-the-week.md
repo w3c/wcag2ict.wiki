@@ -1,6 +1,6 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 ## Preparation for the 21 March meeting (Working session due to CSUN)
-* Work on content change proposals and issue answers for remaining open issues (List is TBD - any that carry over from 15 March)
+* Working session this week, so be familiar with the following issues: [196](https://github.com/w3c/wcag2ict/issues/196), [4](https://github.com/w3c/wcag2ict/issues/4), [200](https://github.com/w3c/wcag2ict/issues/200), and [266](https://github.com/w3c/wcag2ict/issues/266). We'll work on any proposals for document changes needed as well as answers to the issues.
 
 ## Preparation for the 15 March (Extra Friday meeting)
 * Propose any content changes due to the latest [closed functionality survey results - starting at question 3](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-SC-problematic-remaining-sc/results#xq3). FYI the survey is still open until midnight 14 March, if you want to add suggested changes or continue working in the survey.
