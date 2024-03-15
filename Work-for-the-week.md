@@ -4,7 +4,7 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 
 ## Preparation for the 15 March (Extra Friday meeting)
 * Propose any content changes due to the latest [closed functionality survey results - starting at question 3](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-SC-problematic-remaining-sc/results#xq3). FYI the survey is still open until midnight 14 March, if you want to add suggested changes or continue working in the survey.
-* Work on content proposals and/or issue answers for remaining open issues: [145](https://github.com/w3c/wcag2ict/issues/145), [196](https://github.com/w3c/wcag2ict/issues/196), [4](https://github.com/w3c/wcag2ict/issues/4), [200](https://github.com/w3c/wcag2ict/issues/200), and [266](https://github.com/w3c/wcag2ict/issues/266)
+* Work on content proposal and/or issue answer for issue [145](https://github.com/w3c/wcag2ict/issues/145)
 
 **NOTE:** Any of this work we don't finish, we'll carry over to the 21 March meeting.
 
