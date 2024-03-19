@@ -1,5 +1,13 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
 
+## 21 March 
+Our regular Task Force meeting will be a working session due to CSUN, as several participants will be at that conference.
+* Develop proposed content changes for [Issue 196](https://github.com/w3c/wcag2ict/issues/196)
+* [4](https://github.com/w3c/wcag2ict/issues/4), [200](https://github.com/w3c/wcag2ict/issues/200), and [266](https://github.com/w3c/wcag2ict/issues/266). We'll work on any proposals for document changes needed as well as answers to these issues.
+
+## 15 March
+* Work on remaining [Survey results from 14 March](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-SC-problematic-remaining-sc/results) proposing changes
+
 ## 14 March
 * Announcements
 * Approve public comment responses - [Issue 216](https://github.com/w3c/wcag2ict/issues/216#issuecomment-1971842036)
