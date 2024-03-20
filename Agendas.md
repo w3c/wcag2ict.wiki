@@ -6,7 +6,7 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 
 ## 21 March 
 Our regular Task Force meeting will be a working session due to CSUN, as several participants will be at that conference.
-* Work on proposal to replace Notes 6 and 7 in Applying SC 1.4.10 Reflow to Non-web Documents and Software
+* Work on [proposed changes for 1.4.10 Reflow](https://docs.google.com/document/d/1TbtNcNjrpog8-6OYloMcPILh2UsqUOXBjPwVwv7dPsw/edit#heading=h.kp9yc0hnzxu7)
 * Develop proposed content changes for [Issue 196](https://github.com/w3c/wcag2ict/issues/196)
 * Work on answers and potential changes for Issues [4](https://github.com/w3c/wcag2ict/issues/4), [200](https://github.com/w3c/wcag2ict/issues/200), and [266](https://github.com/w3c/wcag2ict/issues/266)
 
