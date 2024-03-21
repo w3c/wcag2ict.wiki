@@ -1,4 +1,7 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
+## Preparation for the 22 March (Extra Friday) meeting
+    * Be familiar with the following issues: [196](https://github.com/w3c/wcag2ict/issues/196), [200](https://github.com/w3c/wcag2ict/issues/200), and [266](https://github.com/w3c/wcag2ict/issues/266). Think about whether the document needs changes to address the concerns in each issue and how we might answer them.
+
 ## Preparation for the 21 March meeting (Working session due to CSUN)
 * Working session this week:
     * Be familiar with the current [Proposals 3A and 3B in the Google doc](https://docs.google.com/document/d/1TbtNcNjrpog8-6OYloMcPILh2UsqUOXBjPwVwv7dPsw/edit#heading=h.kp9yc0hnzxu7) for 1.4.10 Reflow 
