@@ -22,7 +22,7 @@ The following work items will need to be completed and agreed upon before we can
 
 | Issue | Topic |Last TF activity Date | Status  | Google doc | Notes and/or Next Goal |
 |-------|-------|----------------------|---------|------------|------------------------|
-|[Issue 266](https://github.com/w3c/wcag2ict/issues/266)|Thumbs down on 4.1.1 Parsing|17 Jan.|No conclusion, may draft different note|none|TF agrees this shouldn’t be applied to non-web documents and software, as any alternate DOM is not directly accessible to test like it is on the Web. One can only test by probing accessibility API or using a screen reader and bad results are not easily attributable to bad markup. To test and fail this SC, one would have to pre-test the markup before it gets built/integrated into the non-web software. May change reasoning in WCAG2ICT to reflect this.|
+|[Issue 266](https://github.com/w3c/wcag2ict/issues/266)|Thumbs down on 4.1.1 Parsing|27 Mar.|Surveying|none|[Survey results for 4.1.1 Parsing due 3 April](https://www.w3.org/2002/09/wbs/55145/WCAG2ICTfinishclosed/results#xq7).|
 
 
 ### Issues from the TF (1 done, 1 discussion thread, 2 doc changes to be drafted)
