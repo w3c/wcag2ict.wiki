@@ -36,14 +36,14 @@ The following work items will need to be completed and agreed upon before we can
 
 ### Public comments (FPWD and otherwise)
 
-Summary: 8 done, 2 doc changes being surveyed (due 7 Mar., still need answers in issues), and 1 issue to go
+Summary: 8 done, 2 doc changes being surveyed (to discuss 28 March, still need answers drafted for 2 related issues), and 1 issue to go
 
 | Issue | Topic |Last TF activity Date | Status  | Google doc | Notes and/or Next Goal |
 |-------|-------|----------------------|---------|------------|------------------------|
 |[4](https://github.com/w3c/wcag2ict/issues/4)|Looking for guidance for SC 1.4.4 Resize Text on mobile native apps|5 Dec.|Needs draft answer, possible doc change|none|Sub-group working through discussions on several topics brought up in this issue. [Comment from Mary Jo](https://github.com/w3c/wcag2ict/issues/4#issuecomment-1841133090) indicates maybe some notes regarding platform support for resizing should be added.|
 |[221](https://github.com/w3c/wcag2ict/issues/221)|1.4.10 Reflow applied to self-service terminals/kiosks|27 Mar.|Surveying doc changes, answer still needed|[1.4.10 Reflow doc](https://docs.google.com/document/d/1TbtNcNjrpog8-6OYloMcPILh2UsqUOXBjPwVwv7dPsw/edit?usp=sharing)|[Survey results for 1.4.10](https://www.w3.org/2002/09/wbs/55145/WCAG2ICTfinishclosed/results#xq2) to be discussed 28 March. Related to issues 226, 227, 257.|
 |[226](https://github.com/w3c/wcag2ict/issues/226)|Where a technology does not support an SC|26 Jan.|Surveying doc changes|[1.4.10 Reflow doc](https://docs.google.com/document/d/1TbtNcNjrpog8-6OYloMcPILh2UsqUOXBjPwVwv7dPsw/edit?usp=sharing)|Surveying doc updates, discussion on 7 Mar. TF had previously answered, but Sam unhappy with changes to address AG WG comments from Detlev. Once doc changes approved, additional comment will need drafting for issue to close out.|
-|[77](https://github.com/w3c/wcag2ict/issues/77)|Including WCAG supplements and Making Content Usable for People with Cognitive and Learning Disabilities|27 Feb.|**Done**|none|TF agreed upon updated response on 22 Feb, merged document changes and responded in issue.|
+|[77](https://github.com/w3c/wcag2ict/issues/77)|Including WCAG supplements and Making Content Usable for People with Cognitive and Learning Disabilities|27 Feb.|Mitch & Phil|none|TF agreed upon updated response on 22 Feb, merged document changes and responded in issue.|
 |[200](https://github.com/w3c/wcag2ict/issues/200)|CSS Pixels – Verify how density-independent pixels behave in Windows and Mac|22 Mar.|**Done**|none|This was answered by the same answer as [Issue 227](https://github.com/w3c/wcag2ict/issues/227).|
 |[216](https://github.com/w3c/wcag2ict/issues/216)|Inconsistency between 1.4.12 Text Spacing and 4.1.3 Status Messages|14 Mar.|**Done**|[1.4.12 doc](https://docs.google.com/document/d/1_tw8vvXEESl2ybOCWw59psPq7so1oNj4LSghU0hgCZM/edit) and [4.1.3 doc](https://docs.google.com/document/d/1ejuKX3cq06b3MY48h2wJPHJXfFYJLIjI0rUNf3PfoJQ/edit#heading=h.h23pqwfqw5cj)|[Answer to 216](https://github.com/w3c/wcag2ict/issues/216#issuecomment-1971842036) finalized.|
 |[217](https://github.com/w3c/wcag2ict/issues/217)|Stale closed functionality examples|8 Feb.|**Done**|none|Updates to examples merged, issue closed.|
