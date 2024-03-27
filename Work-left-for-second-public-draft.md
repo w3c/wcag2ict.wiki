@@ -18,20 +18,20 @@ The following work items will need to be completed and agreed upon before we can
 
 ## Open issues
 
-### AG WG review comments
+### AG WG review comments (1 surveying)
 
 | Issue | Topic |Last TF activity Date | Status  | Google doc | Notes and/or Next Goal |
 |-------|-------|----------------------|---------|------------|------------------------|
-|[Issue 266](https://github.com/w3c/wcag2ict/issues/266)|Thumbs down on 4.1.1 Parsing|27 Mar.|Surveying|none|[Survey results for 4.1.1 Parsing due 3 April](https://www.w3.org/2002/09/wbs/55145/WCAG2ICTfinishclosed/results#xq7).|
+|[Issue 266](https://github.com/w3c/wcag2ict/issues/266)|Thumbs down on 4.1.1 Parsing|27 Mar.|Surveying|[4.1.1 doc](https://github.com/w3c/wcag2ict/issues/266)|[Survey results for 4.1.1 Parsing due 3 April](https://www.w3.org/2002/09/wbs/55145/WCAG2ICTfinishclosed/results#xq7).|
 
 
-### Issues from the TF (1 done, 1 discussion thread, 2 doc changes to be drafted)
+### Issues from the TF (1 done, 2 surveying, 1 doc changes being drafted)
 
 | Issue | Topic |Last TF activity Date | Status  | Google doc | Notes and/or Next Goal |
 |-------|-------|----------------------|---------|------------|------------------------|
 |[145](https://github.com/w3c/wcag2ict/issues/145)|Add info/content on the WCAG exemptions in regulatory work|22 Feb.|Draft content needed|none|Based on [survey results for Issue 145](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-comment-group2/results#xq2) and [meeting discussion on 22 Feb.](https://www.w3.org/2024/02/22-wcag2ict-minutes#t09) we agreed to add only factual info on the affected SCs. Need to draft the content.|
-|[196](https://github.com/w3c/wcag2ict/issues/196)|Can a non-web software act as, or have, a conforming alternate version?|25 July 2023|GitHub discussion started|none|**TF input needed!** See GitHub Discussion: [Conforming alternate version - what this means for non-web documents and software](https://github.com/w3c/wcag2ict/discussions/310). If agreed to do something in document, will need drafted content.|
-|[257](https://github.com/w3c/wcag2ict/issues/257)|Clarity on testing 1.4.10 Reflow on mobile devices|26 Jan.|Needs draft, review|[Issue 226 doc](https://docs.google.com/document/d/1TbtNcNjrpog8-6OYloMcPILh2UsqUOXBjPwVwv7dPsw/edit?usp=sharing)|Related to issues 226 and and 221 in the table below. Potentially one answer to solve all 3 issues. Sub-group has been discussing/drafting. (Comment made) Notes 6 & 7 can feel contradictory, so determining if this SC applies is ambiguous. May also need an updated TF answer in the issue, once we settle on language changes.|
+|[196](https://github.com/w3c/wcag2ict/issues/196)|Can a non-web software act as, or have, a conforming alternate version?|27 Mar.|Surveying|none|[Survey results for 196](https://www.w3.org/2002/09/wbs/55145/WCAG2ICTfinishclosed/results#xq1) proposing this not be addressed in WCAG2ICT will be discussed by TF on 28 March.|
+|[257](https://github.com/w3c/wcag2ict/issues/257)|Clarity on testing 1.4.10 Reflow on mobile devices|26 Jan.|Surveying changes to 1.4.10, then answer to be drafted|[Survey results on 1.4.10 changes](https://www.w3.org/2002/09/wbs/55145/WCAG2ICTfinishclosed/results#xq2) to be discussed 28 March. [Issue 226 doc](https://docs.google.com/document/d/1TbtNcNjrpog8-6OYloMcPILh2UsqUOXBjPwVwv7dPsw/edit?usp=sharing)|Related to issues 226 and and 221 in the table below. Potentially one answer to solve all 3 issues. Sub-group has been discussing/drafting. (Comment made) Notes 6 & 7 can feel contradictory, so determining if this SC applies is ambiguous. May also need an updated TF answer in the issue, once we settle on language changes.|
 |[243](https://github.com/w3c/wcag2ict/issues/243)|Revisit TF decision on inclusion of WCAG intent sections|4 Mar.|**Done**|none|Consensus to remove on 29 Feb., changes merged.|
 
 ### Public comments (FPWD and otherwise)
