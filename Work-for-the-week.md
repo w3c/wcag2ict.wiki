@@ -1,5 +1,9 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 ## Preparation for the 22 March (Extra Friday) meeting
+* Complete the first 2-3 questions of the [survey on remaining proposals](https://www.w3.org/2002/09/wbs/55145/WCAG2ICTfinishclosed/)
+* Be aware of remaining work to be done and be prepared to give status on your assigned items.
+
+## Preparation for the 22 March (Extra Friday) meeting
 * Be familiar with the following issues: [196](https://github.com/w3c/wcag2ict/issues/196), [200](https://github.com/w3c/wcag2ict/issues/200), and [266](https://github.com/w3c/wcag2ict/issues/266). Think about whether the document needs changes to address the concerns in each issue and how we might answer them.
 
 ## Preparation for the 21 March meeting (Working session due to CSUN)
