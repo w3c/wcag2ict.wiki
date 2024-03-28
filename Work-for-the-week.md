@@ -1,8 +1,9 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 
 ## Preparation for the 29 March (Extra Friday) meeting
-* Be ready to discuss what document content changes are needed to address [Issue 145](https://github.com/w3c/wcag2ict/issues/145), 
-* Assuming that 1.4.10 Reflow changes will be approved, develop issue answers for Issues [221](https://github.com/w3c/wcag2ict/issues/221), [226](https://github.com/w3c/wcag2ict/issues/226), and [257](https://github.com/w3c/wcag2ict/issues/257).  We'll initially draft in the [google doc](https://docs.google.com/document/d/1TbtNcNjrpog8-6OYloMcPILh2UsqUOXBjPwVwv7dPsw/edit?usp=sharing)
+* Be ready to discuss what document content changes are needed to address [Issue 145](https://github.com/w3c/wcag2ict/issues/145)
+* Continue discussion on [Issue 4](https://github.com/w3c/wcag2ict/issues/4)
+* Assuming that 1.4.10 Reflow changes will be approved, work on drafting issue answers for Issues [221](https://github.com/w3c/wcag2ict/issues/221), [226](https://github.com/w3c/wcag2ict/issues/226), and [257](https://github.com/w3c/wcag2ict/issues/257).  We'll initially draft in the [google doc](https://docs.google.com/document/d/1TbtNcNjrpog8-6OYloMcPILh2UsqUOXBjPwVwv7dPsw/edit?usp=sharing)
 
 ## Preparation for the 28 March meeting
 * Complete the first 2-3 questions of the [survey on remaining proposals](https://www.w3.org/2002/09/wbs/55145/WCAG2ICTfinishclosed/)
