@@ -1,6 +1,8 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
 ## 29 March (Extra Friday call)
-* TBD
+* [Issue 145](https://github.com/w3c/wcag2ict/issues/145) - Add info/content on the WCAG exemptions in regulatory work
+* [Issue 4](https://github.com/w3c/wcag2ict/issues/4) – Looking for guidance regarding SC 1.4.4, Resize Text, on mobile native apps
+* Issues [221](https://github.com/w3c/wcag2ict/issues/221), [226](https://github.com/w3c/wcag2ict/issues/226), and [257](https://github.com/w3c/wcag2ict/issues/257) which are all related to 1.4.10 Reflow. We'll initially draft answers in the [google doc](https://docs.google.com/document/d/1TbtNcNjrpog8-6OYloMcPILh2UsqUOXBjPwVwv7dPsw/edit?usp=sharing).
 
 ## 28 March
 * Announcements
