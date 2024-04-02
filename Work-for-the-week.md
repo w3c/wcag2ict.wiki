@@ -1,4 +1,11 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
+## Preparation for the 5 April (Extra Friday) meeting
+* Work on in-progress items in the table of [remaining work to be done](https://github.com/w3c/wcag2ict/wiki/Work-left-for-second-public-draft)
+* If needed, draft tweaks based on the [survey due 3 April](https://www.w3.org/2002/09/wbs/55145/WCAG2ICTfinishclosed/results)
+* Preliminary look at [draft issue answers for issues related to 1.4.10 Reflow](https://docs.google.com/document/d/1TbtNcNjrpog8-6OYloMcPILh2UsqUOXBjPwVwv7dPsw/edit#heading=h.a1qg03zaygi6) as well as [potential change to the SC Problematic for Closed Functionality content for 1.4.10](https://docs.google.com/document/d/1TbtNcNjrpog8-6OYloMcPILh2UsqUOXBjPwVwv7dPsw/edit#heading=h.ynsr98668tn5) to better align with general guidance.
+
+## Preparation for the 4 April meeting
+* Complete the [survey on remaining proposals](https://www.w3.org/2002/09/wbs/55145/WCAG2ICTfinishclosed/)
 
 ## Preparation for the 29 March (Extra Friday) meeting
 * Be ready to discuss what document content changes are needed to address [Issue 145](https://github.com/w3c/wcag2ict/issues/145)
