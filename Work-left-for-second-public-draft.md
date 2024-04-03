@@ -25,10 +25,11 @@ The following work items will need to be completed and agreed upon before we can
 |[Issue 266](https://github.com/w3c/wcag2ict/issues/266)|Thumbs down on 4.1.1 Parsing|27 Mar.|Surveying|[4.1.1 doc](https://github.com/w3c/wcag2ict/issues/266)|[Survey results for 4.1.1 Parsing due 3 April](https://www.w3.org/2002/09/wbs/55145/WCAG2ICTfinishclosed/results#xq7).|
 
 
-### Issues from the TF (1 done, 2 surveying, 1 doc changes being drafted)
+### Issues from the TF (1 done, 2 surveying, 1 ready to survey)
 
 | Issue | Topic |Last TF activity Date | Status  | Google doc | Notes and/or Next Goal |
 |-------|-------|----------------------|---------|------------|------------------------|
+|[329](https://github.com/w3c/wcag2ict/issues/329)|Use of requires or required or requiring|3 Apr.|In progress|none|See [PR |
 |[145](https://github.com/w3c/wcag2ict/issues/145)|Add info/content on the WCAG exemptions in regulatory work|3 Apr.|Ready to survey|none|See [PR 330](https://github.com/w3c/wcag2ict/pull/330) for proposed changes. Add to survey due 10 Apr.|
 |[196](https://github.com/w3c/wcag2ict/issues/196)|Can a non-web software act as, or have, a conforming alternate version?|27 Mar.|Surveying|none|[Survey results for 196](https://www.w3.org/2002/09/wbs/55145/WCAG2ICTfinishclosed/results#xq1) proposing this not be addressed in WCAG2ICT will be discussed on 4 April. Started [Issue 196 discussion on 28 March](https://www.w3.org/2024/03/28-wcag2ict-minutes#t06).|
 |[257](https://github.com/w3c/wcag2ict/issues/257)|Clarity on testing 1.4.10 Reflow on mobile devices|26 Jan.|Surveying changes to 1.4.10, Draft issue answer started|[Issue 226 doc](https://docs.google.com/document/d/1TbtNcNjrpog8-6OYloMcPILh2UsqUOXBjPwVwv7dPsw/edit?usp=sharing)|[Survey results on 1.4.10 changes](https://www.w3.org/2002/09/wbs/55145/WCAG2ICTfinishclosed/results#xq2) to be discussed 4 April. Related to issues 226 and and 221. One answer to solve all 3 issues? Changes addressing comment made that Notes 6 & 7 seem contradictory. May need an updated TF answer in the issue once language is settled.|
@@ -62,11 +63,14 @@ Summary: 8 done, 2 doc changes being surveyed (to discuss 4 April, still need an
 
 ## Editor tasks – mostly pre-publication cleanup
 
-* [ ] [255](https://github.com/w3c/wcag2ict/issues/255) **(waiting for stable content)** Editorial changes/checks – there’s a list to be done once all content is in the document.
-* [ ] Clean up editor’s draft notes, add in any other editors notes.
-* [ ] Update acknowledgements and company affiliations
+* [ ] [255](https://github.com/w3c/wcag2ict/issues/255) - Editorial changes/checks – there’s a list to be done once all content is in the document and stable.
+* [ ] [331](https://github.com/w3c/wcag2ict/issues/331) - Update acknowledgements and company affiliations
+* [ ] [332](https://github.com/w3c/wcag2ict/issues/332) - Remove, update, or add editor's notes
+* [ ] [333](https://github.com/w3c/wcag2ict/issues/333) - Task Force review of the draft and agreement to publish
 
 ## Publication preparation
 
-* [ ] AG review and handling of the WG comments
-* [ ] Create communication for draft
+* [ ] [334](https://github.com/w3c/wcag2ict/issues/334) - Set up for AG WG review of latest editor's draft
+* [ ] [335](https://github.com/w3c/wcag2ict/issues/335) - Set up and track horizontal review of the draft
+* [ ] Handle any issues that arise out of horizontal and AG WG reviews.
+* [ ] [336](https://github.com/w3c/wcag2ict/issues/336) - Create communication announcing publication and when comments are due
