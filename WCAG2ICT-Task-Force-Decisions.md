@@ -2,6 +2,9 @@ WCAG2ICT Task Force decisions on this page are recorded as indicated in the [AG 
 
 ## 2024
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
+* 4 April: [Incorporate option 5 for 2.1.1 Keyboard into the SC Problematic for Closed Functionality section, as-is.](https://www.w3.org/2024/04/04-wcag2ict-minutes#r01)
+* 4 April: [Incorporate option 4 for 4.1.3 Status Messages into the SC Problematic for Closed Functionality section, as-is](https://www.w3.org/2024/04/04-wcag2ict-minutes#r02)
+* 4 April: [Incorporate adjustments to 4.1.1 Parsing general guidance using option 2 and editing to expand DOM](https://www.w3.org/2024/04/04-wcag2ict-minutes#r03)
 * 14 March: [Finalize the answer to issue 216, as-is.](https://www.w3.org/2024/03/14-wcag2ict-minutes#r01)
 * 14 March: SC Problematic for closed functionality section - per SC guidance:
     * [Keep text as-is (Option 0) for Name, Role, Value in the SC Problematic for Closed Functionality section, and add Option 5's additional text to the introductory paragraph of the section.](https://www.w3.org/2024/03/14-wcag2ict-minutes#r02)
