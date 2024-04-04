@@ -1,4 +1,14 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
+## 5 April (Extra Friday call)
+* Draft TF responses for the remaining open issues 
+* 1.4.4 Resize Text (potential notes) and response to issue 4
+* ...anything that comes out of the 4 April meeting
+
+## 4 April
+* Announcements
+* [Status of remaining work before next publication](https://github.com/w3c/wcag2ict/wiki/Work-left-for-second-public-draft)
+* [Survey results: Proposals for remaining work](https://www.w3.org/2002/09/wbs/55145/WCAG2ICTfinishclosed/results)
+
 ## 29 March (Extra Friday call)
 * [Issue 145](https://github.com/w3c/wcag2ict/issues/145) - Add info/content on the WCAG exemptions in regulatory work
 * [Issue 4](https://github.com/w3c/wcag2ict/issues/4) – Looking for guidance regarding SC 1.4.4, Resize Text, on mobile native apps
