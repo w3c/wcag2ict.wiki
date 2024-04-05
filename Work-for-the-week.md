@@ -1,4 +1,7 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
+## Preparation for the 11 April meeting
+* Be familiar with the [survey results: Proposals for remaining work](https://www.w3.org/2002/09/wbs/55145/WCAG2ICTfinishclosed/results) for questions 1 through 4. If you have content changes to propose or disagree with the majority, please add any comments or proposals for changes in the issues associated with the review.
+
 ## Preparation for the 5 April (Extra Friday) meeting
 * Work on in-progress items in the table of [remaining work to be done](https://github.com/w3c/wcag2ict/wiki/Work-left-for-second-public-draft)
 * If needed, draft tweaks based on the [survey due 3 April](https://www.w3.org/2002/09/wbs/55145/WCAG2ICTfinishclosed/results)
