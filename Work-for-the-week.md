@@ -1,6 +1,6 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
-## Preparation for the 5 April (Extra Friday) meeting
-* No prep, as there is no meeting on 5 April.
+## Preparation for the 12 April (Extra Friday) meeting
+* No prep, as there is no meeting on 12 April.
 
 ## Preparation for the 11 April meeting
 * Be familiar with the [survey results: Proposals for remaining work](https://www.w3.org/2002/09/wbs/55145/WCAG2ICTfinishclosed/results) for questions 1 through 4. If you have content changes to propose or disagree with the majority of the responses, please add any comments or proposals for changes in the issues associated with the review.
