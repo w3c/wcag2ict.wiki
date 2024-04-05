@@ -1,8 +1,6 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
 ## 5 April (Extra Friday call)
-* Draft TF responses for the remaining open issues 
-* 1.4.4 Resize Text (potential notes) and response to issue 4
-* ...anything that comes out of the 4 April meeting
+* Cancelled due to lack of participants
 
 ## 4 April
 * Announcements
