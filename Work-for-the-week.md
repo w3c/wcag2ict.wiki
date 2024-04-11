@@ -1,5 +1,5 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
-## Preparation for the 12 April (Extra Friday) meeting
+## No 12 April (Extra Friday) meeting
 * No prep, as there is no meeting on 12 April.
 
 ## Preparation for the 11 April meeting
