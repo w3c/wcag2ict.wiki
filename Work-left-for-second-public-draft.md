@@ -7,7 +7,7 @@ The following work items will need to be completed and agreed upon before we can
 
 | Issue | Topic |Last TF activity Date | Status  | Google doc | Notes and/or Next Goal |
 |-------|-------|----------------------|---------|------------|------------------------|
-|[Issue 266](https://github.com/w3c/wcag2ict/issues/266)|Thumbs down on 4.1.1 Parsing|15 Apr.|**Content changes agreed, Answered issue**|[4.1.1 doc](https://github.com/w3c/wcag2ict/issues/266)|Changes incorporated into [PR 338](https://github.com/w3c/wcag2ict/pull/338), and email sent to person who expressed concerns in the AG WG review.|
+|[Issue 266](https://github.com/w3c/wcag2ict/issues/266)|Thumbs down on 4.1.1 Parsing|15 Apr.|**Content changes agreed, Answered issue**|[4.1.1 doc](https://github.com/w3c/wcag2ict/issues/266)|Changes incorporated into [PR 338](https://github.com/w3c/wcag2ict/pull/338), and email sent to those who expressed concerns in the AG WG review.|
 
 
 ### Issues from the TF (1 done, 2 surveying, 1 ready to survey)
