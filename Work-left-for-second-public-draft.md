@@ -1,19 +1,5 @@
 The following work items will need to be completed and agreed upon before we can progress to publishing the next draft. The last status, in bold text, shows where we are and what needs to be done. 
 
-## SC Problematic for closed functionality (6 done, 4 surveying)
-
-| Success Criterion | Issue | Assigned to | Status Date | Status  | Google doc link | Notes and/or Next Goal |
-| ------------------|-------|-------------|-------------|---------|-----------------|-----------|
-|1.3.1 Info and Relationships|[Issue 275](https://github.com/w3c/wcag2ict/issues/275)|Mary Jo|14 Mar.|**Done**|[1.3.1 doc](https://docs.google.com/document/d/1MpaOvryxm-aWZ7UKIzo5X7f3iPEa3iM5lagS6pxokrQ/edit?usp=sharing)|Agreed 14 March, merged into editor's draft.|
-|1.4.5 Images of Text|[Issue 276](https://github.com/w3c/wcag2ict/issues/276)|Mitchell|15 Apr.|**Done**|[1.4.5 doc](https://docs.google.com/document/d/1fpa7fX2Hdov3lduiJtSzb0EGSflSlxivtKmKGMsMobs/edit?usp=sharing)|Agreed 11 April, merged into editor's draft.|
-|2.1.1 Keyboard|[Issue 319](https://github.com/w3c/wcag2ict/issues/319)|Friday group|15 Apr.|**Done**|[2.1.1 doc](https://docs.google.com/document/d/13ZzHeccY_0V79OhUFAP2Uw5-JvgkcpHEuForc_MVWjI/edit?usp=sharing)|Agreed 4 April, merged into editor's draft.| 
-|2.1.2 No Keyboard Trap|[Issue 272](https://github.com/w3c/wcag2ict/issues/272)|?|8 Mar.|**Done**|none|Agreed on 7 March, merged into editor's draft.|
-|2.1.4 Character Key Shortcuts|[Issue 273](https://github.com/w3c/wcag2ict/issues/273)|Sam|8 Mar.|**Done**|none|Agreed on 7 March, merged into editor's draft.|
-|2.4.4 Link Purpose (In Context)|[Issue 274](https://github.com/w3c/wcag2ict/issues/274)|Phil|15 Apr.|**Done**|none|Agreed 11 April, merged into editor's draft.|
-|2.4.7 Focus Visible|[Issue 271](https://github.com/w3c/wcag2ict/issues/271)|Mitchell|8 Mar.|**Done**|[2.4.7 doc](https://docs.google.com/document/d/1xPIPbvz5TPB_HHL0yjEExZ_Vg1l9diUHBCemt7TEFXs/edit?usp=sharing)|Agreed on 7 March, merged into editor's draft.|
-|2.5.8 Target Size (Minimum)|[Issue 293](https://github.com/w3c/wcag2ict/issues/293)|**Done**|5 Feb.|**Done**|none|Edited notes from the last [survey for 2.5.8](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-miscellaneous-changes/results) agreed and incorporated into the editor's draft.|
-|4.1.2 Name, Role Value|[Issue 315](https://github.com/w3c/wcag2ict/issues/315)|Friday group|14 Mar.|**Done**|[4.1.2 doc](https://docs.google.com/document/d/1wNs7-XobyZiBBnSH-85nLg6FXTK4okTdzHOLE_Jp4kw/edit)|Agreed 14 March, merged into editor's draft.|
-|4.1.3 Status Messages|[Issue 277](https://github.com/w3c/wcag2ict/issues/277)|Bruce|15 Apr.|**Done**|[4.1.3 doc](https://docs.google.com/document/d/1ejuKX3cq06b3MY48h2wJPHJXfFYJLIjI0rUNf3PfoJQ/edit?usp=sharing)|Agreed 4 April, merged into editor's draft.|
 
 ## Open issues
 
@@ -52,14 +38,6 @@ Summary: 8 done, 2 doc changes being surveyed (to discuss 4 April, still need an
 |[230](https://github.com/w3c/wcag2ict/issues/230)|2.6 Software|8 Feb.|**Done**|none|Response updated with TF agreed edits, and issue marked with "TF answer complete".|
 |[308](https://github.com/w3c/wcag2ict/issues/308)|Native application equivalent in set of documents vs set of software programs|27 Feb.|**Done**|none|TF discussed [survey results for Issue 308](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Jan-public-responses/results#xq7), reached consensus on an edited response.|
 
-## New SC and updates to intro sections and definitions
-
-| Section name | Issue | Last TF activity Date | Status  | Google doc | Notes and/or Next Goal |
-| -------------|-------|-----------------------|---------|------------|------------------------|
-|Comments on Closed Functionality|Issues [139](https://github.com/w3c/wcag2ict/issues/139), [240](https://github.com/w3c/wcag2ict/issues/240)|8 Feb.|**Done**|none|[PR 254](https://github.com/w3c/wcag2ict/pull/254) has been merged. AG WG will need to review. |
-|"Closed functionality" key term|[Issue 203](https://github.com/w3c/wcag2ict/issues/203)|8 Feb.|**Done**|none|[PR 254](https://github.com/w3c/wcag2ict/pull/254) has been merged. AG WG will need to review.|
-|SC 3.3.8 Accessible Authentication (Minimum)|Issues [42](https://github.com/w3c/wcag2ict/issues/42) and [253](https://github.com/w3c/wcag2ict/issues/253)|20 Feb.|**Done**|[3.3.8 doc](https://docs.google.com/document/d/1op2IO_LEUr9hafvX1doPkwZ2iV1928o_dKgBVl5UYQk/edit?usp=sharing)|TF consensus on 15 Feb.[PR 259](https://github.com/w3c/wcag2ict/pull/259) has been merged. AG WG will need to review.|
-
 ## Editor tasks – mostly pre-publication cleanup
 
 * [ ] [255](https://github.com/w3c/wcag2ict/issues/255) - Editorial changes/checks – there’s a list to be done once all content is in the document and stable.
@@ -73,3 +51,29 @@ Summary: 8 done, 2 doc changes being surveyed (to discuss 4 April, still need an
 * [ ] [335](https://github.com/w3c/wcag2ict/issues/335) - Set up and track horizontal review of the draft
 * [ ] Handle any issues that arise out of horizontal and AG WG reviews.
 * [ ] [336](https://github.com/w3c/wcag2ict/issues/336) - Create communication announcing publication and when comments are due
+
+## New SC and updates to intro sections and definitions
+
+| Section name | Issue | Last TF activity Date | Status  | Google doc | Notes and/or Next Goal |
+| -------------|-------|-----------------------|---------|------------|------------------------|
+|Comments on Closed Functionality|Issues [139](https://github.com/w3c/wcag2ict/issues/139), [240](https://github.com/w3c/wcag2ict/issues/240)|8 Feb.|**Done**|none|[PR 254](https://github.com/w3c/wcag2ict/pull/254) has been merged. AG WG will need to review. |
+|"Closed functionality" key term|[Issue 203](https://github.com/w3c/wcag2ict/issues/203)|8 Feb.|**Done**|none|[PR 254](https://github.com/w3c/wcag2ict/pull/254) has been merged. AG WG will need to review.|
+|SC 3.3.8 Accessible Authentication (Minimum)|Issues [42](https://github.com/w3c/wcag2ict/issues/42) and [253](https://github.com/w3c/wcag2ict/issues/253)|20 Feb.|**Done**|[3.3.8 doc](https://docs.google.com/document/d/1op2IO_LEUr9hafvX1doPkwZ2iV1928o_dKgBVl5UYQk/edit?usp=sharing)|TF consensus on 15 Feb.[PR 259](https://github.com/w3c/wcag2ict/pull/259) has been merged. AG WG will need to review.|
+
+## SC Problematic for closed functionality (10 Done)
+
+| Success Criterion | Issue | Assigned to | Status Date | Status  | Google doc link | Notes and/or Next Goal |
+| ------------------|-------|-------------|-------------|---------|-----------------|-----------|
+|1.3.1 Info and Relationships|[Issue 275](https://github.com/w3c/wcag2ict/issues/275)|Mary Jo|14 Mar.|**Done**|[1.3.1 doc](https://docs.google.com/document/d/1MpaOvryxm-aWZ7UKIzo5X7f3iPEa3iM5lagS6pxokrQ/edit?usp=sharing)|Agreed 14 March, merged into editor's draft.|
+|1.4.5 Images of Text|[Issue 276](https://github.com/w3c/wcag2ict/issues/276)|Mitchell|15 Apr.|**Done**|[1.4.5 doc](https://docs.google.com/document/d/1fpa7fX2Hdov3lduiJtSzb0EGSflSlxivtKmKGMsMobs/edit?usp=sharing)|Agreed 11 April, merged into editor's draft.|
+|2.1.1 Keyboard|[Issue 319](https://github.com/w3c/wcag2ict/issues/319)|Friday group|15 Apr.|**Done**|[2.1.1 doc](https://docs.google.com/document/d/13ZzHeccY_0V79OhUFAP2Uw5-JvgkcpHEuForc_MVWjI/edit?usp=sharing)|Agreed 4 April, merged into editor's draft.| 
+|2.1.2 No Keyboard Trap|[Issue 272](https://github.com/w3c/wcag2ict/issues/272)|?|8 Mar.|**Done**|none|Agreed on 7 March, merged into editor's draft.|
+|2.1.4 Character Key Shortcuts|[Issue 273](https://github.com/w3c/wcag2ict/issues/273)|Sam|8 Mar.|**Done**|none|Agreed on 7 March, merged into editor's draft.|
+|2.4.4 Link Purpose (In Context)|[Issue 274](https://github.com/w3c/wcag2ict/issues/274)|Phil|15 Apr.|**Done**|none|Agreed 11 April, merged into editor's draft.|
+|2.4.7 Focus Visible|[Issue 271](https://github.com/w3c/wcag2ict/issues/271)|Mitchell|8 Mar.|**Done**|[2.4.7 doc](https://docs.google.com/document/d/1xPIPbvz5TPB_HHL0yjEExZ_Vg1l9diUHBCemt7TEFXs/edit?usp=sharing)|Agreed on 7 March, merged into editor's draft.|
+|2.5.8 Target Size (Minimum)|[Issue 293](https://github.com/w3c/wcag2ict/issues/293)|**Done**|5 Feb.|**Done**|none|Edited notes from the last [survey for 2.5.8](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-miscellaneous-changes/results) agreed and incorporated into the editor's draft.|
+|4.1.2 Name, Role Value|[Issue 315](https://github.com/w3c/wcag2ict/issues/315)|Friday group|14 Mar.|**Done**|[4.1.2 doc](https://docs.google.com/document/d/1wNs7-XobyZiBBnSH-85nLg6FXTK4okTdzHOLE_Jp4kw/edit)|Agreed 14 March, merged into editor's draft.|
+|4.1.3 Status Messages|[Issue 277](https://github.com/w3c/wcag2ict/issues/277)|Bruce|15 Apr.|**Done**|[4.1.3 doc](https://docs.google.com/document/d/1ejuKX3cq06b3MY48h2wJPHJXfFYJLIjI0rUNf3PfoJQ/edit?usp=sharing)|Agreed 4 April, merged into editor's draft.|
+
+
+
