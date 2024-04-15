@@ -3,8 +3,8 @@ WCAG2ICT Task Force decisions on this page are recorded as indicated in the [AG 
 ## 2024
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
 * 11 April: [Incorporate Option 3A with edits of "40" to "256" and removing last paragraph to replace notes 6 and 7 of 1.4.10 Reflow.](https://www.w3.org/2024/04/11-wcag2ict-minutes#r01)
-* 11 April: Regarding SC Problematic for Closed: 2.4.4 Link Purpose (In Context)[Incorporate Option 3, that has the small edit to add “being” as shown in the meeting minutes.](https://www.w3.org/2024/04/11-wcag2ict-minutes#r02)
-* 11 April: Regarding SC Problematic for Closed: 1.4.5 Images of Text [Incorporate Option 12 as shown in the meeting minutes.](https://www.w3.org/2024/04/11-wcag2ict-minutes#r03)
+* 11 April: Regarding SC Problematic for Closed: 2.4.4 Link Purpose (In Context) - [Incorporate Option 3, that has the small edit to add “being” as shown in the meeting minutes.](https://www.w3.org/2024/04/11-wcag2ict-minutes#r02)
+* 11 April: Regarding SC Problematic for Closed: 1.4.5 Images of Text - [Incorporate Option 12 as shown in the meeting minutes.](https://www.w3.org/2024/04/11-wcag2ict-minutes#r03)
 * 4 April: [Incorporate option 5 for 2.1.1 Keyboard into the SC Problematic for Closed Functionality section, as-is.](https://www.w3.org/2024/04/04-wcag2ict-minutes#r01)
 * 4 April: [Incorporate option 4 for 4.1.3 Status Messages into the SC Problematic for Closed Functionality section, as-is](https://www.w3.org/2024/04/04-wcag2ict-minutes#r02)
 * 4 April: [Incorporate adjustments to 4.1.1 Parsing general guidance using option 2 and editing to expand DOM](https://www.w3.org/2024/04/04-wcag2ict-minutes#r03)
