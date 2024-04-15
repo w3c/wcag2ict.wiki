@@ -4,17 +4,16 @@ The following work items will need to be completed and agreed upon before we can
 
 | Success Criterion | Issue | Assigned to | Status Date | Status  | Google doc link | Notes and/or Next Goal |
 | ------------------|-------|-------------|-------------|---------|-----------------|-----------|
-|1.4.5 Images of Text|[Issue 276](https://github.com/w3c/wcag2ict/issues/276)|Mitchell|27 Mar.|Surveying|[1.4.5 doc](https://docs.google.com/document/d/1fpa7fX2Hdov3lduiJtSzb0EGSflSlxivtKmKGMsMobs/edit?usp=sharing)| [Survey results for 1.4.5 due 3 Apr.](https://www.w3.org/2002/09/wbs/55145/WCAG2ICTfinishclosed/results#xq4) and plan to discuss 4 April. [Previous survey results for 1.4.5](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-SC-problematic-remaining-sc/results#xq4).|
-|2.1.1 Keyboard|[Issue 319](https://github.com/w3c/wcag2ict/issues/319)|Friday group|27 Mar.|Surveying|[2.1.1 doc](https://docs.google.com/document/d/13ZzHeccY_0V79OhUFAP2Uw5-JvgkcpHEuForc_MVWjI/edit?usp=sharing)|[Survey results for 2.1.1 due 3 Apr.](https://www.w3.org/2002/09/wbs/55145/WCAG2ICTfinishclosed/results#xq5) to be discussed 4 April. [Previous survey results for 2.1.1](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-SC-problematic-remaining-sc/results#xq5).| 
-|2.4.4 Link Purpose (In Context)|[Issue 274](https://github.com/w3c/wcag2ict/issues/274)|Phil|27 Mar.|Surveying|none|[Survey results for 2.4.4 due 3 Apr.](https://www.w3.org/2002/09/wbs/55145/WCAG2ICTfinishclosed/results#xq3) to be discussed 4 April. [Previous survey results for 2.4.4](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-SC-problematic-remaining-sc/results#xq3).|
-|4.1.3 Status Messages|[Issue 277](https://github.com/w3c/wcag2ict/issues/277)|Bruce|27 Mar.|Surveying|[4.1.3 doc](https://docs.google.com/document/d/1ejuKX3cq06b3MY48h2wJPHJXfFYJLIjI0rUNf3PfoJQ/edit?usp=sharing)|[Survey results for update to 4.1.3](https://www.w3.org/2002/09/wbs/55145/WCAG2ICTfinishclosed/results#xq6) to be discussed on 4 April.|
-|4.1.2 Name, Role Value|[Issue 315](https://github.com/w3c/wcag2ict/issues/315)|Friday group|14 Mar.|**Done**|[4.1.2 doc](https://docs.google.com/document/d/1wNs7-XobyZiBBnSH-85nLg6FXTK4okTdzHOLE_Jp4kw/edit)|Agreed 14 March, merged into editor's draft.|
 |1.3.1 Info and Relationships|[Issue 275](https://github.com/w3c/wcag2ict/issues/275)|Mary Jo|14 Mar.|**Done**|[1.3.1 doc](https://docs.google.com/document/d/1MpaOvryxm-aWZ7UKIzo5X7f3iPEa3iM5lagS6pxokrQ/edit?usp=sharing)|Agreed 14 March, merged into editor's draft.|
+|1.4.5 Images of Text|[Issue 276](https://github.com/w3c/wcag2ict/issues/276)|Mitchell|15 Apr.|**Done**|[1.4.5 doc](https://docs.google.com/document/d/1fpa7fX2Hdov3lduiJtSzb0EGSflSlxivtKmKGMsMobs/edit?usp=sharing)|Agreed 11 April, merged into editor's draft.|
+|2.1.1 Keyboard|[Issue 319](https://github.com/w3c/wcag2ict/issues/319)|Friday group|15 Apr.|**Done**|[2.1.1 doc](https://docs.google.com/document/d/13ZzHeccY_0V79OhUFAP2Uw5-JvgkcpHEuForc_MVWjI/edit?usp=sharing)|Agreed 4 April, merged into editor's draft.| 
 |2.1.2 No Keyboard Trap|[Issue 272](https://github.com/w3c/wcag2ict/issues/272)|?|8 Mar.|**Done**|none|Agreed on 7 March, merged into editor's draft.|
 |2.1.4 Character Key Shortcuts|[Issue 273](https://github.com/w3c/wcag2ict/issues/273)|Sam|8 Mar.|**Done**|none|Agreed on 7 March, merged into editor's draft.|
+|2.4.4 Link Purpose (In Context)|[Issue 274](https://github.com/w3c/wcag2ict/issues/274)|Phil|15 Apr.|**Done**|none|Agreed 11 April, merged into editor's draft.|
 |2.4.7 Focus Visible|[Issue 271](https://github.com/w3c/wcag2ict/issues/271)|Mitchell|8 Mar.|**Done**|[2.4.7 doc](https://docs.google.com/document/d/1xPIPbvz5TPB_HHL0yjEExZ_Vg1l9diUHBCemt7TEFXs/edit?usp=sharing)|Agreed on 7 March, merged into editor's draft.|
 |2.5.8 Target Size (Minimum)|[Issue 293](https://github.com/w3c/wcag2ict/issues/293)|**Done**|5 Feb.|**Done**|none|Edited notes from the last [survey for 2.5.8](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-miscellaneous-changes/results) agreed and incorporated into the editor's draft.|
-
+|4.1.2 Name, Role Value|[Issue 315](https://github.com/w3c/wcag2ict/issues/315)|Friday group|14 Mar.|**Done**|[4.1.2 doc](https://docs.google.com/document/d/1wNs7-XobyZiBBnSH-85nLg6FXTK4okTdzHOLE_Jp4kw/edit)|Agreed 14 March, merged into editor's draft.|
+|4.1.3 Status Messages|[Issue 277](https://github.com/w3c/wcag2ict/issues/277)|Bruce|15 Apr.|**Done**|[4.1.3 doc](https://docs.google.com/document/d/1ejuKX3cq06b3MY48h2wJPHJXfFYJLIjI0rUNf3PfoJQ/edit?usp=sharing)|Agreed 4 April, merged into editor's draft.|
 
 ## Open issues
 
