@@ -1,4 +1,8 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
+## 18 April meeting
+* Prepare for discussion on "conforming alternate version" (See also [GitHub discussion on "conforming alternate version"](), especially the most recent 3-4 posts on the topic.
+* As we prepare for publication, we need to think about communication channels for the wide review. Please add any suggestions to the [Wide review communication](https://github.com/w3c/wcag2ict/wiki/Wide-review-communication) WIKI page I created.
+
 ## No 12 April (Extra Friday) meeting
 * No prep, as there is no meeting on 12 April.
 
