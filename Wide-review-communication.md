@@ -1,0 +1,27 @@
+Please add to this page any means of communicating the review of the published draft. If you plan to publish a blog and want a review by one or more TF participants, indicate that by adding a checkbox asking for a review.
+
+## Organizations
+* W3C communication channels
+* ITI industry association
+* ETSI committee working on the EN
+* Kiosk Manufacturer Association (KMA)
+* add others here 
+
+## Individuals
+If you know individuals that should be notified of this publication for wide review, please add
+* 
+
+## Blog spaces
+Add in the name and add a link to publication channels or the specific articles
+* LinkedIn
+    * Who and where? 
+* Medium
+    * Who and where?
+* WordPress
+    * Who and where?
+
+## Social media
+* X (formerly Twitter)
+    * W3C tweets
+    * TF participant tweets
+    * Organization tweets
