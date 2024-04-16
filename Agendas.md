@@ -1,6 +1,6 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
 ## 19 April
-* Draft answers to Issues [221](https://github.com/w3c/wcag2ict/issues/221), [226](https://github.com/w3c/wcag2ict/issues/226), and [257](https://github.com/w3c/wcag2ict/issues/257) which are all related to 1.4.10 Reflow in the [google doc](https://docs.google.com/document/d/1TbtNcNjrpog8-6OYloMcPILh2UsqUOXBjPwVwv7dPsw/edit?usp=sharing).
+* Draft answers in the [google doc](https://docs.google.com/document/d/1TbtNcNjrpog8-6OYloMcPILh2UsqUOXBjPwVwv7dPsw/edit?usp=sharing) for Issues [221](https://github.com/w3c/wcag2ict/issues/221), [226](https://github.com/w3c/wcag2ict/issues/226), and [257](https://github.com/w3c/wcag2ict/issues/257) which are all related to 1.4.10 Reflow.
 * [Issue 4](https://github.com/w3c/wcag2ict/issues/4) – Looking for guidance regarding SC 1.4.4, Resize Text, on mobile native apps 
 
 ## 18 April 
