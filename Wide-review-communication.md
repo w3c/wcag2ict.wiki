@@ -2,6 +2,9 @@ Please add to this page any means of communicating the review of the published d
 
 ## Organizations
 * W3C communication channels
+  * WAI News item
+  * W3C/WAI IG e-mail 
+  * W3C Mastodon and potentially LinkedIn
 * ITI industry association
 * ETSI committee working on the EN
 * Kiosk Manufacturer Association (KMA)
