@@ -7,6 +7,7 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 * Announcements
 * [Status of remaining work before next publication](https://github.com/w3c/wcag2ict/wiki/Work-left-for-second-public-draft)
 * Glossary term "conforming alternate version"
+* Results of [survey on proposed changes to address Issue 196](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-survey-comment-answers/results)
 
 ## 12 April (Extra Friday call)
 * Taking a break, no meeting.
