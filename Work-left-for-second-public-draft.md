@@ -11,7 +11,7 @@ The following work items will need to be completed and agreed upon before we can
 
 
 ### Issues from the TF 
-(1 done, 1 surveying, 1 surveyed and working toward consensus, 1 issue answer being drafted)
+(1 done, 1 surveying, 1 surveyed and working toward consensus, 1 PR in progress)
 
 | Issue | Topic |Last TF activity Date | Status  | Google doc | Notes and/or Next Goal |
 |-------|-------|----------------------|---------|------------|------------------------|
