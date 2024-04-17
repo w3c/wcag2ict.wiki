@@ -10,7 +10,8 @@ The following work items will need to be completed and agreed upon before we can
 |[Issue 266](https://github.com/w3c/wcag2ict/issues/266)|Thumbs down on 4.1.1 Parsing|15 Apr.|**Content changes agreed by TF, commenter to review changes**|[4.1.1 doc](https://github.com/w3c/wcag2ict/issues/266)|Changes incorporated into [PR 338](https://github.com/w3c/wcag2ict/pull/338), and email sent to those who expressed concerns in the AG WG review.|
 
 
-### Issues from the TF (1 done, 2 surveying, 1 ready to survey)
+### Issues from the TF 
+(1 done, 1 surveying, 1 surveyed and working toward consensus, 1 issue answer being drafted)
 
 | Issue | Topic |Last TF activity Date | Status  | Google doc | Notes and/or Next Goal |
 |-------|-------|----------------------|---------|------------|------------------------|
@@ -22,7 +23,7 @@ The following work items will need to be completed and agreed upon before we can
 
 ### Public comments (FPWD and otherwise)
 
-Summary: 8 done, 2 doc changes being surveyed (to discuss 4 April, still need answers drafted for 2 related issues), and 1 issue to go
+Summary: 8 done, 2 changes merged and drafting issue responses, and 1 issue to go
 
 | Issue | Topic |Last TF activity Date | Status  | Google doc | Notes and/or Next Goal |
 |-------|-------|----------------------|---------|------------|------------------------|
