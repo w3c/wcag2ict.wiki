@@ -1,6 +1,6 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 ## 18 April meeting
-* Prepare for discussion on "conforming alternate version" (See also [GitHub discussion on "conforming alternate version"](), especially the most recent 3-4 posts on the topic.
+* Prepare for discussion on "conforming alternate version" (See also [GitHub discussion on "conforming alternate version"](https://github.com/w3c/wcag2ict/discussions/310), especially the most recent 3-4 posts on the topic.
 * As we prepare for publication, we need to think about communication channels for the wide review. Please add any suggestions to the [Wide review communication](https://github.com/w3c/wcag2ict/wiki/Wide-review-communication) WIKI page I created.
 * Complete the [survey on proposed changes to address Issue 196](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-survey-comment-answers)
 
