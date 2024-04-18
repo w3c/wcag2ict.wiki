@@ -8,6 +8,10 @@ Please add to this page any means of communicating the review of the published d
 * ITI industry association
 * ETSI committee working on the EN
 * Kiosk Manufacturer Association (KMA)
+* Accessibility Foundation
+* EDF
+* Vision Australia
+( RNIB
 * add others here 
 
 ## Individuals
