@@ -6,7 +6,7 @@ Please add to this page any means of communicating the review of the published d
   * W3C/WAI IG e-mail 
   * W3C Mastodon and potentially LinkedIn
 * ITI industry association
-* ETSI committee working on the EN
+* ETSI STF614
 * Kiosk Manufacturer Association (KMA)
 * Accessibility Foundation
 * EDF
