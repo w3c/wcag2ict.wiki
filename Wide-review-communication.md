@@ -11,7 +11,8 @@ Please add to this page any means of communicating the review of the published d
 * Accessibility Foundation
 * EDF
 * Vision Australia
-( RNIB
+* RNIB
+* Able Gamers
 * add others here 
 
 ## Individuals
