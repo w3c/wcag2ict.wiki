@@ -1,4 +1,4 @@
-The following work items will need to be completed and agreed upon before we can progress to publishing the next draft. The last status, in bold text, shows where we are and what needs to be done. 
+The following work items will need to be completed and agreed upon before we can progress to publishing the next draft. The Status column, in bold text, shows where we are and what needs to be done. 
 
 
 ## Open issues
