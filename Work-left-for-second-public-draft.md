@@ -40,18 +40,20 @@ Summary: 8 done, 2 changes merged and drafting issue responses, and 1 issue to g
 |[308](https://github.com/w3c/wcag2ict/issues/308)|Native application equivalent in set of documents vs set of software programs|27 Feb.|**Done**|none|TF discussed [survey results for Issue 308](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Jan-public-responses/results#xq7), reached consensus on an edited response.|
 
 ## Editor tasks – mostly pre-publication cleanup
-
-* [ ] [255](https://github.com/w3c/wcag2ict/issues/255) - Editorial changes/checks – there’s a list to be done once all content is in the document and stable.
-* [ ] [331](https://github.com/w3c/wcag2ict/issues/331) - Update acknowledgements and company affiliations
-* [ ] [332](https://github.com/w3c/wcag2ict/issues/332) - Remove, update, or add editor's notes
-* [ ] [333](https://github.com/w3c/wcag2ict/issues/333) - Task Force review of the draft and agreement to publish
+| Issue | Topic |Last TF activity Date | Status  | Google doc | Notes and/or Next Goal |
+|-------|-------|----------------------|---------|------------|------------------------|
+|[255](https://github.com/w3c/wcag2ict/issues/255)|Editorial changes/checks|19 Apr.|In progress|none|There’s a list of work items in the issue that needs to be done. Started PRs for some items.|
+|[331](https://github.com/w3c/wcag2ict/issues/331)|Update acknowledgements and company affiliations|19 Apr.|In progress|none|Work being initially done in an email thread. AG WG TF will be asked if we are missing anyone.|
+|[332](https://github.com/w3c/wcag2ict/issues/332)|Remove, update, or add editor's notes|19 Apr.|Starting work|[Editor's notes doc](https://docs.google.com/document/d/1mMwT32Glnqc_GKyTyW3AIMXOw9Aiho7wEXBdfC7v9gc/edit?usp=sharing)|All existing notes are listed. Will need to determine what to do with them and determine what sections had enough major change to call attention with an editor's note.|
+|[333](https://github.com/w3c/wcag2ict/issues/333)|Task Force review of the draft and agreement to publish|19 Apr.|Not started|This task is targeted to begin within a couple of weeks.|
 
 ## Publication preparation
-
-* [ ] [334](https://github.com/w3c/wcag2ict/issues/334) - Set up for AG WG review of latest editor's draft
-* [ ] [335](https://github.com/w3c/wcag2ict/issues/335) - Set up and track horizontal review of the draft
-* [ ] Handle any issues that arise out of horizontal and AG WG reviews.
-* [ ] [336](https://github.com/w3c/wcag2ict/issues/336) - Create communication announcing publication and when comments are due
+| Issue | Topic |Last TF activity Date | Status  | Google doc | Notes and/or Next Goal |
+|-------|-------|----------------------|---------|------------|------------------------|
+|[334](https://github.com/w3c/wcag2ict/issues/334)|Set up for AG WG review of latest editor's draft|19 Apr.|Not started|None|Have been communicating with AG WG leadership regarding publication target date so it will be on agenda. Gathering list of special attention areas to review in the issue.|
+|[335](https://github.com/w3c/wcag2ict/issues/335)|Set up and track horizontal review of the draft|19 Apr.|started|None|Created a checklist of items, have been gathering info about what this review entails and criteria the draft is checked against.|
+|None yet|Handle any issues that arise out of horizontal and AG WG reviews.|10 Apr.|Not started|None|Any issues that arise during the pre-publication review will need to be addressed and tracked separately.|
+|[336](https://github.com/w3c/wcag2ict/issues/336)|Create communication announcing publication and when comments are due|19 Apr.|In progress|[Communications doc](https://docs.google.com/document/d/1mIXq53Az20RQABuGfaV77mztplRePjLADvCuO2gLBdo/edit?usp=sharing)|Daniel, Mary Jo, and Shawn have been working on drafting the comms.|
 
 ## New SC and updates to intro sections and definitions
 
