@@ -1,4 +1,8 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
+## 19 April (Extra Friday) meeting
+* Work on [draft issue answers for issues related to 1.4.10 Reflow](https://docs.google.com/document/d/1TbtNcNjrpog8-6OYloMcPILh2UsqUOXBjPwVwv7dPsw/edit#heading=h.a1qg03zaygi6) as well as [potential change to the SC Problematic for Closed Functionality content for 1.4.10](https://docs.google.com/document/d/1TbtNcNjrpog8-6OYloMcPILh2UsqUOXBjPwVwv7dPsw/edit#heading=h.ynsr98668tn5) to better align with general guidance. 
+* Work on answers to various points brought up in [Issue 4](https://github.com/w3c/wcag2ict/issues/4) and the related [GitHub discussion on Issue 4](https://github.com/w3c/wcag2ict/discussions/220)
+
 ## 18 April meeting
 * Prepare for discussion on "conforming alternate version" (See also [GitHub discussion on "conforming alternate version"](https://github.com/w3c/wcag2ict/discussions/310), especially the most recent 3-4 posts on the topic.
 * As we prepare for publication, we need to think about communication channels for the wide review. Please add any suggestions to the [Wide review communication](https://github.com/w3c/wcag2ict/wiki/Wide-review-communication) WIKI page I created.
