@@ -45,8 +45,8 @@ Summary: 8 done, 2 changes merged and drafting issue responses, and 1 issue to g
 |[255](https://github.com/w3c/wcag2ict/issues/255)|Editorial changes/checks|19 Apr.|In progress|none|There’s a list of work items in the issue that needs to be done. Started PRs for some items.|
 |[331](https://github.com/w3c/wcag2ict/issues/331)|Update acknowledgements and company affiliations|19 Apr.|In progress|none|Work being initially done in an email thread. AG WG TF will be asked if we are missing anyone.|
 |[332](https://github.com/w3c/wcag2ict/issues/332)|Remove, update, or add editor's notes|19 Apr.|Starting work|[Editor's notes doc](https://docs.google.com/document/d/1mMwT32Glnqc_GKyTyW3AIMXOw9Aiho7wEXBdfC7v9gc/edit?usp=sharing)|All existing notes are listed. Will need to determine what to do with them and determine what sections had enough major change to call attention with an editor's note.|
-|[341](https://github.com/w3c/wcag2ict/issues/341)|Update Status of this Document and Abstract|19 Apr.|Not started|Planned to complete week of 22 April.|
-|[333](https://github.com/w3c/wcag2ict/issues/333)|Task Force review of the draft and agreement to publish|19 Apr.|Not started|This task is targeted to begin within a couple of weeks.|
+|[341](https://github.com/w3c/wcag2ict/issues/341)|Update Status of this Document and Abstract|19 Apr.|Not started|None|Planned to complete week of 22 April.|
+|[333](https://github.com/w3c/wcag2ict/issues/333)|Task Force review of the draft and agreement to publish|19 Apr.|Not started|None|This task is targeted to begin within a couple of weeks.|
 
 ## Publication preparation
 | Issue | Topic |Last TF activity Date | Status  | Google doc | Notes and/or Next Goal |
