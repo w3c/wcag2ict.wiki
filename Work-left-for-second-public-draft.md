@@ -7,16 +7,16 @@ The following work items will need to be completed and agreed upon before we can
 
 | Issue | Topic |Last TF activity Date | Status  | Google doc | Notes and/or Next Goal |
 |-------|-------|----------------------|---------|------------|------------------------|
-|[Issue 266](https://github.com/w3c/wcag2ict/issues/266)|Thumbs down on 4.1.1 Parsing|15 Apr.|Content changes agreed by TF, commenters reviewed and still have concerns|[4.1.1 doc](https://github.com/w3c/wcag2ict/issues/266)|Changes incorporated into [PR 338](https://github.com/w3c/wcag2ict/pull/338), [commenter's reply on the PR](https://github.com/w3c/wcag2ict/pull/338#discussion_r1574789331). Trying to set up a meeting to discuss/make progress on resolution.|
+|[Issue 266](https://github.com/w3c/wcag2ict/issues/266)|Thumbs down on 4.1.1 Parsing|23 Apr.|Content changes agreed by TF, commenters reviewed and still have concerns|[4.1.1 doc](https://github.com/w3c/wcag2ict/issues/266)|Changes incorporated into [PR 338](https://github.com/w3c/wcag2ict/pull/338), [commenter's reply on the PR](https://github.com/w3c/wcag2ict/pull/338#discussion_r1574789331). Meeting with commenters on 24 Apr. to discuss/make progress on resolution.|
 
 
 ### Issues from the TF 
-(2 done, 1 surveyed and working on modified proposals, 1 PR in progress)
+(2 done, 1 surveying, 1 PR in progress)
 
 | Issue | Topic |Last TF activity Date | Status  | Google doc | Notes and/or Next Goal |
 |-------|-------|----------------------|---------|------------|------------------------|
 |[329](https://github.com/w3c/wcag2ict/issues/329)|Use of requires or required or requiring|3 Apr.|In progress|none|See [PR |
-|[145](https://github.com/w3c/wcag2ict/issues/145)|Add info/content on the WCAG exemptions in regulatory work|18 Apr.|Surveyed, updating proposals|[Issue 145 doc](https://docs.google.com/document/d/1XBgjeXvjB72p3OQogJtDUuWpzZcW-OWqxCixz3-jWz4/edit?usp=sharing)|See the [survey results for issue 145](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-survey-comment-answers/results) which reviews [PR 330](https://github.com/w3c/wcag2ict/pull/330) for proposed changes. Discussed on 18 April, needs updates based on input. |
+|[145](https://github.com/w3c/wcag2ict/issues/145)|Add info/content on the WCAG exemptions in regulatory work|23 Apr.|Surveying updated proposals|[Issue 145 doc](https://docs.google.com/document/d/1XBgjeXvjB72p3OQogJtDUuWpzZcW-OWqxCixz3-jWz4/edit?usp=sharing)|See the [Survey results for issue 145](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-miscellaneous2/) first 3 questions. [Previous survey results for issue 145](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-survey-comment-answers/results) on [PR 330](https://github.com/w3c/wcag2ict/pull/330) for proposed changes. Will discuss on 25 April. |
 |[257](https://github.com/w3c/wcag2ict/issues/257)|Clarity on testing 1.4.10 Reflow on mobile devices|15 April|Changes agreed and merged, Drafting issue answer|[Issue 226 doc](https://docs.google.com/document/d/1TbtNcNjrpog8-6OYloMcPILh2UsqUOXBjPwVwv7dPsw/edit?usp=sharing)|General guidance changes agreed and merged, drafting update to previous answer (to be worked on Friday 18 April).|
 |[196](https://github.com/w3c/wcag2ict/issues/196)|Can a non-web software act as, or have, a conforming alternate version?|18 Apr.|**Done**|none|TF decided to leave current text as-is with no changes.|
 |[243](https://github.com/w3c/wcag2ict/issues/243)|Revisit TF decision on inclusion of WCAG intent sections|4 Mar.|**Done**|none|Consensus to remove on 29 Feb., changes merged.|
