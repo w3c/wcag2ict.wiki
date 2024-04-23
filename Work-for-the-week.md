@@ -2,7 +2,6 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 ## 25 April meeting
 * Complete the [survey on Issue 145, answers to public comments, and SOTD]() (link soon to come)
 * As we prepare for publication, we need to think about communication channels for the wide review. Please add any suggestions to the [Wide review communication](https://github.com/w3c/wcag2ict/wiki/Wide-review-communication) WIKI page I created.
-Complete the [survey on proposed changes to address Issue 145](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-survey-comment-answers)
 
 ## 19 April (Extra Friday) meeting
 * Draft answers in the [google doc](https://docs.google.com/document/d/1TbtNcNjrpog8-6OYloMcPILh2UsqUOXBjPwVwv7dPsw/edit?usp=sharing) for Issues [221](https://github.com/w3c/wcag2ict/issues/221), [226](https://github.com/w3c/wcag2ict/issues/226), and [257](https://github.com/w3c/wcag2ict/issues/257) which are all related to 1.4.10 Reflow.
