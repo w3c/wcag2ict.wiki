@@ -1,6 +1,6 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 ## 25 April meeting
-* Complete the [survey on Issue 145, answers to public comments, and SOTD](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-miscellaneous2/) (link soon to come)
+* Complete the [survey on Issue 145, answers to public comments, and SOTD](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-miscellaneous2/)
 * As we prepare for publication, we need to think about communication channels for the wide review. Please add any suggestions to the [Wide review communication](https://github.com/w3c/wcag2ict/wiki/Wide-review-communication) WIKI page I created.
 
 ## 19 April (Extra Friday) meeting
