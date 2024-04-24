@@ -1,4 +1,14 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
+## 26 April (Extra Friday call)
+* [Issue 4 ](https://github.com/w3c/wcag2ict/issues/4)- finish work on this last issue, proposing answer and IF new draft content is needed draft it!
+* New/modified drafted content due to [survey feedback for 25 April](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-miscellaneous2/), if needed
+* Discussion and work on [editors' notes drafts](https://docs.google.com/document/d/1mMwT32Glnqc_GKyTyW3AIMXOw9Aiho7wEXBdfC7v9gc/edit?usp=sharing)
+
+## 25 April meeting
+* Announcements
+* Work left before publication
+* [Survey results: Issue 145, answers to public comments, and SOTD](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-miscellaneous2/)
+
 ## 19 April (Extra Friday call)
 **Call cancelled due to lack of participants.**
 * Draft answers in the [google doc](https://docs.google.com/document/d/1TbtNcNjrpog8-6OYloMcPILh2UsqUOXBjPwVwv7dPsw/edit?usp=sharing) for Issues [221](https://github.com/w3c/wcag2ict/issues/221), [226](https://github.com/w3c/wcag2ict/issues/226), and [257](https://github.com/w3c/wcag2ict/issues/257) which are all related to 1.4.10 Reflow.
