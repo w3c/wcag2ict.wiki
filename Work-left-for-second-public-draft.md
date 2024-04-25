@@ -7,7 +7,7 @@ The following work items will need to be completed and agreed upon before we can
 
 | Issue | Topic |Last TF activity Date | Status  | Google doc | Notes and/or Next Goal |
 |-------|-------|----------------------|---------|------------|------------------------|
-|[Issue 266](https://github.com/w3c/wcag2ict/issues/266)|Thumbs down on 4.1.1 Parsing|23 Apr.|Content changes agreed by TF, commenters reviewed and still have concerns|[4.1.1 doc](https://docs.google.com/document/d/1cZela8mnYW4wuQofaaBMRt9B-oCIODBwBMIda6Np0bE/edit?usp=sharing)|Changes incorporated into [PR 338](https://github.com/w3c/wcag2ict/pull/338), [commenter's reply on the PR](https://github.com/w3c/wcag2ict/pull/338#discussion_r1574789331). Met with commenters on 24 Apr. to discuss resulting in an in-progress [new proposal for 4.1.1](https://docs.google.com/document/d/1cZela8mnYW4wuQofaaBMRt9B-oCIODBwBMIda6Np0bE/edit#heading=h.f9yqatlo0w8i).|
+|[Issue 266](https://github.com/w3c/wcag2ict/issues/266)|Thumbs down on 4.1.1 Parsing|23 Apr.|Content changes agreed by TF, commenters reviewed and still have concerns|[4.1.1 doc](https://docs.google.com/document/d/1cZela8mnYW4wuQofaaBMRt9B-oCIODBwBMIda6Np0bE/edit?usp=sharing)|Changes incorporated into [PR 338](https://github.com/w3c/wcag2ict/pull/338), [commenter's reply on the PR](https://github.com/w3c/wcag2ict/pull/338#discussion_r1574789331). Met with commenters on 24 Apr. to discuss their concerns, resulting in an in-progress [new proposal for 4.1.1](https://docs.google.com/document/d/1cZela8mnYW4wuQofaaBMRt9B-oCIODBwBMIda6Np0bE/edit#heading=h.f9yqatlo0w8i).|
 
 
 ### Issues from the TF 
