@@ -14,6 +14,7 @@ Please add to this page any means of communicating the review of the published d
 * RNIB
 * Able Gamers
 * IAAP
+* ATMIA
 * add others here 
 
 ## Individuals
