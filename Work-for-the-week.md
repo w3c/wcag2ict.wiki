@@ -1,4 +1,11 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
+## 3 May (Extra Friday) meeting
+* Prep is TBD, but will be utilized to either develop alternate proposals for surveyed content or modify editors' notes for the document.
+
+## 2 May meeting
+* Due 1 May: Complete the [survey on Issue 145, answers to public comments, and SOTD](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-miscellaneous2/)
+* Due 1 May: Complete the [survey on Issue 4](https://github.com/w3c/wcag2ict/wiki/Agendas) (link coming soon)
+
 ## 26 April (Extra Friday) meeting
 * [Issue 4 ](https://github.com/w3c/wcag2ict/issues/4) - finish work on this last issue, proposing answer and IF new draft content is needed draft it!
 * New/modified drafted content due to [survey feedback for 25 April](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-miscellaneous2/), if needed
