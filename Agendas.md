@@ -1,4 +1,11 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
+
+## 25 April meeting
+* Announcements
+* Work left before publication
+* [Survey results: Issue 145, answers to public comments, and SOTD](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-miscellaneous2/results)
+* [Survey results: Issue 4]() (link coming soon)
+
 ## 26 April (Extra Friday call)
 * [Issue 4 ](https://github.com/w3c/wcag2ict/issues/4)- finish work on this last issue, proposing answer and IF new draft content is needed draft it!
 * New/modified drafted content due to [survey feedback for 25 April](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-miscellaneous2/), if needed
@@ -7,7 +14,7 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 ## 25 April meeting
 * Announcements
 * Work left before publication
-* [Survey results: Issue 145, answers to public comments, and SOTD](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-miscellaneous2/)
+* [Survey results: Issue 145, answers to public comments, and SOTD](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-miscellaneous2/results)
 
 ## 19 April (Extra Friday call)
 **Call cancelled due to lack of participants.**
