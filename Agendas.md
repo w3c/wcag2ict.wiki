@@ -7,7 +7,7 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 * Announcements
 * Work left before publication
 * [Survey results: Issue 145, answers to public comments, and SOTD](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-miscellaneous2/results)
-* [Survey results: Issue 4]() (link coming soon)
+* [Survey results: Issue 4](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-issue-4-resize-text/results) 
 
 ## 26 April (Extra Friday call)
 * [Issue 4 ](https://github.com/w3c/wcag2ict/issues/4)- finish work on this last issue, proposing answer and IF new draft content is needed draft it!
