@@ -4,7 +4,7 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 
 ## 2 May meeting
 * Due 1 May: Complete the [survey on Issue 145, answers to public comments, and SOTD](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-miscellaneous2/)
-* Due 1 May: Complete the [survey on Issue 4](https://github.com/w3c/wcag2ict/wiki/Agendas) (link coming soon)
+* Due 1 May: Complete the [survey on Issue 4](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-issue-4-resize-text) 
 
 ## 26 April (Extra Friday) meeting
 * [Issue 4 ](https://github.com/w3c/wcag2ict/issues/4) - finish work on this last issue, proposing answer and IF new draft content is needed draft it!
