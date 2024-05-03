@@ -2,6 +2,10 @@ WCAG2ICT Task Force decisions on this page are recorded as indicated in the [AG 
 
 ## 2024
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
+* 2 May: Regarding issue 145 - Add info/content on the WCAG exemptions in regulatory work:
+    * [Incorporate proposal 3C in IRC above into the general guidance for the 5 SC that pertain to “sets of documents/software programs” with the editorial change.](https://www.w3.org/2024/05/02-wcag2ict-minutes#r01)
+    * [Incorporate the updated Proposal 3 (above in IRC), into the Guidance in this Document section.](https://www.w3.org/2024/05/02-wcag2ict-minutes#r02)
+    * [Update the SC Problematic for closed functionality section using Proposal 4 with edits noted for consistency.](https://www.w3.org/2024/05/02-wcag2ict-minutes#r03)
 * 25 April: [Do not make extensive changes to WCAG2ICT Draft due to DoJ's new Rule. This will be handled in other resources outside of the Note.](https://www.w3.org/2024/04/25-wcag2ict-minutes.html#r01)
 * 18 April: Regarding Issue 145: [Leave the WCAG2ICT guidance on "conforming alternate version" as it is in the current editor's draft ("does not use the term...")](https://www.w3.org/2024/04/18-wcag2ict-minutes#r01)
 * 11 April: [Incorporate Option 3A with edits of "40" to "256" and removing last paragraph to replace notes 6 and 7 of 1.4.10 Reflow.](https://www.w3.org/2024/04/11-wcag2ict-minutes#r01)
