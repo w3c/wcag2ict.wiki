@@ -1,6 +1,6 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 ## 9 May meeting
-* Due 9 May: Follow-up survey incorporating comments from last week's surveys. Link coming soon!
+* Due 9 May: [Follow-up survey addressing public comments, SOTD](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-comments-group4) incorporating comments from last week's surveys. 
 
 ## 3 May (Extra Friday) meeting
 * Develop alternate proposals for surveyed content starting at question 4 of the [survey on Issue 145, answers to public comments, and SOTD](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-miscellaneous2/results).
