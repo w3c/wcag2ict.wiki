@@ -1,7 +1,13 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
 
+## 9 May meeting
+* Announcements
+* [Survey results: Follow-up survey addressing public comments, SOTD](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-comments-group4/results)
+* [Survey results: Issue 4](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-issue-4-resize-text/results)
+
 ## 3 May (Extra Friday call)
-* Agenda will be set by whatever content changes/tweaks need to be worked on as a result of open surveys that did not get resolved in the Thursday call.
+* Develop any alternate proposals based on the [Survey results: Issue 145, answers to public comments, and SOTD](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-miscellaneous2/results) starting at question 4.
+* Lood at the [survey results: Issue 4](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-issue-4-resize-text/results) and work on alternate proposals, if needed.
 
 ## 2 May meeting
 * Announcements
