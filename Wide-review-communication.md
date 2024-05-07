@@ -19,7 +19,9 @@ Please add to this page any means of communicating the review of the published d
 
 ## Individuals
 If you know individuals that should be notified of this publication for wide review, please add
-* 
+NOTE: Email address should be sent directly to Mary Jo, as we don't want to share this in a public WIKI.
+
+* Name (affiliation, if any)   
 
 ## Blog spaces
 Add in the name and add a link to publication channels or the specific articles
