@@ -1,7 +1,7 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 ## 9 May meeting
 * Due 9 May: [Follow-up survey addressing public comments, SOTD](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-comments-group4) incorporating comments from last week's surveys. 
-* Be familiar with the [survey results on proposed responses to Issue 4](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-issue-4-resize-text/results#xq4) and updated proposals we’ve been working on in the Google doc for 1.4.4 Resize Text starting with [Point 3](https://docs.google.com/document/d/1p5EX9d5Q9L1CghcECjPMVqIBxg4UJUZ5U3A3EZhNxUQ/edit#heading=h.870l3jrwy1r8).
+* Be familiar with the [survey results on proposed responses to Issue 4](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-issue-4-resize-text/results#xq4) and updated proposals we’ve been working on for 1.4.4 Resize Text starting with [Point 3 in the Google doc](https://docs.google.com/document/d/1p5EX9d5Q9L1CghcECjPMVqIBxg4UJUZ5U3A3EZhNxUQ/edit#heading=h.870l3jrwy1r8).
 
 ## 3 May (Extra Friday) meeting
 * Develop alternate proposals for surveyed content starting at question 4 of the [survey on Issue 145, answers to public comments, and SOTD](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-miscellaneous2/results).
