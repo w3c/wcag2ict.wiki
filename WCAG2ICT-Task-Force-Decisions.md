@@ -2,6 +2,11 @@ WCAG2ICT Task Force decisions on this page are recorded as indicated in the [AG 
 
 ## 2024
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
+* 9 May: Regarding [Issue 4 - https://github.com/w3c/wcag2ict/issues/4](https://github.com/w3c/wcag2ict/issues/4) responses to various points made in the issue:
+    * [Use option 3, as edited in the Google doc with the “Addition to proposals” option 2B (in IRC above) as the response to Point 3 in Issue 4.](https://www.w3.org/2024/05/09-wcag2ict-minutes#r01)
+    * [Use Option 1 as the response to points 4 & 5 in the issue, as-is.](https://www.w3.org/2024/05/09-wcag2ict-minutes#r02)
+* 9 May: [Accept the proposed edits to the Status of This Document in PR 344, as-is.](https://www.w3.org/2024/05/09-wcag2ict-minutes#r03)
+* 9 May: [Respond to Issue 226 using the proposed Option 2, with Bruce's and Olivia's edits shown in the Google doc.](https://www.w3.org/2024/05/09-wcag2ict-minutes#r04)
 * 2 May: Regarding issue 145 - Add info/content on the WCAG exemptions in regulatory work:
     * [Incorporate proposal 3C in IRC above into the general guidance for the 5 SC that pertain to “sets of documents/software programs” with the editorial change.](https://www.w3.org/2024/05/02-wcag2ict-minutes#r01)
     * [Incorporate the updated Proposal 3 (above in IRC), into the Guidance in this Document section.](https://www.w3.org/2024/05/02-wcag2ict-minutes#r02)
