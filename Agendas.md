@@ -1,5 +1,10 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
 
+## 10 May (Extra Friday call)
+* [Survey results for (Part 3 of 4 for Issue 4)](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-issue-4-resize-text/results#xq4): Are built-in platform accessibility features considered AT?
+* [Survey results for (Part 4 of 4 for Issue 4)](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-issue-4-resize-text/results#xq5): Does 1.4.4 Resize Text guidance in WCAG2ICT need changes?
+* Questions we didn't get to in the 9 May meeting: [follow-up survey (starting at question 2)](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-comments-group4/results#xq5) through question 4.
+
 ## 9 May meeting
 * Announcements
 * [Survey results: Follow-up survey addressing public comments, SOTD](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-comments-group4/results)
