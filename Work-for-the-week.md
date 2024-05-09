@@ -1,4 +1,9 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
+## 10 May (Extra Friday) meeting
+* Develop alternate proposal regarding point 6 using [Survey results for (Part 3 of 4 for Issue 4)](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-issue-4-resize-text/results#xq4) in the Google doc section with [proposed responses to Point 6](https://docs.google.com/document/d/1p5EX9d5Q9L1CghcECjPMVqIBxg4UJUZ5U3A3EZhNxUQ/edit#heading=h.unzc04jrzs5c). Reference the [9 May minutes on point 6 (3 of 4 on 1.4.4 Resize Text)](https://www.w3.org/2024/05/09-wcag2ict-minutes#t05) for the discussion we had.
+* Develop proposals for changes to WCAG2ICT guidance for 1.4.4 Resize text. Use comments from the [Survey results for (Part 4 of 4 for Issue 4)](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-issue-4-resize-text/results#xq5). Proposals will be developed in the [Google doc section on 1.4.4 WCAG2ICT guidance](https://docs.google.com/document/d/1p5EX9d5Q9L1CghcECjPMVqIBxg4UJUZ5U3A3EZhNxUQ/edit#heading=h.cc8xzwufd68g)
+* Review [follow-up survey (starting with question 2)](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-comments-group4/results#xq5) for Issues 257, 221, and proposed 1.4.10 Reflow changes for SC problematic for closed section.
+
 ## 9 May meeting
 * Due 9 May: [Follow-up survey addressing public comments, SOTD](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-comments-group4) incorporating comments from last week's surveys. 
 * Be familiar with the [survey results on proposed responses to Issue 4](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-issue-4-resize-text/results#xq4) and updated proposals we’ve been working on for 1.4.4 Resize Text starting with [Point 3 in the Google doc](https://docs.google.com/document/d/1p5EX9d5Q9L1CghcECjPMVqIBxg4UJUZ5U3A3EZhNxUQ/edit#heading=h.870l3jrwy1r8).
