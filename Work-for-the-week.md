@@ -1,4 +1,12 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
+## 17 May (Extra Friday) meeting
+* TBD - depends on what still needs work based on this week's surveys.
+
+## 16 May meeting
+* Complete the survey on remaining document change proposals (Link coming soon)
+* 
+*
+
 ## 10 May (Extra Friday) meeting
 * Develop alternate proposal regarding point 6 using [Survey results for (Part 3 of 4 for Issue 4)](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-issue-4-resize-text/results#xq4) in the Google doc section with [proposed responses to Point 6](https://docs.google.com/document/d/1p5EX9d5Q9L1CghcECjPMVqIBxg4UJUZ5U3A3EZhNxUQ/edit#heading=h.unzc04jrzs5c). Reference the [9 May minutes on point 6 (3 of 4 on 1.4.4 Resize Text)](https://www.w3.org/2024/05/09-wcag2ict-minutes#t05) for the discussion we had.
 * Develop proposals for changes to WCAG2ICT guidance for 1.4.4 Resize text. Use comments from the [Survey results for (Part 4 of 4 for Issue 4)](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-issue-4-resize-text/results#xq5). Proposals will be developed in the [Google doc section on 1.4.4 WCAG2ICT guidance](https://docs.google.com/document/d/1p5EX9d5Q9L1CghcECjPMVqIBxg4UJUZ5U3A3EZhNxUQ/edit#heading=h.cc8xzwufd68g)
