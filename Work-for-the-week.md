@@ -3,9 +3,10 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 * TBD - depends on what still needs work based on this week's surveys.
 
 ## 16 May meeting
-* Complete the [survey on remaining proposals for changes to the editor's draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-comments-R4/)
-* Complete the [survey on proposed editor's notes]() - Link coming soon
-* Complete the [survey on remaining answers to open issues]() - Link coming soon
+* Complete the [survey on remaining answers to open issues](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-comment-responses-5)
+* Complete the [survey on remaining proposals for changes to the editor's draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-comments-R4)
+* Complete the [survey on proposed editor's notes](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-review-editors-notes)
+
 
 ## 10 May (Extra Friday) meeting
 * Develop alternate proposal regarding point 6 using [Survey results for (Part 3 of 4 for Issue 4)](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-issue-4-resize-text/results#xq4) in the Google doc section with [proposed responses to Point 6](https://docs.google.com/document/d/1p5EX9d5Q9L1CghcECjPMVqIBxg4UJUZ5U3A3EZhNxUQ/edit#heading=h.unzc04jrzs5c). Reference the [9 May minutes on point 6 (3 of 4 on 1.4.4 Resize Text)](https://www.w3.org/2024/05/09-wcag2ict-minutes#t05) for the discussion we had.
