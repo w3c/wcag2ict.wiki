@@ -23,7 +23,7 @@ The following work items will need to be completed and agreed upon before we can
 
 ### Public comments (FPWD and otherwise)
 
-Summary: 8 done, 2 changes merged and surveying issue responses, and 1 issue to go
+Summary: 9 done, 2 surveying issue responses (1 of which may also cause content change)
 
 | Issue | Topic |Last TF activity Date | Status  | Google doc | Notes and/or Next Goal |
 |-------|-------|----------------------|---------|------------|------------------------|
