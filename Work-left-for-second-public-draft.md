@@ -11,7 +11,7 @@ The following work items will need to be completed and agreed upon before we can
 
 
 ### Issues from the TF 
-(2 done, 2 surveying (1 of those is reviewing the issue answer (content already done), 1 PR in progress)
+(2 done, 2 surveying (1 is reviewing the issue answer (content already done) and the other is reviewing content changes and the issue answer, 1 has a PR in progress)
 
 | Issue | Topic |Last TF activity Date | Status  | Google doc | Notes and/or Next Goal |
 |-------|-------|----------------------|---------|------------|------------------------|
