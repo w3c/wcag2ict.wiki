@@ -45,7 +45,7 @@ Summary: 8 done, 2 changes merged and surveying issue responses, and 1 issue to 
 |[255](https://github.com/w3c/wcag2ict/issues/255)|Editorial changes/checks|23 Apr.|**Surveying**|none|Review content for consistency will occur during full TF review. Approval of one change to SC Problematic for closed due to [PR 352](https://github.com/w3c/wcag2ict/pull/352) is under survey. All other tasks are done.|
 |[331](https://github.com/w3c/wcag2ict/issues/331)|Update acknowledgements and company affiliations|14 May|In progress|none|Our TF info is current as of 14 May. AG WG TF will be asked if we are missing anyone during their review, and then this can be closed.|
 |[332](https://github.com/w3c/wcag2ict/issues/332)|Remove, update, or add editor's notes|19 Apr.|Surveying|[Editor's notes doc](https://docs.google.com/document/d/1mMwT32Glnqc_GKyTyW3AIMXOw9Aiho7wEXBdfC7v9gc/edit?usp=sharing)|We worked for a while in the Google doc, but have created [PR ]() to show all of the proposed editor's notes in context.|
-|[341](https://github.com/w3c/wcag2ict/issues/341)|Update Status of this Document and Abstract|23 Apr.|Surveying|**Done**|[PR 344](https://github.com/w3c/wcag2ict/pull/344) has been merged.|
+|[341](https://github.com/w3c/wcag2ict/issues/341)|Update Status of this Document and Abstract|23 Apr.|**Done**|none|[PR 344](https://github.com/w3c/wcag2ict/pull/344) has been merged.|
 |[333](https://github.com/w3c/wcag2ict/issues/333)|Task Force review of the draft and agreement to publish|19 Apr.|Not started|None|This task is targeted to begin within a couple of weeks.|
 
 ## Publication preparation
