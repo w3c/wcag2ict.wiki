@@ -51,8 +51,8 @@ Summary: 9 done, 2 surveying issue responses (1 of which may also cause content 
 ## Publication preparation
 | Issue | Topic |Last TF activity Date | Status  | Google doc | Notes and/or Next Goal |
 |-------|-------|----------------------|---------|------------|------------------------|
-|[334](https://github.com/w3c/wcag2ict/issues/334)|Set up for AG WG review of latest editor's draft|19 Apr.|Not started|None|Have been communicating with AG WG leadership regarding publication target date so it will be on agenda. Gathering list of special attention areas to review in the issue.|
-|[335](https://github.com/w3c/wcag2ict/issues/335)|Set up and track horizontal review of the draft|19 Apr.|started|None|Created a checklist of items, gathered info about what this review entails and criteria the draft is checked against. Phil will do an initial check to ensure this goes smoothly.|
+|[334](https://github.com/w3c/wcag2ict/issues/334)|Set up for AG WG review of latest editor's draft|14 May|Started|None|Announced upcoming WCAG2ICT review and request to publish at the 14 May AG WG meeting. In process of opening issues for new content and major changes to content due to public comments.|
+|[335](https://github.com/w3c/wcag2ict/issues/335)|Set up and track horizontal review of the draft|19 Apr.|Started|None|Created a checklist of items, gathered info about what this review entails and criteria the draft is checked against. Phil will do an initial check to ensure this goes smoothly. Officially can't start review until the document is published.|
 |None yet|Handle any issues that arise out of horizontal and AG WG reviews.|10 Apr.|Not started|None|Any issues that arise during the pre-publication review will need to be addressed and tracked separately.|
 |[336](https://github.com/w3c/wcag2ict/issues/336)|Create communication announcing publication and when comments are due|19 Apr.|In progress|[Communications doc](https://docs.google.com/document/d/1mIXq53Az20RQABuGfaV77mztplRePjLADvCuO2gLBdo/edit?usp=sharing)|Daniel, Mary Jo, and Shawn have been working on drafting the comms.|
 
