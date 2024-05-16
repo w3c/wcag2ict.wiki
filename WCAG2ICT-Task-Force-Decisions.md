@@ -2,6 +2,21 @@ WCAG2ICT Task Force decisions on this page are recorded as indicated in the [AG 
 
 ## 2024
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
+* 16 May: Regarding proposed content changes for the editor's draft:
+    * [Accept all of the proposed editor’s notes, as-is.](https://www.w3.org/2024/05/16-wcag2ict-minutes.html#r01)
+    * [Remove Note 1 from 1.4.4 Resize Text.](https://www.w3.org/2024/05/16-wcag2ict-minutes.html#r02)
+    * [Accept changes to 1.4.4 Resize Text Note 2, as-is.](https://www.w3.org/2024/05/16-wcag2ict-minutes.html#r03)
+    * [Add new note from Proposal C, edited to use "text" instead of "content" to 1.4.4 Resize Text](https://www.w3.org/2024/05/16-wcag2ict-minutes.html#r04)
+    * [Incorporate Option 2, as edited (replacing two-directional with two-dimensional) for 1.4.10 Reflow into SC Problematic for Closed Functionality](https://www.w3.org/2024/05/16-wcag2ict-minutes.html#r05)
+    * [Incorporate changes to 4.1.1 Parsing with the following edits: Add missing period on first bullet of note 4, changing phrasing in Note 3 to "and would be reported".](https://www.w3.org/2024/05/16-wcag2ict-minutes.html#r06)
+    * [Do not add the proposed new note to 2.4.11.](https://www.w3.org/2024/05/16-wcag2ict-minutes.html#r07)
+    * [Do not add newly proposed note to SC 3.3.8 Accessible Authentication.](https://www.w3.org/2024/05/16-wcag2ict-minutes.html#r08)
+    * [Incorporate the proposed modifications to the 2nd sentence of Bullet 4 as-is into the Comments on Conformance section. Do not incorporate the additional sentence.](https://www.w3.org/2024/05/16-wcag2ict-minutes.html#r09)
+    * [Accept change to 2.4.2 Page Titled as proposed in PR 352, as-is.](https://www.w3.org/2024/05/16-wcag2ict-minutes.html#r10)
+* 16 May: Regarding responses to public comments: 
+    * [Respond to issue 257 with reviewed response with minor edit proposed by Mike.](https://www.w3.org/2024/05/16-wcag2ict-minutes.html#r11)
+    * [Respond to issue 221 as proposed, with the new text we approved today for the SC Problematic content for 1.4.10 Reflow substituted in.](https://www.w3.org/2024/05/16-wcag2ict-minutes.html#r12)
+    * [Answer point 6 in Issue 4 with proposed response, as-is.](https://www.w3.org/2024/05/16-wcag2ict-minutes.html#r13)
 * 9 May: Regarding [Issue 4 - https://github.com/w3c/wcag2ict/issues/4](https://github.com/w3c/wcag2ict/issues/4) responses to various points made in the issue:
     * [Use option 3, as edited in the Google doc with the “Addition to proposals” option 2B (in IRC above) as the response to Point 3 in Issue 4.](https://www.w3.org/2024/05/09-wcag2ict-minutes#r01)
     * [Use Option 1 as the response to points 4 & 5 in the issue, as-is.](https://www.w3.org/2024/05/09-wcag2ict-minutes#r02)
