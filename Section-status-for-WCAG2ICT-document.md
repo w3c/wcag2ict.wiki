@@ -53,7 +53,7 @@ WCAG 2.2 New/Changed criteria are listed in the following table along with other
 | [Document Conventions](https://wcag2ict.netlify.app/#document-conventions)|**Done**|Update conventions so they are current with the current document.|
 | [Comparison with the 2013 WCAG2ICT Note](https://w3c.github.io/wcag2ict/#comparison-with-the-2013-wcag2ict-note)|**Done**|Added key terms "menu-driven-interface" and "closed functionality", moved "conformance" to the terms that apply to all technologies, updated "satisfies a criterion" and "structure" guidance, added other WCAG 2.2 definitions and the 6 new and 1 removed/obsolete SC. |
 | [Key Terms](https://w3c.github.io/wcag2ict/#key-terms)|AG Reviewing|New terms: closed functionality, menu-driven interface are being reviewed by AG WG from 17-28 May 2024.|
-| [Closed Functionality](https://www.w3.org/TR/wcag2ict-22/#closed-functionality)|AG Reviewing|Being reviewed by AG WG from 17-28 May 2024.|
+| [Comments on Closed Functionality](https://www.w3.org/TR/wcag2ict-22/#comments-on-closed-functionality)|AG Reviewing|Being reviewed by AG WG from 17-28 May 2024.|
 | [Address Public comments submitted before this publication](https://www.w3.org/TR/wcag2ict-22/#resize-text)|**Answers all agreed by TF**|TF reached consensus on all remaining open public comment issues on 16 May. Answers to be posted within a week and issues closed.|
 | [2.4.11 Focus Not Obscured (Minimum)](https://wcag2ict.netlify.app/#focus-not-obscured-minimum)|**Done**|**Approved by AG WG on 19 Dec.**|
 | [2.5.7 Dragging Movements](https://wcag2ict.netlify.app/#dragging-movements)|**Done**|Change requested in AG WG review (Dec. 2023) was approved by TF and by the submitter of the concern, incorporated into the editor's draft.|
