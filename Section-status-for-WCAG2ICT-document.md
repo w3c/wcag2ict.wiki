@@ -56,7 +56,7 @@ WCAG 2.2 New/Changed criteria are listed in the following table along with other
 | [Closed Functionality](https://www.w3.org/TR/wcag2ict-22/#closed-functionality)|AG Reviewing|Being reviewed by AG WG from 17-28 May 2024.|
 | [Address Public comments submitted before this publication](https://www.w3.org/TR/wcag2ict-22/#resize-text)|**Answers all agreed by TF**|TF reached consensus on all remaining open public comment issues on 16 May. Answers to be posted within a week and issues closed.|
 | [2.4.11 Focus Not Obscured (Minimum)](https://wcag2ict.netlify.app/#focus-not-obscured-minimum)|**Done**|**Approved by AG WG on 19 Dec.**|
-| [2.5.7 Dragging Movements](https://wcag2ict.netlify.app/#dragging-movements)|Done|Change requested in AG WG review (Dec. 2023) was approved by TF and by the submitter of the concern, incorporated into the editor's draft.|
+| [2.5.7 Dragging Movements](https://wcag2ict.netlify.app/#dragging-movements)|**Done**|Change requested in AG WG review (Dec. 2023) was approved by TF and by the submitter of the concern, incorporated into the editor's draft.|
 | [2.5.8 Target Size (Minimum)](https://wcag2ict.netlify.app/#target-size-minimum)|**Done - main SC guidance**; need Closed Functionality bullet update|**AG approved on 25 July**; Need to develop bullet for SC problematic for Closed Functionality section and make a note update per [issue 258](https://github.com/w3c/wcag2ict/issues/258)|
 | [3.2.6 Consistent Help](https://wcag2ict.netlify.app/#consistent-help)|AG Reviewing|Review to complete on 28 May.|
 | [3.3.7 Redundant Entry](https://wcag2ict.netlify.app/#redundant-entry)|**Done**|**Approved by AG WG on 19 Dec.**|
