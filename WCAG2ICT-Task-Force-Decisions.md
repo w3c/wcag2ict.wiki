@@ -2,7 +2,7 @@ WCAG2ICT Task Force decisions on this page are recorded as indicated in the [AG 
 
 ## 2024
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
-* 16 May: Approve the WCAG2ICT Document, once updated, to go to the AG WG to approve for publication. NOTE: This was only captured in the minutes as a draft resolution, but only had +1 votes. Official resolution, with its corresponding link, was missed by the TF facilitator in the minutes. This occurred right after the resolution on Issue 4 Point 6 linked below.
+* 16 May: Approve the WCAG2ICT Document, once updated, to go to the AG WG to approve for publication. NOTE: This was only captured in the minutes as a draft resolution, but only had +1 votes. Official resolution, with its corresponding link, was missed by the TF facilitator in the minutes. This occurred right after the [resolution on Issue 4 Point 6](https://www.w3.org/2024/05/16-wcag2ict-minutes.html#r13).
 * 16 May: Regarding proposed content changes for the editor's draft:
     * [Accept all of the proposed editor’s notes, as-is.](https://www.w3.org/2024/05/16-wcag2ict-minutes.html#r01)
     * [Remove Note 1 from 1.4.4 Resize Text.](https://www.w3.org/2024/05/16-wcag2ict-minutes.html#r02)
