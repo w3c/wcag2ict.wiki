@@ -1,6 +1,8 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
-## 17 May (Extra Friday) meeting
-* TBD - depends on what still needs work based on this week's surveys.
+
+## 23 May meeting
+- Complete the [survey of proposed WCAG2ICT changes and clarifications](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-handle-comments/)
+- We’ll also be revisiting Shadi’s proposed changes, as he can attend and participate in the discussion. Refresh your memory by reading the proposed changes to [3.3.8 Accessible Authentication](https://docs.google.com/document/d/18giKt9bddNEgnVmn3f8esr5SGhzJlf6vvX8MyBUmK48/edit#heading=h.i6q6ycoluyjp) and previous [survey results](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-comments-R4/results#xq7).
 
 ## 16 May meeting
 * Complete the [survey on remaining answers to open issues](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-comment-responses-5)
