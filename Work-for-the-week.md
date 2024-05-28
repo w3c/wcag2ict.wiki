@@ -2,7 +2,7 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 
 ## 30 May meeting
 - Complete the survey - [Review of Updated Proposed Changes since 16 May](https://www.w3.org/2002/09/wbs/55145/wcag2ict-updated-proposals-24May/)
-- Gather thoughts and whether changes are needed to address [Issue 377: Feedback from Microsoft on WCAG2ICT Reflow notes 5 and 7](https://github.com/w3c/wcag2ict/issues/377)
+- Gather thoughts and think about whether changes are needed to address [Issue 377: Feedback from Microsoft on WCAG2ICT Reflow notes 5 and 7](https://github.com/w3c/wcag2ict/issues/377). I've created a new google doc for [Issue 377 proposed changes to 1.4.10 Reflow](https://docs.google.com/document/d/1CHa6DX3xsT13Li6NPwCxblVFqN29oQBd4aLnB_I0A3Q/edit) that details the proposals in-context of the current 1.4.10 Reflow content.
 
 ## 24 May (Extra Friday) meeting
 - Continue working through the [survey results for proposed WCAG2ICT changes and clarifications](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-handle-comments/results)
