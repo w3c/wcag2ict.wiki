@@ -1,7 +1,9 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
-## 23 May meeting
+
+## 30 May meeting
 * Announcements
-* Survey results: [Review updated proposals for WCAG2ICT changes and clarifications]() (link coming soon)
+* Survey results: [Review of Updated Proposed Changes since 16 May](https://www.w3.org/2002/09/wbs/55145/wcag2ict-updated-proposals-24May/results)
+* [Issue 377: Feedback from Microsoft on WCAG2ICT Reflow notes 5 and 7](https://github.com/w3c/wcag2ict/issues/377)
 
 ## 24 May (Extra Friday) meeting
 * [Survey results for proposed WCAG2ICT changes and clarifications](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-handle-comments/results)
