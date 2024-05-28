@@ -1,5 +1,9 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 
+## 30 May meeting
+- Complete the survey - [Review of Updated Proposed Changes since 16 May](https://www.w3.org/2002/09/wbs/55145/wcag2ict-updated-proposals-24May/)
+- Gather thoughts and whether changes are needed to address [Issue 377: Feedback from Microsoft on WCAG2ICT Reflow notes 5 and 7](https://github.com/w3c/wcag2ict/issues/377)
+
 ## 24 May (Extra Friday) meeting
 - Continue working through the [survey results for proposed WCAG2ICT changes and clarifications](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-handle-comments/results)
 - Work on proposed verbiage changes regarding [3.3.8 Accessible Authentication in the Google doc](https://docs.google.com/document/d/18giKt9bddNEgnVmn3f8esr5SGhzJlf6vvX8MyBUmK48/edit#heading=h.i6q6ycoluyjp)
