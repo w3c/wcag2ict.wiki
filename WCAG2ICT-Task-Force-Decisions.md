@@ -2,6 +2,17 @@ WCAG2ICT Task Force decisions on this page are recorded as indicated in the [AG 
 
 ## 2024
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
+* 30 May: Regarding proposed content changes for the editor's draft which we surveyed (see [survey results](https://www.w3.org/2002/09/wbs/55145/wcag2ict-updated-proposals-24May/results)):
+    * From Question 2 - [Update “closed functionality” examples using Option 3 from the survey, as is.](https://www.w3.org/2024/05/30-wcag2ict-minutes#r01)
+    * From Question 3 - [Move “closed functionality” cross-linking, using Option 2 from the survey, as-is](https://www.w3.org/2024/05/30-wcag2ict-minutes#r02)
+    * From Question 4 - [Update Note 8 of 1.4.10 Reflow using Option 2 from the survey, as-is.](https://www.w3.org/2024/05/30-wcag2ict-minutes#r03)
+    * From Question 5 - [Update general guidance for 2.1.1 Keyboard and add the definition of “virtual keyboard” using Option 4 from the survey, as-is.](https://www.w3.org/2024/05/30-wcag2ict-minutes#r04)
+    * From Question 6 - [Update introductory content in SC Problematic for Closed Functionality and the Comments on Closed Functionality, using Option 3 from the survey, as-is](https://www.w3.org/2024/05/30-wcag2ict-minutes#r05)
+    * From Question 7 - [Update the bullet for 1.3.4 Orientation in the SC Problematic for Closed Functionality using Option 5 from the survey, as-is.](https://www.w3.org/2024/05/30-wcag2ict-minutes#r06)
+    * From Question 13 - [Update the general guidance for 2.4.11 Focus Not Obscured (Minimum) using Option 3 from the survey, as-is.](https://www.w3.org/2024/05/30-wcag2ict-minutes#r07)
+    * From Question 12 - [Update the general guidance for 3.3.8 Accessible Authentication (Minimum) using Option 7 from the Google doc, as-is.](https://www.w3.org/2024/05/30-wcag2ict-minutes#r08)
+    * From Question 11 - [Update the SC Problematic for closed – 3.3.1 Error Identification using Option 7 from the Google doc, as-is.](https://www.w3.org/2024/05/30-wcag2ict-minutes#r09)
+    * From Question 10 - [Update SC Problematic for Closed Functionality - 2.4.2 Page Titled using Option 3 from the survey, as-is.](https://www.w3.org/2024/05/30-wcag2ict-minutes#r10)
 * 16 May: Approve the WCAG2ICT Document, once updated, to go to the AG WG to approve for publication. NOTE: This was only captured in the minutes as a draft resolution, but only had +1 votes. Official resolution, with its corresponding link, was missed by the TF facilitator in the minutes. The draft resolution and vote can be seen in the minutes right after the [resolution on Issue 4 Point 6](https://www.w3.org/2024/05/16-wcag2ict-minutes.html#r13).
 * 16 May: Regarding proposed content changes for the editor's draft:
     * [Accept all of the proposed editor’s notes, as-is.](https://www.w3.org/2024/05/16-wcag2ict-minutes.html#r01)
