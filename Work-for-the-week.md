@@ -1,6 +1,6 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 ## 6 June meeting
-- Complete the survey [Review updated proposals discussed on 30-31 May](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-last-updates)
+- Complete the survey [Review updated proposals developed on 30-31 May](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-last-updates)
 
 ## 31 May (Extra Friday) meeting
 - Work on [SC problematic for Closed language for 2.1.1 Keyboard](https://docs.google.com/document/d/1mgC_YiHl5qgoLmcCYacwfEziHnr1zVZnAMzEMPCF9Io/edit#heading=h.o2wm3wq8jci9) in the Google doc to resolve [survey comments on Question 9](https://www.w3.org/2002/09/wbs/55145/wcag2ict-updated-proposals-24May/results#xq9)
