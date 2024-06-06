@@ -2,7 +2,7 @@ WCAG2ICT Task Force decisions on this page are recorded as indicated in the [AG 
 
 ## 2024
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
-* 6 June: Regarding updated proposals for content changes surveyed
+* 6 June: Regarding updated proposals for content changes we surveyed this week (in the [survey Due 5 June](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-last-updates/results))
     * [Do not change the definition of “closed functionality”; leave as it is in the current editor’s draft.](https://www.w3.org/2024/06/06-wcag2ict-minutes#r01)
     * [Incorporate proposal 5 for 1.4.10 Reflow into the SC Problematic for Closed Functionality section, as-is](https://www.w3.org/2024/06/06-wcag2ict-minutes#r02)
 * 30 May: Regarding proposed content changes for the editor's draft which we surveyed (see [survey results](https://www.w3.org/2002/09/wbs/55145/wcag2ict-updated-proposals-24May/results)):
