@@ -1,4 +1,7 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
+## 13 June meeting
+- Complete the [3rd round of reviewing proposed updates](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-3rdroundupdates/) due on 12 June.
+
 ## 6 June meeting
 - Complete the survey [Review updated proposals developed on 30-31 May](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-last-updates)
 
