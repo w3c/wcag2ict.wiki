@@ -1,5 +1,11 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
 
+## 13 June
+* Announcements
+* Survey results [3rd round of reviewing proposed updates](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-3rdroundupdates/results)
+
+## 7 June 
+* **No extra Friday meeting**
 ## 6 June meeting
 * Announcements
 * Survey results [Review updated proposals developed on 30-31 May](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-last-updates/results)
