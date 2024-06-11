@@ -2,9 +2,9 @@ Please add to this page any means of communicating the review of the published d
 
 ## Organizations
 * W3C communication channels
-  * WAI News item
-  * W3C/WAI IG e-mail 
-  * W3C Mastodon and potentially LinkedIn
+  - WAI News item
+  - W3C/WAI IG e-mail 
+  - W3C Mastodon and potentially LinkedIn
 * ITI industry association
 * ETSI STF614
 * Kiosk Manufacturer Association (KMA)
@@ -16,24 +16,29 @@ Please add to this page any means of communicating the review of the published d
 * IAAP
 * ATMIA
 * add others here 
+  - [Section508.gov listserv](https://www.section508.gov/manage/join-the-508-community/) (bruce)
 
 ## Individuals
+
 If you know individuals that should be notified of this publication for wide review, please add
 NOTE: Email address should be sent directly to Mary Jo, as we don't want to share this in a public WIKI.
 
 * Name (affiliation, if any)   
 
 ## Blog spaces
+
 Add in the name and add a link to publication channels or the specific articles
+
 * LinkedIn
-    * Who and where? 
+  - Who and where? 
 * Medium
-    * Who and where?
+  - Who and where?
 * WordPress
-    * Who and where?
+  - Who and where?
 
 ## Social media
+
 * X (formerly Twitter)
-    * W3C tweets
-    * TF participant tweets
-    * Organization tweets
+  - W3C tweets
+  - TF participant tweets
+  - Organization tweets
