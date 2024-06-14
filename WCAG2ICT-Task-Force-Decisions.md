@@ -2,6 +2,15 @@ WCAG2ICT Task Force decisions on this page are recorded as indicated in the [AG 
 
 ## 2024
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
+* 14 June: Regarding Issue 77: [Incorporate Option 3 (the edited version of the COGA proposed content) into the Guidance in this Document, as-is.](https://www.w3.org/2024/06/14-wcag2ict-minutes.html#r01)
+* 14 June: Regarding Issue 374: 
+    * [Remove the note we added to 2.4.11 Focus Not Obscured from PR #378.](https://www.w3.org/2024/06/14-wcag2ict-minutes.html#r02)
+    * [Answer Issue 374 with the text posted above in the minutes.](https://www.w3.org/2024/06/14-wcag2ict-minutes.html#r03)
+* 13 June: Regarding Issue #377: 
+    * [Incorporate Option 3 for Note 5 into the general guidance section for 1.4.10 Reflow, as-is.](https://www.w3.org/2024/06/13-wcag2ict-minutes.html#r01)
+    * [Incorporate Option 5 for Note 7 into the general guidance section for 1.4.10 Reflow, as-is.](https://www.w3.org/2024/06/13-wcag2ict-minutes.html#r02)
+13 June: [Use option 5, as-is in the Google doc for the definition of "platform software"](https://www.w3.org/2024/06/13-wcag2ict-minutes.html#r03)
+13 June: [Incorporate Option 2, as-is for the SC Problematic for Closed - 2.1.1 Keyboard (as posted above in IRC)](https://www.w3.org/2024/06/13-wcag2ict-minutes.html#r04)
 * 6 June: Regarding updated proposals for content changes we surveyed this week (in the [survey Due 5 June](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-last-updates/results))
     * [Do not change the definition of “closed functionality”; leave as it is in the current editor’s draft.](https://www.w3.org/2024/06/06-wcag2ict-minutes#r01)
     * [Incorporate proposal 5 for 1.4.10 Reflow into the SC Problematic for Closed Functionality section, as-is](https://www.w3.org/2024/06/06-wcag2ict-minutes#r02)
