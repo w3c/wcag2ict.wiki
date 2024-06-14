@@ -1,4 +1,12 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
+## 14 June meeting
+* [Issue 77](https://github.com/w3c/wcag2ict/issues/77) – including WCAG supplements and Making Content Usable for People with Cognitive and Learning Disabilities
+    * Newer comment thread starts at: [Comment posted on 13 June](https://github.com/w3c/wcag2ict/issues/77#issuecomment-2164527902)
+    * [Google doc discussing Issue 77](https://docs.google.com/document/d/1xb7XWfkOBPjg1zznW7CGUosKO5Y16fnSvYBtWU3A8rU/edit?usp=sharing) where I’ve added the [existing text](https://docs.google.com/document/d/1xb7XWfkOBPjg1zznW7CGUosKO5Y16fnSvYBtWU3A8rU/edit#heading=h.l58imtlzqpug), a section for [proposed changes to the WCAG2ICT](https://docs.google.com/document/d/1xb7XWfkOBPjg1zznW7CGUosKO5Y16fnSvYBtWU3A8rU/edit#heading=h.w2jfh9a59i0x) document, and a section for proposing a [new TF answer to put in the issue](https://docs.google.com/document/d/1xb7XWfkOBPjg1zznW7CGUosKO5Y16fnSvYBtWU3A8rU/edit#heading=h.iad5y08gnam3)
+* [Issue 374](https://github.com/w3c/wcag2ict/issues/374) - Focus Not Obscured needs a note for non-web software
+    * Newer comment thread starts at: [Comment posted on 11 June](https://github.com/w3c/wcag2ict/issues/374#issuecomment-2161734100)
+    * Google doc where I added a new section [Issue reopened: TF must determine how to handle](https://docs.google.com/document/d/10LVvDYYqe0K8MBY_xj4wgUuKfhvTd8M2gcTrUjca19M/edit#heading=h.giha8xvz9t12) where we’ll decide whether further changes should be made and we’ll need to develop an answer to put into the issue based on what we decide.
+
 ## 13 June meeting
 - Complete the [3rd round of reviewing proposed updates](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-3rdroundupdates/) due on 12 June.
 
