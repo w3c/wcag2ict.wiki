@@ -1,4 +1,7 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
+## 20 June meeting
+* Update the [wide review communication](https://github.com/w3c/wcag2ict/wiki/Wide-review-communication) wiki page with any persons or organizations you think it is important to contact so they are aware of the public comment period for this draft of WCAG2ICT.
+
 ## 14 June meeting
 * [Issue 77](https://github.com/w3c/wcag2ict/issues/77) – including WCAG supplements and Making Content Usable for People with Cognitive and Learning Disabilities
     * Newer comment thread starts at: [Comment posted on 13 June](https://github.com/w3c/wcag2ict/issues/77#issuecomment-2164527902)
