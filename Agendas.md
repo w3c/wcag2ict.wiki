@@ -1,5 +1,10 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
 
+## 20 June meeting
+* Announcements
+* Publication timeline
+* [Wide review communication](https://github.com/w3c/wcag2ict/wiki/Wide-review-communication)
+
 ## 14 June (Extra Friday) meeting
 NOTE: If we have a quorum, we will be making TF decisions during this meeting
 * Issue 77: including WCAG supplements and Making Content Usable for People with Cognitive and Learning Disabilities
