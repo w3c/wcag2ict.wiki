@@ -39,19 +39,21 @@ The following work items will need to be completed and agreed upon before we can
 ## Editor tasks – mostly pre-publication cleanup
 | Issue | Topic |Last TF activity Date | Status  | Google doc | Notes and/or Next Goal |
 |-------|-------|----------------------|---------|------------|------------------------|
-|[255](https://github.com/w3c/wcag2ict/issues/255)|Editorial changes/checks|23 Apr.|Surveying|none|Review content for consistency will occur during full TF review. Approval of one change to SC Problematic for closed contained in [PR 352](https://github.com/w3c/wcag2ict/pull/352) is under survey. All other tasks are done.|
-|[331](https://github.com/w3c/wcag2ict/issues/331)|Update acknowledgements and company affiliations|14 May|In progress|none|Our TF info is current as of 14 May. AG WG TF will be asked if we are missing anyone during their review, and then this can be closed.|
-|[332](https://github.com/w3c/wcag2ict/issues/332)|Remove, update, or add editor's notes|19 Apr.|Surveying|[Editor's notes doc](https://docs.google.com/document/d/1mMwT32Glnqc_GKyTyW3AIMXOw9Aiho7wEXBdfC7v9gc/edit?usp=sharing)|We worked for a while in the Google doc, but have incorporated all editor's notes into the editor's draft to show them in context. Any edits suggested in the [survey results for reviewing editor's notes](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-review-editors-notes/results) will be discussed on 16 May.|
+|[255](https://github.com/w3c/wcag2ict/issues/255)|Editorial changes/checks|22 May|**Done**|none|Closed as completed.|
+|[331](https://github.com/w3c/wcag2ict/issues/331)|Update acknowledgements and company affiliations|25 June|**Done**|none|Closed as completed after updating list with AG WG participants in the WCAG2ICT pre-publish review.|
+|[332](https://github.com/w3c/wcag2ict/issues/332)|Remove, update, or add editor's notes|22 May|**Done**|[Editor's notes doc](https://docs.google.com/document/d/1mMwT32Glnqc_GKyTyW3AIMXOw9Aiho7wEXBdfC7v9gc/edit?usp=sharing)|Updates agreed by TF on 16 May.|
+|[333](https://github.com/w3c/wcag2ict/issues/333)|Task Force review of the draft and agreement to publish|16 May|**Done*|None|TF agreed to send to AG WG for approve publication on 16 May.|
 |[341](https://github.com/w3c/wcag2ict/issues/341)|Update Status of this Document and Abstract|23 Apr.|**Done**|none|[PR 344](https://github.com/w3c/wcag2ict/pull/344) has been merged.|
-|[333](https://github.com/w3c/wcag2ict/issues/333)|Task Force review of the draft and agreement to publish|19 Apr.|Not started|None|This task is targeted to begin within a couple of weeks.|
 
 ## Publication preparation
 | Issue | Topic |Last TF activity Date | Status  | Google doc | Notes and/or Next Goal |
 |-------|-------|----------------------|---------|------------|------------------------|
-|[334](https://github.com/w3c/wcag2ict/issues/334)|Set up for AG WG review of latest editor's draft|14 May|Started|None|Announced upcoming WCAG2ICT review and request to publish at the 14 May AG WG meeting. In process of opening issues for new content and major changes to content due to public comments.|
-|[335](https://github.com/w3c/wcag2ict/issues/335)|Set up and track horizontal review of the draft|19 Apr.|Started|None|Created a checklist of items, gathered info about what this review entails and criteria the draft is checked against. Phil will do an initial check to ensure this goes smoothly. Officially can't start review until the document is published.|
-|None yet|Handle any issues that arise out of horizontal and AG WG reviews.|10 Apr.|Not started|None|Any issues that arise during the pre-publication review will need to be addressed and tracked separately.|
-|[336](https://github.com/w3c/wcag2ict/issues/336)|Create communication announcing publication and when comments are due|19 Apr.|In progress|[Communications doc](https://docs.google.com/document/d/1mIXq53Az20RQABuGfaV77mztplRePjLADvCuO2gLBdo/edit?usp=sharing)|Daniel, Mary Jo, and Shawn have been working on drafting the comms.|
+|[334](https://github.com/w3c/wcag2ict/issues/334)|Set up for AG WG review of latest editor's draft|25 June|**Done**|None|AG began review on 17 May and agreed on content proposed on 21 May, had an additional PR to review and agreed to those and to go for CfC to publish on 25 June.|
+|[335](https://github.com/w3c/wcag2ict/issues/335)|Set up and track horizontal review of the draft|19 Apr.|**Prep done**|None|Official horizontal review to begin on 2 July.|
+|Multiple|Handled multiple issues that arose out of AG WG review.|25 Jun.|**Done**|None|Handled substantive comments and some editorial comments. There are some open issues from AG WG, but all are editorial and can be handled after publication.|
+|[336](https://github.com/w3c/wcag2ict/issues/336)|Create communication announcing publication and when comments are due|2 Jul.|**Done**|[Communications doc](https://docs.google.com/document/d/1mIXq53Az20RQABuGfaV77mztplRePjLADvCuO2gLBdo/edit?usp=sharing)|Daniel, Mary Jo, and Shawn completed updates to draft comms and WAI website updates on 1 July.|
+|None yet|Handle any issues that arise out of horizontal review.|2 Jul.|In progress|None|Any issues that arise during the review will need to be addressed and tracked separately in GitHub.|
+|None yet|Handle any issues that arise out of public (wide) review.|2 Jul.|In progress|None|Any issues that arise during the review will need to be addressed and tracked separately in GitHub.|
 
 ## New SC and updates to intro sections and definitions
 
