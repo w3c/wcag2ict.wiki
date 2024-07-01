@@ -42,7 +42,7 @@ The following work items will need to be completed and agreed upon before we can
 |[255](https://github.com/w3c/wcag2ict/issues/255)|Editorial changes/checks|22 May|**Done**|none|Closed as completed.|
 |[331](https://github.com/w3c/wcag2ict/issues/331)|Update acknowledgements and company affiliations|25 June|**Done**|none|Closed as completed after updating list with AG WG participants in the WCAG2ICT pre-publish review.|
 |[332](https://github.com/w3c/wcag2ict/issues/332)|Remove, update, or add editor's notes|22 May|**Done**|[Editor's notes doc](https://docs.google.com/document/d/1mMwT32Glnqc_GKyTyW3AIMXOw9Aiho7wEXBdfC7v9gc/edit?usp=sharing)|Updates agreed by TF on 16 May.|
-|[333](https://github.com/w3c/wcag2ict/issues/333)|Task Force review of the draft and agreement to publish|16 May|**Done*|None|TF agreed to send to AG WG for approve publication on 16 May.|
+|[333](https://github.com/w3c/wcag2ict/issues/333)|Task Force review of the draft and agreement to publish|16 May|**Done**|None|TF agreed to send to AG WG for approve publication on 16 May.|
 |[341](https://github.com/w3c/wcag2ict/issues/341)|Update Status of this Document and Abstract|23 Apr.|**Done**|none|[PR 344](https://github.com/w3c/wcag2ict/pull/344) has been merged.|
 
 ## Publication preparation
