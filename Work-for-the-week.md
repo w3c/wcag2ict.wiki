@@ -1,8 +1,10 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 ## 11 July
-We'll discuss any more substantive changes requested in open issues and PRs (if any). Be familiar with the new:
+Be prepared to discuss any substantive changes requested in open issues and PRs, if any:
 * [Open issues](https://github.com/w3c/wcag2ict/issues)
 * [Active pull requests](https://github.com/w3c/wcag2ict/pulls)
+
+If you have anything you want added to the agenda, send an email to the group or directly to Mary Jo.
 
 ## NO MEETING 4 July (U.S. holiday)
 
