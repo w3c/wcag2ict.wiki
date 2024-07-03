@@ -1,6 +1,6 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
 ## 11 July meeting
-* Tentatively will meet and triage open issues and pull requests.
+* Tentatively will meet and triage [open issues](https://github.com/w3c/wcag2ict/issues) and [pull requests](https://github.com/w3c/wcag2ict/pulls).
 
 ## 4 July meeting
 **No meeting due to U.S. holiday.**
