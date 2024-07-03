@@ -1,9 +1,7 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
-## 4 July meeting
-No meeting due to U.S. holiday.
+## NO MEETING 4 July (U.S. holiday)
 
-## 27 June meeting
-No meeting this week due to upcoming publication.
+## NO MEETING 27 June meeting (draft in CfC for publication)
 
 ## 20 June meeting
 * Update the [wide review communication](https://github.com/w3c/wcag2ict/wiki/Wide-review-communication) wiki page with any persons or organizations you think it is important to contact so they are aware of the public comment period for this draft of WCAG2ICT.
