@@ -6,9 +6,9 @@ Be prepared to discuss any substantive changes requested in open issues and PRs,
 
 If you have anything you want added to the agenda, send an email to the group or directly to Mary Jo.
 
-## NO MEETING 4 July (U.S. holiday)
+## NO MEETING: 4 July (U.S. holiday)
 
-## NO MEETING 27 June meeting (draft in CfC for publication)
+## NO MEETING: 27 June meeting (draft in CfC for publication)
 
 ## 20 June meeting
 * Update the [wide review communication](https://github.com/w3c/wcag2ict/wiki/Wide-review-communication) wiki page with any persons or organizations you think it is important to contact so they are aware of the public comment period for this draft of WCAG2ICT.
