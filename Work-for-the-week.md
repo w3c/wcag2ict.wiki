@@ -1,4 +1,9 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
+## 11 July
+We'll discuss any more substantive changes requested in open issues and PRs (if any). Be familiar with the new:
+* [Open issues](https://github.com/w3c/wcag2ict/issues)
+* [Active pull requests](https://github.com/w3c/wcag2ict/pulls)
+
 ## NO MEETING 4 July (U.S. holiday)
 
 ## NO MEETING 27 June meeting (draft in CfC for publication)
