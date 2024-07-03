@@ -4,7 +4,7 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 **No meeting due to U.S. holiday.**
 
 ## 27 June meeting
-**Cancelled due to upcoming publication**
+**No meeting this week due to upcoming publication of the draft.**
 
 ## 20 June meeting
 * Announcements
