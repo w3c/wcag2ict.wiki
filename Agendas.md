@@ -3,7 +3,7 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 Tentatively plan for a meeting. 
 * Announcements
 * [Open issues](https://github.com/w3c/wcag2ict/issues) 
-* [Active pull requests](https://github.com/w3c/wcag2ict/pulls).
+* [Active pull requests](https://github.com/w3c/wcag2ict/pulls)
 
 ## 4 July meeting
 **No meeting due to U.S. holiday.**
