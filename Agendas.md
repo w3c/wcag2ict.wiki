@@ -5,9 +5,9 @@ Tentatively plan for a meeting.
 * [Open issues](https://github.com/w3c/wcag2ict/issues) 
 * [Active pull requests](https://github.com/w3c/wcag2ict/pulls)
 
-## 4 July meeting - No meeting due to U.S. holiday
+## 4 July meeting - NO MEETING (U.S. holiday)
 
-## 27 June meeting - No meeting due to upcoming publication of the draft
+## 27 June meeting - NO MEETING (draft in CfC for publication)
 
 ## 20 June meeting
 * Announcements
