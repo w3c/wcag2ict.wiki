@@ -4,7 +4,7 @@ Be prepared to discuss any substantive changes requested in open issues and PRs,
 * [Open issues](https://github.com/w3c/wcag2ict/issues)
 * [Active pull requests](https://github.com/w3c/wcag2ict/pulls)
 
-I've started a [Google doc to develop issue answers](https://docs.google.com/document/d/1o6ruxbOKxAU6aWWz9Ac7P8DMi7lrIwXCy5DgvRzQZA4/edit)
+I've started a [Google doc to develop issue answers](https://docs.google.com/document/d/1o6ruxbOKxAU6aWWz9Ac7P8DMi7lrIwXCy5DgvRzQZA4/edit).
 If you have anything else you want added to the agenda, send an email to the group or directly to Mary Jo.
 
 ## NO MEETING: 4 July (U.S. holiday)
