@@ -4,7 +4,7 @@ Tentatively plan for a meeting.
 * Announcements
 * Reminder of process for public comments
 * [Public comments](https://github.com/w3c/wcag2ict/labels/Public%20Comment)
-* Other [open issues](https://github.com/w3c/wcag2ict/issues)
+* Other [open issues](https://github.com/w3c/wcag2ict/issues?q=is%3Aissue+is%3Aopen+-label%3Aeditorial+-label%3A%22Public+Comment%22+-label%3A%22Project+task%22)
 
 ## 4 July meeting - NO MEETING (U.S. holiday)
 
