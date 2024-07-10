@@ -1,6 +1,5 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
 ## 11 July meeting
-Tentatively plan for a meeting. 
 * Announcements
 * Reminder of process for public comments
 * [Public comments](https://github.com/w3c/wcag2ict/labels/Public%20Comment)
