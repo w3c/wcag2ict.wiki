@@ -1,6 +1,6 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 ## 11 July
-Be prepared to self-assign issues and begin work to suggest edits or more substantive changes, as needed:
+Be prepared to self-assign issues and begin work to suggest edits or more substantive changes and to make PRs, as needed:
 * [Open issues](https://github.com/w3c/wcag2ict/issues) - especially the following
     * Issues we can likely make quick decisions on: [395](https://github.com/w3c/wcag2ict/issues/395), [416](https://github.com/w3c/wcag2ict/issues/416), [418](https://github.com/w3c/wcag2ict/issues/418), [423](https://github.com/w3c/wcag2ict/issues/423) 
     * Issues that need more work and assigned owners: [383](https://github.com/w3c/wcag2ict/issues/383), [397](https://github.com/w3c/wcag2ict/issues/397), [412](https://github.com/w3c/wcag2ict/issues/412) (most if not all of the 14 tasks are editorial), [414](https://github.com/w3c/wcag2ict/issues/414), [419](https://github.com/w3c/wcag2ict/issues/419), [427](https://github.com/w3c/wcag2ict/issues/427), [428](https://github.com/w3c/wcag2ict/issues/428), [431](https://github.com/w3c/wcag2ict/issues/431), [436](https://github.com/w3c/wcag2ict/issues/436), [437](https://github.com/w3c/wcag2ict/issues/437)
