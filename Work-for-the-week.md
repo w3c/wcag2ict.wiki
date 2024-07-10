@@ -3,6 +3,7 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 Be prepared to discuss any substantive changes requested in open issues and PRs, if any:
 * [Open issues](https://github.com/w3c/wcag2ict/issues)
 * [Active pull requests](https://github.com/w3c/wcag2ict/pulls)
+* FYI, there have also been several editorial PRs that have been merged since publication: [PR 404](https://github.com/w3c/wcag2ict/pull/404), [PR 409](https://github.com/w3c/wcag2ict/pull/409), [PR 410](https://github.com/w3c/wcag2ict/pull/410), [PR 411](https://github.com/w3c/wcag2ict/pull/411), [PR 413](https://github.com/w3c/wcag2ict/pull/413), [PR 415](https://github.com/w3c/wcag2ict/pull/415), [PR 417](https://github.com/w3c/wcag2ict/pull/417), [PR 420](https://github.com/w3c/wcag2ict/pull/420), [PR 422](https://github.com/w3c/wcag2ict/pull/422), [PR 426](https://github.com/w3c/wcag2ict/pull/426), [PR 429](https://github.com/w3c/wcag2ict/pull/429), and [PR 433](https://github.com/w3c/wcag2ict/pull/433)
 
 I've started a [Google doc to develop issue answers](https://docs.google.com/document/d/1o6ruxbOKxAU6aWWz9Ac7P8DMi7lrIwXCy5DgvRzQZA4/edit).
 If you have anything else you want added to the agenda, send an email to the group or directly to Mary Jo.
