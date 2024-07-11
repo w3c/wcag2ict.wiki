@@ -5,7 +5,7 @@ Task force participants are expected to take ownership of issues and usher them 
 2. Assign yourself to the issue by opening the issue and under "Assignees" choose the link to "Assign yourself". This will prevent multiple people from working on the same issue.
 3. Create proposals for changes to WCAG2ICT (if needed) either in the [Issues Google doc](https://docs.google.com/document/d/1o6ruxbOKxAU6aWWz9Ac7P8DMi7lrIwXCy5DgvRzQZA4/edit) or in a PR.
 4. Create a draft answer for the issue in the [Issues Google doc](https://docs.google.com/document/d/1o6ruxbOKxAU6aWWz9Ac7P8DMi7lrIwXCy5DgvRzQZA4/edit).
-5. Add the label "Ready for TF Review" to the issue by opening the issue, clicking on "Labels" and then type "Ready" in the entry field until you see the appropriate tag and then select it. NOTE: Once you select the tag, click somewhere else in the issue first before going back to the issue list so the label gets saved. 
+5. Add the label "Ready for TF Review" to the issue by opening the issue, clicking on "Labels" and then type "Ready" in the entry field until you see the appropriate tag and then select it. NOTE: Once you select the tag, click somewhere else in the issue first before going back to the issue list so the label is applied. 
 
 ## 11 July
 Be prepared to self-assign issues and begin work to suggest edits or more substantive changes and to make PRs, as needed:
