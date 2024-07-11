@@ -2,6 +2,11 @@ WCAG2ICT Task Force decisions on this page are recorded as indicated in the [AG 
 
 ## 2024
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
+* 11 July: Regarding handling of the following open issues 
+    * [Answer Issue 395 as proposed in the comment linked above.](https://www.w3.org/2024/07/11-wcag2ict-minutes#r01)
+    * [Remove the note on "satisfies a success criterion" per issue 416.](https://www.w3.org/2024/07/11-wcag2ict-minutes#r02)
+    * Issue 418: [Use proposal 1c above to replace the note in the definition of "set of web pages".](https://www.w3.org/2024/07/11-wcag2ict-minutes#r03)
+    * Issue 423: [Remove guidance on the definition of "perimeter" and add that term to the section listing Level AAA terms.](https://www.w3.org/2024/07/11-wcag2ict-minutes#r04)
 * 14 June: Regarding Issue 77: [Incorporate Option 3 (the edited version of the COGA proposed content) into the Guidance in this Document, as-is.](https://www.w3.org/2024/06/14-wcag2ict-minutes.html#r01)
 * 14 June: Regarding Issue 374: 
     * [Remove the note we added to 2.4.11 Focus Not Obscured from PR #378.](https://www.w3.org/2024/06/14-wcag2ict-minutes.html#r02)
