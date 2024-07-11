@@ -1,4 +1,12 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
+## 18 July
+Task force participants are expected to take ownership of issues and usher them to resolution by:
+1. Look at the list of [unassigned open issues](https://github.com/w3c/wcag2ict/issues?q=is%3Aissue+is%3Aopen+no%3Aassignee) and choose at least one issue to work on.
+2. Assign yourself to the issue by opening the issue and under "Assignees" choose the link to "Assign yourself". This will prevent multiple people from working on the same issue.
+3. Create proposals for changes to WCAG2ICT (if needed) either in the [Issues Google doc](https://docs.google.com/document/d/1o6ruxbOKxAU6aWWz9Ac7P8DMi7lrIwXCy5DgvRzQZA4/edit) or in a PR.
+4. Create a draft answer for the issue in the [Issues Google doc](https://docs.google.com/document/d/1o6ruxbOKxAU6aWWz9Ac7P8DMi7lrIwXCy5DgvRzQZA4/edit).
+5. Add the label "Ready for TF Review" to the issue by opening the issue, clicking on "Labels" and finding the tag. NOTE: when you select the tag, click somewhere else in the issue first before going back to the issue list so the label will "take". 
+
 ## 11 July
 Be prepared to self-assign issues and begin work to suggest edits or more substantive changes and to make PRs, as needed:
 * [Open issues](https://github.com/w3c/wcag2ict/issues) - especially the following
