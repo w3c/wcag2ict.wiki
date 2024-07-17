@@ -35,7 +35,7 @@ More detailed plan and schedule:
 |Resolve AG WG comments|WCAG2ICT TF|16 May 2024|14 June 2024|**Done**|Resolved remaining comments on WCAG 2.2 SC and definitions.|
 |Editorial cleanup|WCAG2ICT Editors|16 May 2024|27 June 2024|**Done**|Updated any sections with editorial changes and any missed AG WG contributors.|
 |CfC to publish 2nd public draft|AG WG|28 June 2024|1 July 2024|**Done**|The AG WG agreed to publish.|
-|Publication process|WCAG2ICT Facilitator, W3C staff|28 May 2024|2 July 2024|Done|Planning and prep began before the CfC completed.|
+|Publication process|WCAG2ICT Facilitator, W3C staff|28 May 2024|2 July 2024|**Done**|Planning and prep began before the CfC completed.|
 |Publication review period|Public|2 July 2024|6 August 2024|In progress|30 business day review period|
 |Handle comments|WCAG2ICT TF|2 July 2024|5 Sept. 2024|In progress|Hope to complete by 1 month after all comments are due.|
 |Editorial cleanup|Editors, WCAG2ICT TF|2 July 2024|5 Sept. 2024|In progress|Overlapping with the review and comment handling timeframe.|
