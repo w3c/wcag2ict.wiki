@@ -47,25 +47,25 @@ The following table contains status of sections for the First Public Working Dra
 
 ## Second Public Working Draft content
 
-WCAG 2.2 New/Changed criteria are listed in the following table along with other major tasks and document changes. The TF is currently working on addressing them for our 2nd draft Note, expected to publish in May 2024.
+WCAG 2.2 New/Changed criteria are listed in the following table along with other major tasks and document changes. The TF comple working on addressing them for our 2nd draft Note, expected to publish in May 2024.
 | WCAG2ICT Document Section         | Status  | Next Goal |
 | ----------------------------------|---------|-----------|
 | [Document Conventions](https://wcag2ict.netlify.app/#document-conventions)|**Done**|Update conventions so they are current with the current document.|
 | [Comparison with the 2013 WCAG2ICT Note](https://w3c.github.io/wcag2ict/#comparison-with-the-2013-wcag2ict-note)|**Done**|Added key terms "menu-driven-interface" and "closed functionality", moved "conformance" to the terms that apply to all technologies, updated "satisfies a criterion" and "structure" guidance, added other WCAG 2.2 definitions and the 6 new and 1 removed/obsolete SC. |
-| [Key Terms](https://w3c.github.io/wcag2ict/#key-terms)|AG Reviewing|New terms: closed functionality, menu-driven interface are being reviewed by AG WG from 17-28 May 2024.|
-| [Comments on Closed Functionality](https://www.w3.org/TR/wcag2ict-22/#comments-on-closed-functionality)|AG Reviewing|Being reviewed by AG WG from 17-28 May 2024.|
+| [Key Terms](https://w3c.github.io/wcag2ict/#key-terms)|**Done**|**Approved by AG WG on 21 May.** New terms: closed functionality, menu-driven interface, platform software, and virtual keyboard|
+| [Comments on Closed Functionality](https://www.w3.org/TR/wcag2ict-22/#comments-on-closed-functionality)|**Done**|**Approved by AG WG on 21 May.**|
 | [Address Public comments submitted before this publication](https://www.w3.org/TR/wcag2ict-22/#resize-text)|**Answers all agreed by TF**|TF reached consensus on all remaining open public comment issues on 16 May. Answers to be posted within a week and issues closed.|
 | [2.4.11 Focus Not Obscured (Minimum)](https://wcag2ict.netlify.app/#focus-not-obscured-minimum)|**Done**|**Approved by AG WG on 19 Dec.**|
 | [2.5.7 Dragging Movements](https://wcag2ict.netlify.app/#dragging-movements)|**Done**|Change requested in AG WG review (Dec. 2023) was approved by TF and by the submitter of the concern, incorporated into the editor's draft.|
 | [2.5.8 Target Size (Minimum)](https://wcag2ict.netlify.app/#target-size-minimum)|**Done**|**AG approved on 25 July.**|
-| [3.2.6 Consistent Help](https://wcag2ict.netlify.app/#consistent-help)|AG Reviewing|Review to complete on 28 May.|
+| [3.2.6 Consistent Help](https://wcag2ict.netlify.app/#consistent-help)|**Done**|**Approved by AG WG on 21 May.**|
 | [3.3.7 Redundant Entry](https://wcag2ict.netlify.app/#redundant-entry)|**Done**|**Approved by AG WG on 19 Dec.**|
-| [3.3.8 Accessible Authentication (Minimum)](https://wcag2ict.netlify.app/#accessible-authentication-minimum)|AG Reviewing|Review to complete on 28 May.|
-| [4.1.1 Parsing (Obsolete and removed)](https://wcag2ict.netlify.app/#parsing)|AG Reviewing|December AG WG review indicated concerns. Guidance for WCAG 2.0 and 2.1 has been rewritten to address concerns. AG WG is reviewing again, to complete on 28 May.|
+| [3.3.8 Accessible Authentication (Minimum)](https://wcag2ict.netlify.app/#accessible-authentication-minimum)|**Done**|**Approved by AG WG on 21 May.**|
+| [4.1.1 Parsing (Obsolete and removed)](https://wcag2ict.netlify.app/#parsing)|**Done**|**Approved by AG WG on 21 May.**|
 | [4.1.2 Name, Role, Value - public comment (Issue 5)](https://github.com/w3c/wcag2ict/issues/5)|**Done**|Issue has been answered and closed. No change needed in WCAG2ICT.|
 | [Glossary Items that Apply to All Technologies](https://wcag2ict.netlify.app/#glossary-items-that-apply-to-all-technologies)|AG Reviewing|Approved change: Moved "conformance" to this section per [issue 189](https://github.com/w3c/wcag2ict/issues/189), added "dragging movements". There are a few more new WCAG 2.2 terms that were added to this section. Some were approved by AG in Dec. 2023, and the remaining ones are currently in review to complete 28 May.|
 | [Glossary Items with Specific Guidance](https://wcag2ict.netlify.app/#glossary-items-with-specific-guidance)|AG Reviewing|Edit/review as we add SC with new terms. Approved terms "structure" per [issue 187](https://github.com/w3c/wcag2ict/issues/187) and "satisfies a success criterion" per [issue 190](https://github.com/w3c/wcag2ict/issues/190). AG review of "cognitive function test" is being reviewed by AG, due 28 May.|
-|[Success Criteria Problematic for Closed Functionality](https://wcag2ict.netlify.app/#success-criteria-problematic-for-closed-functionality)|AG Reviewing|All SC approved by TF as of 16 May, now under review by AG WG to be completed 28 May.|
+|[Success Criteria Problematic for Closed Functionality](https://wcag2ict.netlify.app/#success-criteria-problematic-for-closed-functionality)|**Done**|**Approved by AG WG on 21 May.**|
 |[Background on Text / Command-line / Terminal Applications and Interfaces](https://wcag2ict.netlify.app/#background-on-text-command-line-terminal-applications-and-interfaces) and its sub-sections|**Not doing**|The thought was to include some per-SC guidance similar to SC Problematic for Closed Functionality, but instead related to command-line interfaces. However, to ensure the WCAG2ICT Note publishes in time for use in the EN 301 549, this work will not be included. It can instead be documented in a WIKI page.|
 [Acknowledgements](https://wcag2ict.netlify.app/#acknowledgements)|Ongoing until publication|Update list of AG WG contributors as more content reviews and CfC to publish is completed.|
 
@@ -76,6 +76,7 @@ These are the tasks that must be completed prior to finalizing the Working Group
 | WCAG2ICT Document Section or Task | Status  | Next Goal |
 | ----------------------------------|---------|-----------|
 | Update abstract section | Not started | Make sure the completion status is reflected.|
+| Remove editor's notes | Not started| The final Group Note will not have any editor's notes.|
 | Address public comments on 2nd draft | Not started | Ensure the TF comes to resolution on the response to each, and incorporate any document changes due to the comment.|
 | Update [Acknowledgements](https://wcag2ict.netlify.app/#acknowledgements)| Not started | Will update once all TF work and AG WG reviews are complete| 
 | Test links | Not started | Editor's task |
