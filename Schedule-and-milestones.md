@@ -26,7 +26,7 @@ More detailed plan and schedule:
 |Transition Request for FPWD|TF Facilitator|8 August 2023|11 August 2023|**Done**|Approved to be published.|
 |FPWD publication process|Facilitator, W3C staff|8 August 2023|15 August 2023|**Done**|Developed communication with Shawn and published.|
 |FPWD review|Public|15 August 2023|29 August 2023|**Done**|30 day review period (plus a few days because due date hadn't been communicated)|
-|Handle FPWD comments|WCAG2ICT TF|29 August 2023|17 November 2023|In progress|11 public comments received. As of 30 Oct., 4 responses complete, 2 under TF review, 5 in progress|
+|Handle FPWD comments|WCAG2ICT TF|29 August 2023|21 June 2024|**Done**|11 public comments received. All FPWD comments have been addressed prior to 2nd publication.|
 |4 SC in editor's draft|WCAG2ICT TF|15 August 2023|12 December 2023|In progress|2.4.11, 2.5.7, 3.3.7, and 4.1.1 reviewed by AG WG; AG WG approved all but 4.1.1 Parsing. TF's updates now approved by commenters, undergoing TF survey for approval.|
 |AG WG review|AG WG|30 November 2023|12 December 2023|**Done**|Survey discussion on 12 December.|
 |2 SC in editor's draft + remaining SC problematic for closed functionality section update|WCAG2ICT TF|7 December 2023|4 April 2024|In progress|3.2.6, 3.3.8, comments on closed functionality and closed functionality bullets|
