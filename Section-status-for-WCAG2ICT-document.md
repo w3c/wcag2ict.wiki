@@ -67,7 +67,7 @@ WCAG 2.2 New/Changed criteria are listed in the following table along with other
 | [Glossary Items with Specific Guidance](https://wcag2ict.netlify.app/#glossary-items-with-specific-guidance)|**Done**|Edit/review as we add SC with new terms. Approved terms "structure" per [issue 187](https://github.com/w3c/wcag2ict/issues/187) and "satisfies a success criterion" per [issue 190](https://github.com/w3c/wcag2ict/issues/190). AG review of "cognitive function test" **approved by AG WG on 21 May.**|
 |[Success Criteria Problematic for Closed Functionality](https://wcag2ict.netlify.app/#success-criteria-problematic-for-closed-functionality)|**Done**|**Approved by AG WG on 21 May.**|
 |[Background on Text / Command-line / Terminal Applications and Interfaces](https://wcag2ict.netlify.app/#background-on-text-command-line-terminal-applications-and-interfaces) and its sub-sections|**Not doing**|The thought was to include some per-SC guidance similar to SC Problematic for Closed Functionality, but instead related to command-line interfaces. However, to ensure the WCAG2ICT Note publishes in time for use in the EN 301 549, this work will not be included. It can instead be documented in a WIKI page.|
-[Acknowledgements](https://wcag2ict.netlify.app/#acknowledgements)|Ongoing until publication|Update list of AG WG contributors as more content reviews and CfC to publish is completed.|
+[Acknowledgements](https://wcag2ict.netlify.app/#acknowledgements)|**Done**|Updated list of AG WG contributors and their affiliations prior to the 2 July publication.|
 
 NOTE: Removed 2.4.11 Focus Appearance from the table since WCAG 2.2 moved it to AAA. Also removed 2.4.7 Focus Visible from the table since WCAG 2.2 didn't change the text or level as originally planned. 
 
@@ -77,7 +77,7 @@ These are the tasks that must be completed prior to finalizing the Working Group
 | ----------------------------------|---------|-----------|
 | Update abstract section | Not started | Make sure the completion status is reflected.|
 | Remove editor's notes | Not started| The final Group Note will not have any editor's notes.|
-| Address public comments on 2nd draft | Not started | Ensure the TF comes to resolution on the response to each, and incorporate any document changes due to the comment.|
+| Address public comments on 2nd draft | In progress | Ensure the TF comes to resolution on the response to each, and incorporate any document changes due to the comment.|
 | Update [Acknowledgements](https://wcag2ict.netlify.app/#acknowledgements)| Not started | Will update once all TF work and AG WG reviews are complete| 
 | Test links | Not started | Editor's task |
 | Check for document misspellings and grammar | Not started | Have TF members read through things to ensure all content is good. |
