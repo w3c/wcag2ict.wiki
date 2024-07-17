@@ -27,9 +27,9 @@ More detailed plan and schedule:
 |FPWD publication process|Facilitator, W3C staff|8 August 2023|15 August 2023|**Done**|Developed communication with Shawn and published.|
 |FPWD review|Public|15 August 2023|29 August 2023|**Done**|30 day review period (plus a few days because due date hadn't been communicated)|
 |Handle FPWD comments|WCAG2ICT TF|29 August 2023|21 June 2024|**Done**|11 public comments received. All FPWD comments have been addressed prior to 2nd publication.|
-|4 SC in editor's draft|WCAG2ICT TF|15 August 2023|12 December 2023|**Done**|2.4.11, 2.5.7, 3.3.7, and 4.1.1 reviewed by AG WG; AG WG approved all but 4.1.1 Parsing. TF's updates now approved by commenters, undergoing TF survey for approval.|
+|4 SC in editor's draft|WCAG2ICT TF|15 August 2023|16 May 2023|**Done**|2.4.11, 2.5.7, 3.3.7, and 4.1.1 reviewed by AG WG; AG WG approved all but 4.1.1 Parsing. TF's updates now approved by commenters, undergoing TF survey for approval.|
 |AG WG review|AG WG|30 November 2023|12 December 2023|**Done**|Survey discussion on 12 December.|
-|2 SC in editor's draft + remaining SC problematic for closed functionality section update|WCAG2ICT TF|7 December 2023|4 April 2024|In progress|3.2.6, 3.3.8, comments on closed functionality and closed functionality bullets|
+|2 SC in editor's draft + remaining SC problematic for closed functionality section update|WCAG2ICT TF|7 December 2023|4 April 2024|In progress|3.2.6, 3.3.8, comments on closed functionality and closed functionality bullets.|
 |CfC to send draft to AG WG|WCAG2ICT TF|16 May 2024|16 May 2024|**Done**|TF approved sending draft to ask the AG WG to publish.|
 |AG WG review|AG WG|16 May 2024|25 June 2024|**Done**|Several edits were brought up by TF participants and a few by AG WG that took some time to address. AG WG review was extended to review the changes introduced in PR 378.|
 |Resolve AG WG comments|WCAG2ICT TF|16 May 2024|14 June 2024|**Done**|Resolved remaining comments on WCAG 2.2 SC and definitions.|
