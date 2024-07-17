@@ -18,8 +18,8 @@ More detailed plan and schedule:
 |AG WG review|AG WG|31 March 2023|6 April 2023|**Done**|All content approved with no changes on 11 April 2023.|
 |4 SC in editor's draft|WCAG2ICT TF|9 March 2023|13 July 2023|**Done**|Done: 1.4.10, 1.4.11, 2.5.1, 4.1.3.|
 |AG WG review|AG WG|14 July 2023|21 July 2023|**Done**|Survey discussion on 28 July approved all content in the survey.|
-|Closed Functionality and Appendix A: SC Problematic for Closed Functionality sections|WCAG2ICT TF|13 April 2023|14 December 2023|TF Survey completed, updating content due to results |Complete: Analysis, draft changes and additions, survey ended 26 July. TF slowly working through results and incorporating content as it is approved by the TF. FPWD had some updates, the rest will be available in the next public draft. |
-|Update to Text / Command-line / Terminal Applications and Interfaces sections|Expert volunteers, WCAG2ICT TF|21 April 2023|30 July 2023 |In progress|Analysis complete, first-pass of updates to existing content incorporated into FPWD. Additional per-SC guidance is yet to be drafted (may make this a WIKI document outside of WCAG2ICT).|
+|Closed Functionality and Appendix A: SC Problematic for Closed Functionality sections|WCAG2ICT TF|13 April 2023|13 June|**Done***|All updates are in the 2nd draft published on 2 July 2024. |
+|Update to Text / Command-line / Terminal Applications and Interfaces sections|Expert volunteers, WCAG2ICT TF|21 April 2023|30 July 2023 |**Done**|Updates to existing content from the 2013 WCAG2ICT Note incorporated into FPWD. Additional per-SC guidance will not be addressed in the WCAG2ICT note.|
 |Updates to: Comparison, intro, contributors|WCAG2ICT TF|26 June 2023|1 August 2023|**Done**|Made another pass of changes 29 June, and another the end of July.|
 |TF CfC for wide review|WCAG2ICT TF|27 July 2023|3 August 2023|**Done**|Send to AG WG for approval to publish draft for wide review|
 |CfC to publish FPWD|AG WG|1 August 2023|8 August 2023|**Done**|CfC had one objection on applying color contrast requirements to non-web documents and software.|
