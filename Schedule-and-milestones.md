@@ -18,8 +18,8 @@ More detailed plan and schedule:
 |AG WG review|AG WG|31 March 2023|6 April 2023|**Done**|All content approved with no changes on 11 April 2023.|
 |4 SC in editor's draft|WCAG2ICT TF|9 March 2023|13 July 2023|**Done**|Done: 1.4.10, 1.4.11, 2.5.1, 4.1.3.|
 |AG WG review|AG WG|14 July 2023|21 July 2023|**Done**|Survey discussion on 28 July approved all content in the survey.|
-|Closed Functionality and Appendix A: SC Problematic for Closed Functionality sections|WCAG2ICT TF|13 April 2023|13 June|**Done***|All updates are in the 2nd draft published on 2 July 2024. |
-|Update to Text / Command-line / Terminal Applications and Interfaces sections|Expert volunteers, WCAG2ICT TF|21 April 2023|30 July 2023 |**Done**|Updates to existing content from the 2013 WCAG2ICT Note incorporated into FPWD. Additional per-SC guidance will not be addressed in the WCAG2ICT note.|
+|Closed Functionality and Appendix A: SC Problematic for Closed Functionality sections|WCAG2ICT TF|13 April 2023|13 June|**Done**|All updates are in the 2nd draft published on 2 July 2024.|
+|Update to Text / Command-line / Terminal Applications and Interfaces sections|Expert volunteers, WCAG2ICT TF|21 April 2023|30 July 2023 |**Done**|Updates to existing content from the 2013 WCAG2ICT Note were incorporated into FPWD. Additional per-SC guidance will not be addressed in the WCAG2ICT note.|
 |Updates to: Comparison, intro, contributors|WCAG2ICT TF|26 June 2023|1 August 2023|**Done**|Made another pass of changes 29 June, and another the end of July.|
 |TF CfC for wide review|WCAG2ICT TF|27 July 2023|3 August 2023|**Done**|Send to AG WG for approval to publish draft for wide review|
 |CfC to publish FPWD|AG WG|1 August 2023|8 August 2023|**Done**|CfC had one objection on applying color contrast requirements to non-web documents and software.|
@@ -27,21 +27,22 @@ More detailed plan and schedule:
 |FPWD publication process|Facilitator, W3C staff|8 August 2023|15 August 2023|**Done**|Developed communication with Shawn and published.|
 |FPWD review|Public|15 August 2023|29 August 2023|**Done**|30 day review period (plus a few days because due date hadn't been communicated)|
 |Handle FPWD comments|WCAG2ICT TF|29 August 2023|21 June 2024|**Done**|11 public comments received. All FPWD comments have been addressed prior to 2nd publication.|
-|4 SC in editor's draft|WCAG2ICT TF|15 August 2023|12 December 2023|In progress|2.4.11, 2.5.7, 3.3.7, and 4.1.1 reviewed by AG WG; AG WG approved all but 4.1.1 Parsing. TF's updates now approved by commenters, undergoing TF survey for approval.|
+|4 SC in editor's draft|WCAG2ICT TF|15 August 2023|12 December 2023|**Done**|2.4.11, 2.5.7, 3.3.7, and 4.1.1 reviewed by AG WG; AG WG approved all but 4.1.1 Parsing. TF's updates now approved by commenters, undergoing TF survey for approval.|
 |AG WG review|AG WG|30 November 2023|12 December 2023|**Done**|Survey discussion on 12 December.|
 |2 SC in editor's draft + remaining SC problematic for closed functionality section update|WCAG2ICT TF|7 December 2023|4 April 2024|In progress|3.2.6, 3.3.8, comments on closed functionality and closed functionality bullets|
-|CfC to send draft to AG WG|WCAG2ICT TF|16 May 2024|16 May 2023|Planned|Approve draft to ask the AG WG to publish.|
-|AG WG review|AG WG|16 May 2024|28 May 2024|Planned|Survey discussion on 28 May.|
-|Resolve AG WG comments|WCAG2ICT TF|16 May 2024|28 May 2024|Planned|Resolve any remaining comments on WCAG 2.2 SC|
-|Editorial cleanup|WCAG2ICT Editors|16 May 2024|28 May 2024|Planned|Update any sections with editorial changes and any missed AG WG contributors.|
-|CfC to publish 2nd public draft|AG WG|28 May 2024|31 May 2024|Planned|Hoping to publish by mid-June at latest.|
-|Publication process|WCAG2ICT Facilitator, W3C staff|4 June 2024|11 June 2024|Planned|1 week for publication process|
-|Publication review period|Public|11 June 2024|16 July 2024|Planned|30 business day review period|
-|Handle comments|WCAG2ICT TF|11 June 2024|1 Aug. 2024|Planned|1 month after all comments due|
-|Editorial cleanup|Editors, WCAG2ICT TF|18 July 2024|25 July 2024|Planned|1 week|
-|CfC to send draft to AG WG|WCAG2ICT TF|1 Aug. 2024|6 Aug. 2024|Planned|1 week, AG WG discussion on 6 Aug. 2024|
-|CfC to publish final Note|AG WG|6 Aug. 2024|9 Aug. 2024|Planned|Agreement to finalize note made and communicated to AG WG.|
-|Publication process, transition request|Facilitator, W3C staff|9 Aug. 2024|20 Aug. 2024|Planned|Verify a Tuesday is when transition finishes, 2 week process|
-|Publish final note|W3C Staff|20 Aug. 2024|20 Aug. 2024|Planned|If all goes according to plan, no blackout dates/delays.|
+|CfC to send draft to AG WG|WCAG2ICT TF|16 May 2024|16 May 2024|**Done**|TF approved sending draft to ask the AG WG to publish.|
+|AG WG review|AG WG|16 May 2024|25 June 2024|**Done**|Several edits were brought up by TF participants and a few by AG WG that took some time to address. AG WG review was extended to review the changes introduced in PR 378.|
+|Resolve AG WG comments|WCAG2ICT TF|16 May 2024|14 June 2024|**Done**|Resolved remaining comments on WCAG 2.2 SC and definitions.|
+|Editorial cleanup|WCAG2ICT Editors|16 May 2024|27 June 2024|**Done**|Updated any sections with editorial changes and any missed AG WG contributors.|
+|CfC to publish 2nd public draft|AG WG|28 June 2024|1 July 2024|**Done**|The AG WG agreed to publish.|
+|Publication process|WCAG2ICT Facilitator, W3C staff|28 May 2024|2 July 2024|Done|Planning and prep began before the CfC completed.|
+|Publication review period|Public|2 July 2024|6 August 2024|In progress|30 business day review period|
+|Handle comments|WCAG2ICT TF|2 July 2024|5 Sept. 2024|In progress|Hope to complete by 1 month after all comments are due.|
+|Editorial cleanup|Editors, WCAG2ICT TF|2 July 2024|5 Sept. 2024|In progress|Overlapping with the review and comment handling timeframe.|
+|CfC to send draft to AG WG|WCAG2ICT TF|5 Sept. 2024|12 Sept. 2024|Planned|1 week, AG WG discussion on 6 Aug. 2024|
+|AG WG review of changes made to draft|AG WG|12 Sept. 2024|17 Sept. 2024|Planned|4 days, as we don't anticipate a large number of substantive changes.|
+|CfC to publish final Note|AG WG|17 Sept. 2024|24 Sept. 2024|Planned|Agreement to finalize note made and communicated to AG WG.|
+|Publication process, transition request|Facilitator, W3C staff|24 Sept. 2024|8 Oct. 2024|Planned|Publication may be delayed due to TPAC.|
+|Publish final note|W3C Staff|8 Oct. 2024|8 Oct. 2024|Planned|If all goes according to plan, no blackout dates/delays.|
 
 
