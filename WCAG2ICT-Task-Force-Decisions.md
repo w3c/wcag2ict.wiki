@@ -2,6 +2,7 @@ WCAG2ICT Task Force decisions on this page are recorded as indicated in the [AG 
 
 ## 2024
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
+* 18 July: [Incorporate PR 442 as-is to remove “on”.](https://www.w3.org/2024/07/18-wcag2ict-minutes#r01)
 * 11 July: Regarding handling of the following open issues 
     * [Answer Issue 395 as proposed in the comment linked above.](https://www.w3.org/2024/07/11-wcag2ict-minutes#r01)
     * [Remove the note on "satisfies a success criterion" per issue 416.](https://www.w3.org/2024/07/11-wcag2ict-minutes#r02)
