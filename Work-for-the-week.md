@@ -1,4 +1,7 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
+## 25 July
+* Review the [list of issues](https://github.com/w3c/wcag2ict/issues?q=is%3Aissue+is%3Aopen+-label%3A%22Ready+for+TF+Review%22+-label%3A%22Project+task%22) and make sure you have an understanding of them so we can work developing possible content changes and/or responses.
+
 ## 18 July
 Task force participants are expected to take ownership of issues and usher them to resolution as follows:
 1. Look at the list of [unassigned open issues](https://github.com/w3c/wcag2ict/issues?q=is%3Aissue+is%3Aopen+no%3Aassignee) and choose at least one issue to work on.
