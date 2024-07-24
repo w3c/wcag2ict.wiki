@@ -1,4 +1,11 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
+
+## 24 July meeting
+* Announcements
+* Issues Mitch opened ([Issue 424](https://github.com/w3c/wcag2ict/issues/424), [Issue 427](https://github.com/w3c/wcag2ict/issues/427), [Issue 432](https://github.com/w3c/wcag2ict/issues/432), [Issue 436](https://github.com/w3c/wcag2ict/issues/436), [Issue 437](https://github.com/w3c/wcag2ict/issues/437))
+* Issues AG WG Opened ([Issue 383](https://github.com/w3c/wcag2ict/issues/383), [Issue 394](https://github.com/w3c/wcag2ict/issues/394))
+* Public comments ([Issue 437](https://github.com/w3c/wcag2ict/issues/437))
+
 ## 18 July meeting
 * Announcements
 * [Public comments](https://github.com/w3c/wcag2ict/labels/Public%20Comment)
