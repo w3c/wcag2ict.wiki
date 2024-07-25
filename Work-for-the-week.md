@@ -1,4 +1,11 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
+## 8 August
+* Due Tuesday 6 August: Complete the survey - (Group 1) Review changes due to comments on second public draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-comments-july/)
+
+## 1 August
+* Working session to address [open WCAG2ICT issues](https://github.com/w3c/wcag2ict/issues?q=is%3Aissue+is%3Aopen+-label%3A%22Ready+for+TF+Review%22+-label%3A%22Project+task%22+-label%3A%22Surveying%22)
+* Due Tuesday 6 August: Complete the survey - (Group 1) Review changes due to comments on second public draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-comments-july/)
+
 ## 25 July
 * Review the [list of issues](https://github.com/w3c/wcag2ict/issues?q=is%3Aissue+is%3Aopen+-label%3A%22Ready+for+TF+Review%22+-label%3A%22Project+task%22) and make sure you have an understanding of them so we can work developing possible content changes and/or responses.
 
