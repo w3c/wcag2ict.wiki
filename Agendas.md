@@ -8,7 +8,7 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 * Announcements
 * Work on [open issues](https://github.com/w3c/wcag2ict/issues?q=is%3Aissue+is%3Aopen+-label%3A%22Ready+for+TF+Review%22+-label%3A%22Project+task%22+-label%3A%22Surveying%22)
 
-## 24 July meeting
+## 25 July meeting
 * Announcements
 * Issues Mitch opened ([Issue 424](https://github.com/w3c/wcag2ict/issues/424), [Issue 427](https://github.com/w3c/wcag2ict/issues/427), [Issue 432](https://github.com/w3c/wcag2ict/issues/432), [Issue 436](https://github.com/w3c/wcag2ict/issues/436), [Issue 437](https://github.com/w3c/wcag2ict/issues/437))
 * Issues AG WG Opened ([Issue 383](https://github.com/w3c/wcag2ict/issues/383), [Issue 394](https://github.com/w3c/wcag2ict/issues/394))
