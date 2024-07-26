@@ -2,6 +2,7 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 
 ## 8 August meeting
 * Announcements
+* Mobile TF discussion on interpretation of success criteria applicable to "sets of software"
 * Survey results: [(Group 1) Review changes due to comments on second public draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-comments-july/results)
 
 ## 1 August meeting
