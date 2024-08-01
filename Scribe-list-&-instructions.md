@@ -11,10 +11,10 @@ Note:  Task Force facilitators and AG WG Chair (liaison) and those who made have
 * Chris Loiselle
 * Laura Miller
 * Loïc Martínez Normand
-* Phil Day
 * Fernanda Bonnin
 * Bruce Bailey
 * Olivia Hogan-Stark
+* Phil Day
 
 ## No scribe list
 
