@@ -2,6 +2,8 @@ WCAG2ICT Task Force decisions on this page are recorded as indicated in the [AG 
 
 ## 2024
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
+* 8 August: [Incorporate the changes to ‘platform software’ notes in 2.5.1, 2.5.2 and 2.5.7 using option 2, as-is.](https://www.w3.org/2024/08/08-wcag2ict-minutes#r01)
+* 8 August: [Incorporate the bullet for 3.2.6 Consistent Help into the SC problematic for closed functionality, as proposed.](https://www.w3.org/2024/08/08-wcag2ict-minutes#r02)
 * 18 July: [Incorporate PR 442 as-is to remove “on”.](https://www.w3.org/2024/07/18-wcag2ict-minutes#r01)
 * 11 July: Regarding handling of the following open issues 
     * [Answer Issue 395 as proposed in the comment linked above.](https://www.w3.org/2024/07/11-wcag2ict-minutes#r01)
