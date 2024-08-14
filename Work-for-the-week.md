@@ -1,4 +1,8 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
+
+## 15 August
+* Be ready for discussion of survey results: [(Group 1) Review changes due to comments on second public draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-comments-july/results) We reached resolutions for questions 3 and 5 last week, and will try to reach consensus on the rest this week.
+
 ## 8 August
 * Due Tuesday 6 August: Complete the survey - [(Group 1) Review changes due to comments on second public draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-comments-july/)
 * Be familiar with the WCAG2ICT guidance for the five criteria regarding "sets of documents" and "sets of software" (2.4.1 Bypass Blocks, 2.4.5 Multiple Ways, 3.2.3 Consistent Navigation, 3.2.4 Consistent Identification, and 3.2.6 Consistent Help). Jan Jap de Groot will be joining us for a discussion regarding mobile applications and these success criteria.
