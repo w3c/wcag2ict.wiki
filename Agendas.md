@@ -1,5 +1,6 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
-## 16 August meeting
+## 16 August (extra Friday) meeting
+Working session to develop proposals and issue answers to go into the comments.
 * [Open issues](https://github.com/w3c/wcag2ict/issues?q=is%3Aissue+is%3Aopen+-label%3A%22Project+task%22+-label%3A%22Surveying%22+-label%3A%22Ready+for+TF+Review%22+-label%3A%22Editorial%22) 
 
 ## 15 August meeting
