@@ -1,20 +1,23 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 
-## 15 August
+## 16 August (Extra Friday) meeting
+* We'll be working on proposals to resolve [open issues](https://github.com/w3c/wcag2ict/issues?q=is%3Aissue+is%3Aopen+-label%3A%22Project+task%22+-label%3A%22Surveying%22+-label%3A%22Ready+for+TF+Review%22+-label%3A%22Editorial%22) from the public review. If you assigned yourself an issue to work on and want a group discussion, let me know and I can prioritize that in the discussion.
+
+## 15 August meeting
 * Be ready for discussion of survey results: [(Group 1) Review changes due to comments on second public draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-comments-july/results) We reached resolutions for questions 3 and 5 last week, and will try to reach consensus on the rest this week.
 
-## 8 August
+## 8 August meeting
 * Due Tuesday 6 August: Complete the survey - [(Group 1) Review changes due to comments on second public draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-comments-july/)
 * Be familiar with the WCAG2ICT guidance for the five criteria regarding "sets of documents" and "sets of software" (2.4.1 Bypass Blocks, 2.4.5 Multiple Ways, 3.2.3 Consistent Navigation, 3.2.4 Consistent Identification, and 3.2.6 Consistent Help). Jan Jap de Groot will be joining us for a discussion regarding mobile applications and these success criteria.
 
-## 1 August
+## 1 August meeting
 * Working session to address [open WCAG2ICT issues](https://github.com/w3c/wcag2ict/issues?q=is%3Aissue+is%3Aopen+-label%3A%22Ready+for+TF+Review%22+-label%3A%22Project+task%22+-label%3A%22Surveying%22)
 * Due Tuesday 6 August: Complete the survey - [(Group 1) Review changes due to comments on second public draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-public-comments-july/)
 
-## 25 July
+## 25 July meeting
 * Review the [list of issues](https://github.com/w3c/wcag2ict/issues?q=is%3Aissue+is%3Aopen+-label%3A%22Ready+for+TF+Review%22+-label%3A%22Project+task%22) and make sure you have an understanding of them so we can work developing possible content changes and/or responses.
 
-## 18 July
+## 18 July meeting
 Task force participants are expected to take ownership of issues and usher them to resolution as follows:
 1. Look at the list of [unassigned open issues](https://github.com/w3c/wcag2ict/issues?q=is%3Aissue+is%3Aopen+no%3Aassignee) and choose at least one issue to work on.
 2. Assign yourself to the issue by opening the issue and under "Assignees" choose the link to "Assign yourself". This will prevent multiple people from working on the same issue.
@@ -22,7 +25,7 @@ Task force participants are expected to take ownership of issues and usher them 
 4. Create a draft answer for the issue in the [Issues Google doc](https://docs.google.com/document/d/1o6ruxbOKxAU6aWWz9Ac7P8DMi7lrIwXCy5DgvRzQZA4/edit).
 5. Add the label "Ready for TF Review" to the issue by opening the issue, clicking on "Labels" and then type "Ready" in the entry field until you see the appropriate tag and then select it. NOTE: Once you select the tag, click somewhere else in the issue first before going back to the issue list so the label is applied. 
 
-## 11 July
+## 11 July meeting
 Be prepared to self-assign issues and begin work to suggest edits or more substantive changes and to make PRs, as needed:
 * [Open issues](https://github.com/w3c/wcag2ict/issues) - especially the following
     * Issues we can likely make quick decisions on: [395](https://github.com/w3c/wcag2ict/issues/395), [416](https://github.com/w3c/wcag2ict/issues/416), [418](https://github.com/w3c/wcag2ict/issues/418), [423](https://github.com/w3c/wcag2ict/issues/423) 
