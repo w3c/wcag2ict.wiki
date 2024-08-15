@@ -2,6 +2,12 @@ WCAG2ICT Task Force decisions on this page are recorded as indicated in the [AG 
 
 ## 2024
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
+* 15 August: [Move the example out of the note in SC 2.5.2 as demonstrated by Option 2 in PR 454.](https://www.w3.org/2024/08/15-wcag2ict-minutes#r01)
+* 15 August: [Update the definition of “user style sheets,” with the modifications as shown in Option 3 in the google doc (copied above in the minutes).](https://www.w3.org/2024/08/15-wcag2ict-minutes#r02)
+* 15 August: [Update the Privacy Considerations using Proposal 2 and Proposal 3 as-is.](https://www.w3.org/2024/08/15-wcag2ict-minutes#r03)
+* 15 August: [Answer issue 446 as proposed in the Google doc, substituting the agreed text changes into the answer where noted.](https://www.w3.org/2024/08/15-wcag2ict-minutes#r04)
+* 15 August: [Issue 397: Make no changes to the note on "virtual keyboard" definition](https://www.w3.org/2024/08/15-wcag2ict-minutes#r05)
+* 15 August: [Answer the issue stating the "virtual keyboard" definition's Note will not be changed and that we tried several iterations to attempt to reword. Provide some examples of what we tried in the answer.](https://www.w3.org/2024/08/15-wcag2ict-minutes#r06)
 * 8 August: [Incorporate the changes to ‘platform software’ notes in 2.5.1, 2.5.2 and 2.5.7 using option 2, as-is.](https://www.w3.org/2024/08/08-wcag2ict-minutes#r01)
 * 8 August: [Incorporate the bullet for 3.2.6 Consistent Help into the SC problematic for closed functionality, as proposed.](https://www.w3.org/2024/08/08-wcag2ict-minutes#r02)
 * 18 July: [Incorporate PR 442 as-is to remove “on”.](https://www.w3.org/2024/07/18-wcag2ict-minutes#r01)
