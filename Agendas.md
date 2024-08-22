@@ -2,7 +2,7 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 ## 23 August (extra Friday) meeting
 Working session to address open issues.  We'll be developing proposals for changes to the WCAG2ICT draft (if needed) and issue answers to go into the issue comments. Once this sub-group is happy with proposals, they will go to the full TF in a survey.
 * [Open issues](https://github.com/w3c/wcag2ict/issues?q=is%3Aissue+is%3Aopen+-assignee%3A%22daniel-montalvo%22+-label%3A%22Project+task%22)
-* [Open pull requests](https://github.com/w3c/wcag2ict/pulls) 
+* [Open pull requests](https://github.com/w3c/wcag2ict/pulls) - specifically to provide Daniel with feedback on his proposed changes
 
 ## 22 August meeting
 * Announcements
