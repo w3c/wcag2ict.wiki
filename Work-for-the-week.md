@@ -1,4 +1,9 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
+## 23 August (Extra Friday) meeting
+* We'll be working on proposals to resolve [open issues](https://github.com/w3c/wcag2ict/issues?q=is%3Aissue+is%3Aopen+-assignee%3A%22daniel-montalvo%22+-label%3A%22Project+task%22) from the public review.
+
+## 22 August meeting
+* Complete the survey: [(Group 2) Review Content Changes and Issue Responses for Public Comments](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Group2-public-draft2)
 
 ## 16 August (Extra Friday) meeting
 * We'll be working on proposals to resolve [open issues](https://github.com/w3c/wcag2ict/issues?q=is%3Aissue+is%3Aopen+-label%3A%22Project+task%22+-label%3A%22Surveying%22+-label%3A%22Ready+for+TF+Review%22+-label%3A%22Editorial%22) from the public review. If you assigned yourself an issue to work on and want a group discussion, let me know and I can prioritize that in the discussion.
