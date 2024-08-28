@@ -1,11 +1,11 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
 ## 30 August (extra Friday) meeting **tentative**
 We will hold this meeting if we can get a quorum to finish all decisions regarding the survey (if we don't finish in the 29 Aug. meeting.)
-* Survey results [(Group 3) Review changes due to comments on second public draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Group3-public-comments/)
+* Survey results [(Group 3) Review changes due to comments on second public draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Group3-public-comments/results/)
 
 ## 29 August meeting
 * Announcements
-* Survey results [(Group 3) Review changes due to comments on second public draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Group3-public-comments/)
+* Survey results [(Group 3) Review changes due to comments on second public draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Group3-public-comments/results/)
 
 ## 23 August (extra Friday) meeting
 Working session to address open issues.  We'll be developing proposals for changes to the WCAG2ICT draft (if needed) and issue answers to go into the issue comments. Once this sub-group is happy with proposals, they will go to the full TF in a survey.
