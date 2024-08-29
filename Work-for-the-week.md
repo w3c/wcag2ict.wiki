@@ -1,6 +1,8 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
-## 30 August meeting 
-May not need this one...but will use it to make decisions on the results of the Group 3 survey, if needed.
+## 5 September meeting 
+* Due 4 Sept.: Complete the first 8 questions of the survey [(Group 3) Review Content Changes and Issue Responses for Public Comments](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Group3-public-comments/results)
+
+NOTE: We reordered the questions to put the ones we reached resolution on to the bottom of the survey.
 
 ## 29 August meeting
 * Complete the survey [(Group 3) Review Content Changes and Issue Responses for Public Comments](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Group3-public-comments/results)
