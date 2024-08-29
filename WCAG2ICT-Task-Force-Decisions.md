@@ -2,6 +2,15 @@ WCAG2ICT Task Force decisions on this page are recorded as indicated in the [AG 
 
 ## 2024
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
+* 29 August: [Incorporate the changes proposed in Option 2 into the definition of 'large scale', as proposed in survey questions 8 and 9.](https://www.w3.org/2024/08/29-wcag2ict-minutes.html#r01)
+* 29 August: [Remove "Underlying" from the definition of "keyboard interface" and SC 2.1.1 Note 1, as proposed.](https://www.w3.org/2024/08/29-wcag2ict-minutes.html#r02)
+* 29 August: [Incorporate the changes in Option 3 into Note 1 in the definition of 'keyboard interface', as-shown above.](https://www.w3.org/2024/08/29-wcag2ict-minutes.html#r03)
+* 29 August: [Incorporate Option 4 changes into SC 2.1.1, as posted in the minutes above, as-is.](https://www.w3.org/2024/08/29-wcag2ict-minutes.html#r04)
+* 29 August: [Answer Issue 465, as edited in the meeting and posted above in the minutes.](https://www.w3.org/2024/08/29-wcag2ict-minutes.html#r05)
+* 29 August: [Incorporate the changes in Option 5 into SC 3.3.8 Accessible Authentication, as-is (also posted above in the minutes).](https://www.w3.org/2024/08/29-wcag2ict-minutes.html#r06)
+* 29 August: [Incorporate Proposal 2 (new examples) as originally proposed in Option 2 into the definition of 'closed functionality'.](https://www.w3.org/2024/08/29-wcag2ict-minutes.html#r07)
+* 29 August: [Incorporate the new sentence regarding developers and change "should" to "could", but not include "POUR" phrasing, as shown above in the minutes to the Background and Guidance sections.](https://www.w3.org/2024/08/29-wcag2ict-minutes.html#r08)
+* 29 August: [Answer Issue 463 using Option 2, as-is. (and as also posted above in the minutes).](https://www.w3.org/2024/08/29-wcag2ict-minutes.html#r09)
 * 15 August: [Move the example out of the note in SC 2.5.2 as demonstrated by Option 2 in PR 454.](https://www.w3.org/2024/08/15-wcag2ict-minutes#r01)
 * 15 August: [Update the definition of “user style sheets,” with the modifications as shown in Option 3 in the google doc (copied above in the minutes).](https://www.w3.org/2024/08/15-wcag2ict-minutes#r02)
 * 15 August: [Update the Privacy Considerations using Proposal 2 and Proposal 3 as-is.](https://www.w3.org/2024/08/15-wcag2ict-minutes#r03)
