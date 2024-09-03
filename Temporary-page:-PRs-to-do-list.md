@@ -5,5 +5,5 @@
 - [ ] 29 August: [Answer Issue 465, as edited in the meeting and posted above in the minutes.](https://www.w3.org/2024/08/29-wcag2ict-minutes.html#r05)
 - [ ] 29 August: [Incorporate the changes in Option 5 into SC 3.3.8 Accessible Authentication, as-is (also posted above in the minutes).](https://www.w3.org/2024/08/29-wcag2ict-minutes.html#r06)
 - [ ] 29 August: [Incorporate Proposal 2 (new examples) as originally proposed in Option 2 into the definition of 'closed functionality'.](https://www.w3.org/2024/08/29-wcag2ict-minutes.html#r07)
-- [ ] 29 August: [Incorporate the new sentence regarding developers and change "should" to "could", but not include "POUR" phrasing, as shown above in the minutes to the Background and Guidance sections.](https://www.w3.org/2024/08/29-wcag2ict-minutes.html#r08)
+- [x] 29 August: [Incorporate the new sentence regarding developers and change "should" to "could", but not include "POUR" phrasing, as shown above in the minutes to the Background and Guidance sections.](https://www.w3.org/2024/08/29-wcag2ict-minutes.html#r08)
 - [ ] 29 August: [Answer Issue 463 using Option 2, as-is. (and as also posted above in the minutes).](https://www.w3.org/2024/08/29-wcag2ict-minutes.html#r09)
