@@ -7,5 +7,3 @@
 - [ ] 29 August: [Incorporate Proposal 2 (new examples) as originally proposed in Option 2 into the definition of 'closed functionality'.](https://www.w3.org/2024/08/29-wcag2ict-minutes.html#r07)
 - [ ] 29 August: [Incorporate the new sentence regarding developers and change "should" to "could", but not include "POUR" phrasing, as shown above in the minutes to the Background and Guidance sections.](https://www.w3.org/2024/08/29-wcag2ict-minutes.html#r08)
 - [ ] 29 August: [Answer Issue 463 using Option 2, as-is. (and as also posted above in the minutes).](https://www.w3.org/2024/08/29-wcag2ict-minutes.html#r09)
-- [ ] 22 August: [Merge in the changes to Note 1 of "virtual keyboard" - adjustments to the examples, as-is.](https://www.w3.org/2024/08/22-wcag2ict-minutes#r01)
-- [x] 22 August: [Incorporate the alternative edit version (above) of the proposed Note to SC 2.4.2 Page Titled, as-is.](https://www.w3.org/2024/08/22-wcag2ict-minutes#r02)
