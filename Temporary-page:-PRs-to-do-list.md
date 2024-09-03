@@ -9,4 +9,3 @@
 - [ ] 29 August: [Answer Issue 463 using Option 2, as-is. (and as also posted above in the minutes).](https://www.w3.org/2024/08/29-wcag2ict-minutes.html#r09)
 - [ ] 22 August: [Merge in the changes to Note 1 of "virtual keyboard" - adjustments to the examples, as-is.](https://www.w3.org/2024/08/22-wcag2ict-minutes#r01)
 - [ ] 22 August: [Incorporate the alternative edit version (above) of the proposed Note to SC 2.4.2 Page Titled, as-is.](https://www.w3.org/2024/08/22-wcag2ict-minutes#r02)
-- [ ] 22 August: [Answer Issue 437 as proposed above, making sure to substitute in the quoted note we added.](https://www.w3.org/2024/08/22-wcag2ict-minutes#r03)
