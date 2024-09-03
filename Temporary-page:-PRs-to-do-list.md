@@ -1,5 +1,5 @@
 - [ ] 29 August: [Incorporate the changes proposed in Option 2 into the definition of 'large scale', as proposed in survey questions 8 and 9.](https://www.w3.org/2024/08/29-wcag2ict-minutes.html#r01)
-- [ ] 29 August: [Remove "Underlying" from the definition of "keyboard interface" and SC 2.1.1 Note 1, as proposed.](https://www.w3.org/2024/08/29-wcag2ict-minutes.html#r02)
+- [x] 29 August: [Remove "Underlying" from the definition of "keyboard interface" and SC 2.1.1 Note 1, as proposed.](https://www.w3.org/2024/08/29-wcag2ict-minutes.html#r02)
 - [x] 29 August: [Incorporate the changes in Option 3 into Note 1 in the definition of 'keyboard interface', as-shown above.](https://www.w3.org/2024/08/29-wcag2ict-minutes.html#r03)
 - [x] 29 August: [Incorporate Option 4 changes into SC 2.1.1, as posted in the minutes above, as-is.](https://www.w3.org/2024/08/29-wcag2ict-minutes.html#r04)
 - [ ] 29 August: [Answer Issue 465, as edited in the meeting and posted above in the minutes.](https://www.w3.org/2024/08/29-wcag2ict-minutes.html#r05)
