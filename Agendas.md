@@ -3,6 +3,9 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 Please plan for an extra-long meeting (one hour longer)
 * Announcements
 * Survey results [(Group 3) Review changes due to comments on second public draft](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Group3-public-comments/results/)
+* Remaining issue answers (464 and 466)
+* Slight change to definition of 'large scale'
+* 4.1.1 Parsing - inclusion of WCAG 2.1 and 2.2 versions of the text
 * TF Resolution: Send editor's draft to AG WG for review and approval for publication as a final Group Note
 
 ## 29 August meeting
