@@ -2,6 +2,15 @@ WCAG2ICT Task Force decisions on this page are recorded as indicated in the [AG 
 
 ## 2024
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
+* 5 September: [Answer Issue 473 as proposed.](https://www.w3.org/2024/09/05-wcag2ict-minutes#r01)
+* 5 September: [Incorporate the content for 4.1.1 Parsing into the section SC Problematic for Closed Functionality using Option 4, as-is.](https://www.w3.org/2024/09/05-wcag2ict-minutes#r02)
+* 5 September: [Incorporate the changes to the text before the list as proposed and edited in Option 4 (text above) into the Guidance in this Document section.](https://www.w3.org/2024/09/05-wcag2ict-minutes#r03)
+* 5 September: [Update the document listing in Guidance in this document section using Option 3, as-is.](https://www.w3.org/2024/09/05-wcag2ict-minutes#r04)
+* 5 September: [Incorporate Option 2 changes for 1.4.10 Reflow into the SC Problematic for Close Functionality section.](https://www.w3.org/2024/09/05-wcag2ict-minutes#r05)
+* 5 September: [Incorporate the proposed changes in Option 2 into 1.4.10 Reflow general guidance as proposed in the Google doc.](https://www.w3.org/2024/09/05-wcag2ict-minutes#r06)
+* 5 September: [Answer Issue 394 using Option 2, edited to include the PR link.](https://www.w3.org/2024/09/05-wcag2ict-minutes#r07)
+* 5 September: [Answer Issue 464 as proposed.](https://www.w3.org/2024/09/05-wcag2ict-minutes#r08)
+* 5 September: [Answer Issue 466, as edited in the Google doc.](https://www.w3.org/2024/09/05-wcag2ict-minutes#r09)
 * 29 August: [Incorporate the changes proposed in Option 2 into the definition of 'large scale', as proposed in survey questions 8 and 9.](https://www.w3.org/2024/08/29-wcag2ict-minutes.html#r01)
 * 29 August: [Remove "Underlying" from the definition of "keyboard interface" and SC 2.1.1 Note 1, as proposed.](https://www.w3.org/2024/08/29-wcag2ict-minutes.html#r02)
 * 29 August: [Incorporate the changes in Option 3 into Note 1 in the definition of 'keyboard interface', as-shown above.](https://www.w3.org/2024/08/29-wcag2ict-minutes.html#r03)
