@@ -9,6 +9,7 @@ WCAG2ICT Task Force decisions on this page are recorded as indicated in the [AG 
 * 5 September: [Incorporate Option 2 changes for 1.4.10 Reflow into the SC Problematic for Close Functionality section.](https://www.w3.org/2024/09/05-wcag2ict-minutes#r05)
 * 5 September: [Incorporate the proposed changes in Option 2 into 1.4.10 Reflow general guidance as proposed in the Google doc.](https://www.w3.org/2024/09/05-wcag2ict-minutes#r06)
 * 5 September: [Answer Issue 394 using Option 2, edited to include the PR link.](https://www.w3.org/2024/09/05-wcag2ict-minutes#r07)
+* 5 September: [Answer Issue 383 using Option 4 as the answer, as posted above in the minutes](https://www.w3.org/2024/09/05-wcag2ict-minutes#t07). NOTE: The colon was missing after "RESOLUTION" so this decision didn't log in the minutes.
 * 5 September: [Answer Issue 464 as proposed.](https://www.w3.org/2024/09/05-wcag2ict-minutes#r08)
 * 5 September: [Answer Issue 466, as edited in the Google doc.](https://www.w3.org/2024/09/05-wcag2ict-minutes#r09)
 * 29 August: [Incorporate the changes proposed in Option 2 into the definition of 'large scale', as proposed in survey questions 8 and 9.](https://www.w3.org/2024/08/29-wcag2ict-minutes.html#r01)
