@@ -6,4 +6,4 @@
 - [x] 5 September: [Incorporate the proposed changes in Option 2 into 1.4.10 Reflow general guidance as proposed in the Google doc.](https://www.w3.org/2024/09/05-wcag2ict-minutes#r06)
 - [ ] 5 September: [Answer Issue 394 using Option 2, edited to include the PR link.](https://www.w3.org/2024/09/05-wcag2ict-minutes#r07)
 - [x] 5 September: [Answer Issue 464 as proposed.](https://www.w3.org/2024/09/05-wcag2ict-minutes#r08)
-- [ ] 5 September: [Answer Issue 466, as edited in the Google doc.](https://www.w3.org/2024/09/05-wcag2ict-minutes#r09)
+- [x] 5 September: [Answer Issue 466, as edited in the Google doc.](https://www.w3.org/2024/09/05-wcag2ict-minutes#r09)
