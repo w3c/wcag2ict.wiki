@@ -1,4 +1,10 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
+
+## 10 September
+
+No meeting 12 September.  From [email to list list](https://lists.w3.org/Archives/Public/public-wcag2ict-tf/2024Sep/0009.html):
+> As we charge toward getting WCAG2ICT published as a final note, there are two important things to do this week (even though we aren't meeting) -- **by Friday, 13 September**...
+
 ## 5 September meeting 
 * Adjust your calendar for the 5 Sept. meeting to be 2 hours (10 AM-12 Noon Eastern time) to ensure we get through the remaining survey questions.
 * Due 4 Sept.: Complete the first 8 questions of the survey [(Group 3) Review Content Changes and Issue Responses for Public Comments](https://www.w3.org/2002/09/wbs/55145/WCAG2ICT-Group3-public-comments)
