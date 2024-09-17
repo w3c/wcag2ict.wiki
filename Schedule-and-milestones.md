@@ -36,13 +36,14 @@ More detailed plan and schedule:
 |Editorial cleanup|WCAG2ICT Editors|16 May 2024|27 June 2024|**Done**|Updated any sections with editorial changes and any missed AG WG contributors.|
 |CfC to publish 2nd public draft|AG WG|28 June 2024|1 July 2024|**Done**|The AG WG agreed to publish.|
 |Publication process|WCAG2ICT Facilitator, W3C staff|28 May 2024|2 July 2024|**Done**|Planning and prep began before the CfC completed.|
-|Publication review period|Public|2 July 2024|6 August 2024|In progress|30 business day review period|
-|Handle comments|WCAG2ICT TF|2 July 2024|5 Sept. 2024|In progress|Hope to complete by 1 month after all comments are due.|
-|Editorial cleanup|Editors, WCAG2ICT TF|2 July 2024|5 Sept. 2024|In progress|Overlapping with the review and comment handling timeframe.|
-|CfC to send draft to AG WG|WCAG2ICT TF|5 Sept. 2024|12 Sept. 2024|Planned|1 week, AG WG discussion on 6 Aug. 2024|
-|AG WG review of changes made to draft|AG WG|12 Sept. 2024|17 Sept. 2024|Planned|4 days, as we don't anticipate a large number of substantive changes.|
-|CfC to publish final Note|AG WG|17 Sept. 2024|24 Sept. 2024|Planned|Agreement to finalize note made and communicated to AG WG.|
-|Publication process, transition request|Facilitator, W3C staff|24 Sept. 2024|8 Oct. 2024|Planned|Publication may be delayed due to TPAC.|
-|Publish final note|W3C Staff|8 Oct. 2024|8 Oct. 2024|Planned|If all goes according to plan, no blackout dates/delays.|
+|Publication review period|Public|2 July 2024|6 August 2024|**Done**|30 business day review period|
+|Handle public review comments|WCAG2ICT TF|2 July 2024|9 Sept. 2024|**Done**|Not many public comments received, several additional editorial issues were opened by TF participants and are addressed in the document.|
+|Handle horizontal review comments|WCAG2ICT TF|2 July 2024|17 Sept. 2024|**Done**|5 comments received, all resulted in document changes.|
+|Editorial cleanup|Editors, WCAG2ICT TF|2 July 2024|5 Sept. 2024|**Done**|Overlapping with the review and comment handling timeframe.|
+|CfC to send draft to AG WG|WCAG2ICT TF|10 Sept. 2024|13 Sept. 2024|**Done**|4 days|
+|AG WG review of changes made to draft|AG WG|10 Sept. 2024|17 Sept. 2024|**Done**|7 days, AGWG was given a list of issues and diff file to review.|
+|CfC to publish final Note|AG WG|17 Sept. 2024|27 Sept. 2024|In progress|Agreement to finalize note made and communicated to AG WG.|
+|Publication process, transition request|Facilitator, W3C staff|27 Sept. 2024|8 Oct. 2024|Planned|Publication may be delayed due to TPAC.|
+|Publish final note|W3C Staff|8 Oct. 2024|8 Oct. 2024|Planned|If all goes according to plan, blackout dates end after TPAC.|
 
 
