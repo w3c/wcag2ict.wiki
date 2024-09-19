@@ -3,6 +3,8 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 * Announcements
 * Next steps/work for the WCAG2ICT TF
 
+## 12 September **No meeting**
+
 ## 5 September meeting
 Please plan for an extra-long meeting (one hour longer)
 * Announcements
