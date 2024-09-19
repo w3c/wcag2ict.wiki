@@ -1,6 +1,9 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 
-## 10 September
+## 19 September
+No prep work needed.
+
+## 12 September
 
 No meeting 12 September.  From [email to list list](https://lists.w3.org/Archives/Public/public-wcag2ict-tf/2024Sep/0009.html):
 > As we charge toward getting WCAG2ICT published as a final note, there are two important things to do this week (even though we aren't meeting) -- **by Friday, 13 September**...
