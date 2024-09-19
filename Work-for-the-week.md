@@ -5,7 +5,7 @@ No prep work needed.
 
 ## 12 September
 
-No meeting 12 September.  From [email to list list](https://lists.w3.org/Archives/Public/public-wcag2ict-tf/2024Sep/0009.html):
+No meeting 12 September. However two CfCs are in the 10 September [email to  the WCAG2ICT list](https://lists.w3.org/Archives/Public/public-wcag2ict-tf/2024Sep/0009.html):
 > As we charge toward getting WCAG2ICT published as a final note, there are two important things to do this week (even though we aren't meeting) -- **by Friday, 13 September**...
 
 ## 5 September meeting 
