@@ -1,4 +1,11 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
+
+## 8 October
+
+Per [W3C WCAG2ICT Group Note Published](https://lists.w3.org/Archives/Public/public-wcag2ict-tf/2024Oct/0005.html) email to listserv, the Task Force is taking a little hiatus and will not meeting again until **7 November**.  The next tasks are:
+- Create a brief explainer emphasizing the purpose and proper use of WCAG2ICT
+- Add WCAG Level AAA SC guidance to the document
+
 ## 19 September meeting
 * Announcements
 * Next steps/work for the WCAG2ICT TF
