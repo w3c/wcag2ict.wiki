@@ -1,6 +1,13 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 
+## 7 November
+
+Per [W3C WCAG2ICT Group Note Published](https://lists.w3.org/Archives/Public/public-wcag2ict-tf/2024Oct/0005.html) email to listserv, the Task Force is taking a little hiatus.  The next tasks are:
+- Create a brief explainer emphasizing the purpose and proper use of WCAG2ICT
+- Add WCAG Level AAA SC guidance to the document
+
 ## 19 September
+
 No prep work needed.
 
 ## 12 September
