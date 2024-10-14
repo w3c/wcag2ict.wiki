@@ -34,7 +34,7 @@ WCAG2ICT Task Force decisions on this page are recorded as indicated in the [AG 
 * 15 August: [Answer issue 446 as proposed in the Google doc, substituting the agreed text changes into the answer where noted.](https://www.w3.org/2024/08/15-wcag2ict-minutes#r04)
 * 15 August: [Issue 397: Make no changes to the note on "virtual keyboard" definition](https://www.w3.org/2024/08/15-wcag2ict-minutes#r05)
 * 15 August: [Answer the issue stating the "virtual keyboard" definition's Note will not be changed and that we tried several iterations to attempt to reword. Provide some examples of what we tried in the answer.](https://www.w3.org/2024/08/15-wcag2ict-minutes#r06)
-* 8 August: [Incorporate the changes to ‘platform software’ notes in 2.5.1, 2.5.2 and 2.5.7 using option 2, as-is.](https://www.w3.org/2024/08/08-wcag2ict-minutes#r01)
+* 8 August: For issue 414: [Incorporate the changes to ‘platform software’ notes in 2.5.1, 2.5.2 and 2.5.7 using option 2, as-is.](https://www.w3.org/2024/08/08-wcag2ict-minutes#r01)
 * 8 August: [Incorporate the bullet for 3.2.6 Consistent Help into the SC problematic for closed functionality, as proposed.](https://www.w3.org/2024/08/08-wcag2ict-minutes#r02)
 * 18 July: [Incorporate PR 442 as-is to remove “on”.](https://www.w3.org/2024/07/18-wcag2ict-minutes#r01)
 * 11 July: Regarding handling of the following open issues 
