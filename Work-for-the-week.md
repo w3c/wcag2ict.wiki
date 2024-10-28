@@ -1,6 +1,7 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 
 ## 7 November
+- Add your thoughts to the [WCAG2ICT retrospective Google doc](https://docs.google.com/document/d/1aRklm7C24AdjC_DRfA8M6Nfglh8WFWwUAnFCrsPCE5o/edit?usp=sharing). We'll have a brief discussion to try to address difficulties and celebrate the positives.
 
 Per [W3C WCAG2ICT Group Note Published](https://lists.w3.org/Archives/Public/public-wcag2ict-tf/2024Oct/0005.html) email to listserv, the Task Force is taking a little hiatus.  The next tasks are:
 - Create a brief explainer emphasizing the purpose and proper use of WCAG2ICT
