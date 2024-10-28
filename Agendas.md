@@ -1,7 +1,7 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
 ## 7 November
 * Announcements
-* Retrospective
+* [Retrospective](https://docs.google.com/document/d/1aRklm7C24AdjC_DRfA8M6Nfglh8WFWwUAnFCrsPCE5o/edit?tab=t.0)
 * Phase 2 of WCAG2ICT update
     * Explainer for WCAG2ICT
     * Level AAA Success Criteria
