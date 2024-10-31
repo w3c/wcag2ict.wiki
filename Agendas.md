@@ -3,7 +3,8 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 * Announcements
 * [Retrospective](https://docs.google.com/document/d/1aRklm7C24AdjC_DRfA8M6Nfglh8WFWwUAnFCrsPCE5o/edit?tab=t.0)
 * Phase 2 of WCAG2ICT update
-    * Explainer for WCAG2ICT - [PR 942](https://github.com/w3c/wai-website/pull/942/files)
+    * Updating the WCAG2ICT work statement - [PR 942](https://github.com/w3c/wai-website/pull/942/files)
+    * [Explainer for WCAG2ICT](https://docs.google.com/document/d/1hyei09Viby1bCoZnDLYwY9VWpzRvteK9pqt4v9sWCJE/edit?usp=sharing) - Google doc
     * Level AAA Success Criteria
     * Project plan
 
