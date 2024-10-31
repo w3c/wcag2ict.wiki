@@ -21,12 +21,16 @@ Update Phase 1 included new Level A and AA success criteria and definitions, and
 |Group 3: 5 SC in editor's draft|WCAG2ICT TF|TBD start|TBD end|Planned|SCs: 2.2.4, 2.2.5, 2.2.6 (with definition of "user inactivity", 2.3.2, and 2.3.3 (with definition of "motion animation"|
 |Add WCAG 2.2 errata content|WCAG2ICT TF|TBD start|TBD end|Planned|See [Issue 580](https://github.com/w3c/wcag2ict/issues/580) for a list of changes to determine whether changes need incorporation.|
 |AG WG review|AG WG|TBD start|TBD end|Planned|Will open issues for AG review of SC guidance.|
+|TF CfC for wide review|WCAG2ICT TF start|TBD|TBD end|Planned|CfC to send to AG WG for approval to publish FPWD.|
+|CfC to publish FPWD|AG WG|TBD start|TBD end|Planned|CfC had one objection on applying color contrast requirements to non-web documents and software.|
 |Group 4: 5 SC in editor's draft|WCAG2ICT TF|TBD start|TBD end|Planned|SCs: 2.4.8, 2.4.9, 2.4.10 (with definition of "section"), 2.4.12, and 2.4.13 (with definition of "perimeter")|
 |AG WG review|AG WG|TBD start|TBD end|Planned|Will open issues for AG review of SC guidance.|
 |Group 5: 5 SC in editor's draft|WCAG2ICT TF|TBD start|TBD end|Planned|SCs: 2.5.5, 2.5.6, 3.1.3, 3.1.4, and 3.1.5 (with definition of "supplemental content"|
 |AG WG review|AG WG|TBD start|TBD end|Planned|Will open issues for AG review of SC guidance.|
 |Group 6: 5 SC in editor's draft|WCAG2ICT TF|TBD start|TBD end|Planned|SCs: 3.1.6, 3.2.5, 3.3.5 (with definition of "context-sensitive help", 3.3.6, and 3.3.9|
 |AG WG review|AG WG|TBD start|TBD end|Planned|Will open issues for AG review of SC guidance.|
+|TF CfC for wide review|WCAG2ICT TF|TBD start|TBD end|Planned|CfC to send to AG WG for approval to publish wide review draft.|
+|CfC to publish second draft|AG WG|TBD start|TBD end|Planned|AG WG to complete a 1-week long CfC to publish the second draft.|
 
 
 ## Update Phase 1 - Major milestones only
