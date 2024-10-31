@@ -1,6 +1,6 @@
 This page contains the schedule for the WCAG2ICT work, including major milestones and AG WG reviews.
 
-Update 1 included new Level A and AA success criteria and definitions, and the changed 4.1.1 Parsing success criterion. This version was published on 8 October 2024. Update 2 will add the 31 Level AAA success criteria and 8 definitions as well as establish an explainer for use of the document.
+Update Phase 1 included new Level A and AA success criteria and definitions, and the changed 4.1.1 Parsing success criterion. This version was published on 8 October 2024. Update Phase 2 will add the 31 Level AAA success criteria and 8 definitions as well as establish an explainer for use of the document.
 
 ## Update Phase 2 - Major milestones only ***plan under development***
 |Milestone|Date|Status|Description|
