@@ -2,31 +2,40 @@ This page contains the schedule for the WCAG2ICT work, including major milestone
 
 Update 1 included new Level A and AA success criteria and definitions, and the changed 4.1.1 Parsing success criterion. This version was published on 8 October 2024. Update 2 will add the 31 Level AAA success criteria and 8 definitions as well as establish an explainer for use of the document.
 
-## Update 2 - Major milestones only ***plan under development***
+## Update Phase 2 - Major milestones only ***plan under development***
 |Milestone|Date|Status|Description|
 |---------|----|------|-----------|
+|Explainer draft|TBD|Planned|Contains first draft of all sections|
 |FPWD|TBD|Planned|Contains WCAG 2.2 Level AAA and their associated definitions (TBD how many)|
+|Final Explainer|TBD|Planned|AG WG approved and published|
 |2nd public draft|TBD|Planned|Contains all WCAG 2.2 Level AAA criteria, and associated definitions, FPWD comment-driven updates.|
 |Updated WCAG2ICT Note|TBD|Planned|Addresses all issues raised in public reviews.|
 
-
-## Update 2 - More detailed plan and schedule
+## Update Phase 2 - More detailed plan and schedule
 |Milestone|Owner|Start date|End date|Status|Description|
 |---------|-----|----------|--------|------|-----------|
-|4 SC in editor's draft|WCAG2ICT TF|TBD start|TBD end|Planned|TBD SCs and definitions|
+|Group 1: 6 SC in editor's draft|WCAG2ICT TF|TBD start|TBD end|Planned|TBD SCs and definitions|
 |AG WG review|AG WG|TBD start|TBD end|Planned|Will open issues for AG review of SC guidance.|
-|4 SC in editor's draft|WCAG2ICT TF|TBD start|TBD end|Planned|TBD SCs and definitions|
+|Group 2: 5 SC in editor's draft|WCAG2ICT TF|TBD start|TBD end|Planned|TBD SCs and definitions|
+|AG WG review|AG WG|TBD start|TBD end|Planned|Will open issues for AG review of SC guidance.|
+|Group 3: 5 SC in editor's draft|WCAG2ICT TF|TBD start|TBD end|Planned|TBD SCs and definitions|
+|AG WG review|AG WG|TBD start|TBD end|Planned|Will open issues for AG review of SC guidance.|
+|Group 4: 5 SC in editor's draft|WCAG2ICT TF|TBD start|TBD end|Planned|TBD SCs and definitions|
+|AG WG review|AG WG|TBD start|TBD end|Planned|Will open issues for AG review of SC guidance.|
+|Group 5: 5 SC in editor's draft|WCAG2ICT TF|TBD start|TBD end|Planned|TBD SCs and definitions|
+|AG WG review|AG WG|TBD start|TBD end|Planned|Will open issues for AG review of SC guidance.|
+|Group 6: 5 SC in editor's draft|WCAG2ICT TF|TBD start|TBD end|Planned|TBD SCs and definitions|
 |AG WG review|AG WG|TBD start|TBD end|Planned|Will open issues for AG review of SC guidance.|
 
 
-## Update 1 - Major milestones only
+## Update Phase 1 - Major milestones only
 |Milestone|Date|Status|Description|
 |---------|----|------|-----------|
 |FPWD|15 August 2023|Planned|Contains all WCAG 2.1 Level AA criteria, definitions. May get delayed by other AG WG publications that take precedence - worst case is mid-Sept.|
 |2nd public draft|2 July 2024|Planned|Contains all WCAG 2.2 Level AA criteria, definitions, FPWD comment-driven updates.|
 |Updated WCAG2ICT Note|8 October 2024|Planned|Addresses all issues raised in public and horizontal reviews.|
 
-Update 1 - More detailed plan and schedule:
+Update Phase 1 - More detailed plan and schedule:
 
 |Milestone|Owner|Start date|End date|Status|Description|
 |---------|-----|----------|--------|------|-----------|
