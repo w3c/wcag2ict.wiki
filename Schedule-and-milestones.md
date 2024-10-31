@@ -14,17 +14,18 @@ Update Phase 1 included new Level A and AA success criteria and definitions, and
 ## Update Phase 2 - More detailed plan and schedule
 |Milestone|Owner|Start date|End date|Status|Description|
 |---------|-----|----------|--------|------|-----------|
-|Group 1: 6 SC in editor's draft|WCAG2ICT TF|TBD start|TBD end|Planned|TBD SCs and definitions|
+|Group 1: 6 SC in editor's draft|WCAG2ICT TF|TBD start|TBD end|Planned|SCs: 1.2.6, 1.2.7, 1.2.8, 1.2.9, 1.3.6 (with definition of "region"), and 1.4.6|
 |AG WG review|AG WG|TBD start|TBD end|Planned|Will open issues for AG review of SC guidance.|
-|Group 2: 5 SC in editor's draft|WCAG2ICT TF|TBD start|TBD end|Planned|TBD SCs and definitions|
+|Group 2: 5 SC in editor's draft|WCAG2ICT TF|TBD start|TBD end|Planned|SCs: 1.4.7, 1.4.8 (with definitions of "blocks of text" and "on a full-screen window"), 1.4.9, 2.1.3, and 2.2.3|
 |AG WG review|AG WG|TBD start|TBD end|Planned|Will open issues for AG review of SC guidance.|
-|Group 3: 5 SC in editor's draft|WCAG2ICT TF|TBD start|TBD end|Planned|TBD SCs and definitions|
+|Group 3: 5 SC in editor's draft|WCAG2ICT TF|TBD start|TBD end|Planned|SCs: 2.2.4, 2.2.5, 2.2.6 (with definition of "user inactivity", 2.3.2, and 2.3.3 (with definition of "motion animation"|
+|Add WCAG 2.2 errata content|WCAG2ICT TF|TBD start|TBD end|Planned|See [Issue 580](https://github.com/w3c/wcag2ict/issues/580) for a list of changes to determine whether changes need incorporation.|
 |AG WG review|AG WG|TBD start|TBD end|Planned|Will open issues for AG review of SC guidance.|
-|Group 4: 5 SC in editor's draft|WCAG2ICT TF|TBD start|TBD end|Planned|TBD SCs and definitions|
+|Group 4: 5 SC in editor's draft|WCAG2ICT TF|TBD start|TBD end|Planned|SCs: 2.4.8, 2.4.9, 2.4.10 (with definition of "section"), 2.4.12, and 2.4.13 (with definition of "perimeter")|
 |AG WG review|AG WG|TBD start|TBD end|Planned|Will open issues for AG review of SC guidance.|
-|Group 5: 5 SC in editor's draft|WCAG2ICT TF|TBD start|TBD end|Planned|TBD SCs and definitions|
+|Group 5: 5 SC in editor's draft|WCAG2ICT TF|TBD start|TBD end|Planned|SCs: 2.5.5, 2.5.6, 3.1.3, 3.1.4, and 3.1.5 (with definition of "supplemental content"|
 |AG WG review|AG WG|TBD start|TBD end|Planned|Will open issues for AG review of SC guidance.|
-|Group 6: 5 SC in editor's draft|WCAG2ICT TF|TBD start|TBD end|Planned|TBD SCs and definitions|
+|Group 6: 5 SC in editor's draft|WCAG2ICT TF|TBD start|TBD end|Planned|SCs: 3.1.6, 3.2.5, 3.3.5 (with definition of "context-sensitive help", 3.3.6, and 3.3.9|
 |AG WG review|AG WG|TBD start|TBD end|Planned|Will open issues for AG review of SC guidance.|
 
 
