@@ -16,7 +16,8 @@ Update Phase 1 included new Level A and AA success criteria and definitions, and
 |---------|-----|----------|--------|------|-----------|
 |Update WCAG2ICT work statement|WCAG2ICT TF|31 October|14 November|Started|Update existing work statement to reflect Phase 2. Initial draft is in [PR 942](https://github.com/w3c/wai-website/pull/942/files).|
 |AG WG review & approval of work statement|AG WG|15 November|19 November|Planned|AG WG to review and approve the updated work statement.|
-|First draft of WCAG2ICT explainer|WCAG2ICT TF|30 October|15 December|Started|Outline started, with TF to give input on the outline on 7 November.|
+|WCAG2ICT Explainer - First draft|WCAG2ICT TF|30 October|15 December|Started|Outline started, with TF to give input on the outline on 7 November.|
+|WCAG2ICT Explainer - AG WG review|AG WG|TBD start|TBD end|Planned|Will open an issue for AG review of the explainer.|
 |Group 1: 6 SC in editor's draft|WCAG2ICT TF|TBD start|TBD end|Planned|SCs: 1.2.6, 1.2.7, 1.2.8, 1.2.9, 1.3.6 (with definition of "region"), and 1.4.6|
 |AG WG review|AG WG|TBD start|TBD end|Planned|Will open issues for AG review of SC guidance.|
 |Group 2: 5 SC in editor's draft|WCAG2ICT TF|TBD start|TBD end|Planned|SCs: 1.4.7, 1.4.8 (with definitions of "blocks of text" and "on a full-screen window"), 1.4.9, 2.1.3, and 2.2.3|
