@@ -7,7 +7,7 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 - Add your thoughts to the [WCAG2ICT retrospective Google doc](https://docs.google.com/document/d/1aRklm7C24AdjC_DRfA8M6Nfglh8WFWwUAnFCrsPCE5o/edit?usp=sharing). We'll have a brief discussion to try to address difficulties and celebrate the positives.
 - Review proposed updates to the [WCAG2ICT Work Statement](https://github.com/maryjom/wai-website/blob/patch-1/pages/about/groups/task-forces/wcag2ict/work-statement.md) with the detailed changes in [PR 942](https://github.com/w3c/wai-website/pull/942/files).
 - Review the Google doc outline for the [Explainer for WCAG2ICT](https://docs.google.com/document/d/1hyei09Viby1bCoZnDLYwY9VWpzRvteK9pqt4v9sWCJE/edit?usp=sharing). Be ready to discuss whether this is sufficient, or needs additional information added.
-- Begin looking at the [WCAG2ICT project](https://github.com/orgs/w3c/projects/13) and gather any questions you have for discussion on our Phase 2 of work.
+- Begin looking at the [WCAG2ICT project](https://github.com/orgs/w3c/projects/13) and gather any questions you have for discussion on our Phase 2 of work. There is also an updated [estimated timeline schedule](https://github.com/w3c/wcag2ict/wiki/Schedule-and-milestones) in the wiki.
 
 ## Month of October
 Per [W3C WCAG2ICT Group Note Published](https://lists.w3.org/Archives/Public/public-wcag2ict-tf/2024Oct/0005.html) email to listserv, the Task Force is taking a little hiatus.  The next tasks are:
