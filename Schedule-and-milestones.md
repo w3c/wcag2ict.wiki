@@ -6,7 +6,7 @@ Update Phase 1 included new Level A and AA success criteria and definitions, and
 |Milestone|Date|Status|Description|
 |---------|----|------|-----------|
 |Explainer draft|TBD|Planned|Contains first draft of all sections|
-|FPWD|TBD|Planned|Contains WCAG 2.2 Level AAA and their associated definitions (TBD how many)|
+|FPWD|26 June 2025|Planned|Contains WCAG 2.2 Level AAA and their associated definitions (TBD how many)|
 |Final Explainer|TBD|Planned|AG WG approved and published|
 |2nd public draft|TBD|Planned|Contains all WCAG 2.2 Level AAA criteria, and associated definitions, FPWD comment-driven updates.|
 |Updated WCAG2ICT Note|TBD|Planned|Addresses all issues raised in public reviews.|
@@ -16,17 +16,20 @@ Update Phase 1 included new Level A and AA success criteria and definitions, and
 |---------|-----|----------|--------|------|-----------|
 |Update WCAG2ICT work statement|WCAG2ICT TF|31 October|14 November|Started|Update existing work statement to reflect Phase 2. Initial draft is in [PR 942](https://github.com/w3c/wai-website/pull/942/files).|
 |AG WG review & approval of work statement|AG WG|15 November|19 November|Planned|AG WG to review and approve the updated work statement.|
-|WCAG2ICT Explainer - First draft|WCAG2ICT TF|30 October|15 December|Started|Outline started, with TF to give input on the outline on 7 November.|
-|WCAG2ICT Explainer - AG WG review|AG WG|TBD start|TBD end|Planned|Will open an issue for AG review of the explainer.|
-|Group 1: 6 SC in editor's draft|WCAG2ICT TF|TBD start|TBD end|Planned|SCs: 1.2.6, 1.2.7, 1.2.8, 1.2.9, 1.3.6 (with definition of "region"), and 1.4.6|
-|AG WG review|AG WG|TBD start|TBD end|Planned|Will open issues for AG review of SC guidance.|
-|Group 2: 5 SC in editor's draft|WCAG2ICT TF|TBD start|TBD end|Planned|SCs: 1.4.7, 1.4.8 (with definitions of "blocks of text" and "on a full-screen window"), 1.4.9, 2.1.3, and 2.2.3|
-|AG WG review|AG WG|TBD start|TBD end|Planned|Will open issues for AG review of SC guidance.|
-|Group 3: 5 SC in editor's draft|WCAG2ICT TF|TBD start|TBD end|Planned|SCs: 2.2.4, 2.2.5, 2.2.6 (with definition of "user inactivity", 2.3.2, and 2.3.3 (with definition of "motion animation"|
-|Add WCAG 2.2 errata content|WCAG2ICT TF|TBD start|TBD end|Planned|See [Issue 580](https://github.com/w3c/wcag2ict/issues/580) for a list of changes to determine whether changes need incorporation.|
-|AG WG review|AG WG|TBD start|TBD end|Planned|Will open issues for AG review of SC guidance.|
-|TF CfC for wide review|WCAG2ICT TF start|TBD|TBD end|Planned|CfC to send to AG WG for approval to publish FPWD.|
-|CfC to publish FPWD|AG WG|TBD start|TBD end|Planned|CfC had one objection on applying color contrast requirements to non-web documents and software.|
+|WCAG2ICT Explainer - First draft|WCAG2ICT TF|30 Oct. 2024|6 Feb. 2025|Started|Outline started, with TF to give input on the outline on 7 November.|
+|WCAG2ICT Explainer - AG WG review|AG WG|6 Feb. 2025|11 Feb. 2025|Planned|Plan to open an issue for AG review of the explainer once the draft is ready.|
+|Group 1: 6 SC in editor's draft|WCAG2ICT TF|14 Nov. 2024|6 Feb. 2025|Planned|SCs: 1.2.6, 1.2.7, 1.2.8, 1.2.9, 1.3.6 (with definition of "region"), and 1.4.6|
+|AG WG review|AG WG|6 Feb. 2025|18 Feb. 2025|Planned|Plan to open issues for AG review of guidance for each SC.|
+|Group 2: 5 SC in editor's draft|WCAG2ICT TF|6 Feb. 2025|10 Apr. 2025|Planned|SCs: 1.4.7, 1.4.8 (with definitions of "blocks of text" and "on a full-screen window"), 1.4.9, 2.1.3, and 2.2.3|
+|AG WG review|AG WG|10 Apr. 2025|22 Apr. 2025|Planned|Plan to open issues for AG review of SC guidance.|
+|Group 3: 5 SC in editor's draft|WCAG2ICT TF|10 Apr. 2025|5 June 2025|Planned|SCs: 2.2.4, 2.2.5, 2.2.6 (with definition of "user inactivity", 2.3.2, and 2.3.3 (with definition of "motion animation"|
+|Add WCAG 2.2 errata content|WCAG2ICT TF|10 Apr. 2025|5 June 2025|Planned|See [Issue 580](https://github.com/w3c/wcag2ict/issues/580) for a list of changes to determine whether changes need incorporation.|
+|AG WG review|AG WG|5 June 2025|17 June 2025|Planned|Plan to open issues for AG review of SC guidance.|
+|TF CfC for wide review|WCAG2ICT TF start|12 June|12 June|Planned|CfC to send to AG WG for approval to publish FPWD.|
+|CfC to publish FPWD|AG WG|17 June|24 June|Planned|Allowing 5 working days for the CfC.|
+|FPWD publication process|Facilitator, W3C staff|24 June 2025|1 July 2024|Planned|Develop communication with Shawn to accompany publication.|
+|FPWD review|Public|1 July 2025|1 August 2025|Planned|30 day review period.|
+|Handle FPWD comments|WCAG2ICT TF|1 July 2025|1 Sept. 2025|Planned|All FPWD comments must be addressed prior to 2nd publication.|
 |Group 4: 5 SC in editor's draft|WCAG2ICT TF|TBD start|TBD end|Planned|SCs: 2.4.8, 2.4.9, 2.4.10 (with definition of "section"), 2.4.12, and 2.4.13 (with definition of "perimeter")|
 |AG WG review|AG WG|TBD start|TBD end|Planned|Will open issues for AG review of SC guidance.|
 |Group 5: 5 SC in editor's draft|WCAG2ICT TF|TBD start|TBD end|Planned|SCs: 2.5.5, 2.5.6, 3.1.3, 3.1.4, and 3.1.5 (with definition of "supplemental content"|
@@ -35,6 +38,17 @@ Update Phase 1 included new Level A and AA success criteria and definitions, and
 |AG WG review|AG WG|TBD start|TBD end|Planned|Will open issues for AG review of SC guidance.|
 |TF CfC for wide review|WCAG2ICT TF|TBD start|TBD end|Planned|CfC to send to AG WG for approval to publish wide review draft.|
 |CfC to publish second draft|AG WG|TBD start|TBD end|Planned|AG WG to complete a 1-week long CfC to publish the second draft.|
+|Second draft publication process|Facilitator, W3C staff|TBD|TBD|Planned|Develop communication with Shawn to accompany publication.|
+|Second draft review|Public|TBD|TBD|Planned|30 day review period.|
+|Horizontal review|WCAG2ICT TF|2 July 2024|17 Sept. 2024|Planned|Open issues with the 5 review groups to begin 30 day review period.| 
+|Handle second draft public comments|WCAG2ICT TF|TBD|TBD|Planned|All FPWD comments must be addressed prior to 2nd publication.|
+|Handle horizontal review comments|WCAG2ICT TF|TBD|17 Sept. 2024|Planned|Open issues with the 5 review groups and track any comments made.|
+|Editorial cleanup|Editors, WCAG2ICT TF|2 July 2024|5 Sept. 2024|Planned|Overlapping with the review and comment handling timeframe.|
+|CfC to send draft to AG WG|WCAG2ICT TF|10 Sept. 2024|13 Sept. 2024|Planned|4 days|
+|AG WG review of changes made to draft|AG WG|10 Sept. 2024|17 Sept. 2024|Planned|7 days, AGWG was given a list of issues and diff file to review.|
+|CfC to publish final Note|AG WG|17 Sept. 2024|27 Sept. 2024|In progress|Agreement to finalize note made and communicated to AG WG.|
+|Publication process, transition request|Facilitator, W3C staff|27 Sept. 2024|8 Oct. 2024|Planned|Publication may be delayed due to TPAC.|
+|Publish final note|W3C Staff|8 Oct. 2024|8 Oct. 2024|Planned|If all goes according to plan, blackout dates end after TPAC.|
 
 
 ## Update Phase 1 - Major milestones only
