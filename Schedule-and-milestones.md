@@ -44,7 +44,7 @@ Update Phase 1 included new Level A and AA success criteria and definitions, and
 |Handle second draft public comments|WCAG2ICT TF|3 Mar. 2026|7 May 2026|Planned|All 2nd draft comments must be addressed prior to final publication.|
 |Handle horizontal review comments|WCAG2ICT TF|3 Mar. 2026|7 May 2026|Planned|Handle issues found in horizontal review - must be done before final publication.|
 |Editorial cleanup|Editors, WCAG2ICT TF|30 Apr. 2026|14 May 2026|Planned|Overlapping with the review and comment handling timeframe.|
-|CfC to send draft to AG WG|WCAG2ICT TF|14 May 2026|14 May 2026|Planned|4 days|
+|CfC to send draft to AG WG|WCAG2ICT TF|14 May 2026|14 May 2026|Planned|Group reviews during editorial cleanup, CfC in meeting.|
 |AG WG review of changes made to draft|AG WG|14 May 2026|26 May 2026|Planned|7 days, AGWG was given a list of issues and diff file to review.|
 |CfC to publish final Note|AG WG|26 May 2026|2 June 2026|In progress|Agreement to finalize note made by AG WG.|
 |Publication process, transition request|Facilitator, W3C staff|2 June 2026|9 June 2026|Planned|Prepare for final publication and draft communications.|
