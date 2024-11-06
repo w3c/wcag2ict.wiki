@@ -5,11 +5,11 @@ Update Phase 1 included new Level A and AA success criteria and definitions, and
 ## Update Phase 2 - Major milestones only ***plan under development***
 |Milestone|Date|Status|Description|
 |---------|----|------|-----------|
-|Explainer draft|TBD|Planned|Contains first draft of all sections|
-|FPWD|26 June 2025|Planned|Contains WCAG 2.2 Level AAA and their associated definitions (TBD how many)|
-|Final Explainer|TBD|Planned|AG WG approved and published|
-|2nd public draft|TBD|Planned|Contains all WCAG 2.2 Level AAA criteria, and associated definitions, FPWD comment-driven updates.|
-|Updated WCAG2ICT Note|TBD|Planned|Addresses all issues raised in public reviews.|
+|Explainer draft|6 Feb. 2025|Planned|Contains first draft of all sections.|
+|FPWD|24 June 2025|Planned|Contains 16 Level AAA SCs and their associated definitions (TBD how many), and any changes to introductory content needed. Publish with the explainer.|
+|2nd public draft|3 March 2026|Planned|Contains all WCAG 2.2 Level AAA criteria, and associated definitions, FPWD comment-driven updates.|
+|Final Explainer|3 March 2026|Planned|AG WG approved and published. Plan to make this coincide with 2nd public draft of WCAG2ICT.|
+|Updated WCAG2ICT Note|9 June 2026|Planned|Addresses all issues raised in public reviews.|
 
 ## Update Phase 2 - More detailed plan and schedule
 |Milestone|Owner|Start date|End date|Status|Description|
