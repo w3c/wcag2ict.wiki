@@ -2,6 +2,7 @@ WCAG2ICT Task Force decisions on this page are recorded as indicated in the [AG 
 
 ## 2024
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
+* [The proposed WCAG2ICT Explainer outline is ready to send to the AG WG for review, as-is.](https://www.w3.org/2024/11/14-wcag2ict-minutes.html#747c)
 * 17 September: [CfC on update to Security Considerations with WAI updated draft content](https://lists.w3.org/Archives/Public/public-wcag2ict-tf/2024Sep/0023.html)
 * 13 September: [CfC on content for Security Considerations and taking WCAG2ICT draft Note to AG for review and final publication](https://lists.w3.org/Archives/Public/public-wcag2ict-tf/2024Sep/0009.html)
 * 5 September: [Answer Issue 473 as proposed.](https://www.w3.org/2024/09/05-wcag2ict-minutes#r01)
