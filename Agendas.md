@@ -1,4 +1,10 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
+## 21 November
+* Announcements
+* Work statement update
+    * Results of joint AG WG and WCAG2ICT TF leadership meeting
+    * Working session: Update the work statement PR
+
 ## 14 November
 * Announcements
 * Phase 2 of WCAG2ICT update
