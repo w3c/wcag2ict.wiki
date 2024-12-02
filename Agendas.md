@@ -2,7 +2,7 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 
 ## 5 December
 * Announcements
-* Work statement update (https://github.com/w3c/wai-website/pull/942/files)
+* Work statement update (https://github.com/w3c/wai-website/pull/942/files) and the related WAI Deploy Preview (https://deploy-preview-942--wai-website.netlify.app/about/groups/task-forces/wcag2ict/work-statement/)
 * Fix anchor for SC 1.3.3 #603 (https://github.com/w3c/wcag2ict/pull/603)
 * Explainer work (https://docs.google.com/document/d/1hyei09Viby1bCoZnDLYwY9VWpzRvteK9pqt4v9sWCJE/edit?tab=t.0#heading=h.wlcptmhola14)
 
