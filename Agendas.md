@@ -1,4 +1,14 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
+
+## 5 December
+* Announcements
+* Work statement update (https://github.com/w3c/wai-website/pull/942/files)
+* Fix anchor for SC 1.3.3 #603 (https://github.com/w3c/wcag2ict/pull/603)
+* Explainer work (https://docs.google.com/document/d/1hyei09Viby1bCoZnDLYwY9VWpzRvteK9pqt4v9sWCJE/edit?tab=t.0#heading=h.wlcptmhola14)
+
+## 28 November
+* Thanksgiving Holiday, no meeting
+
 ## 21 November
 * Announcements
 * Work statement update
