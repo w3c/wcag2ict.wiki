@@ -1,5 +1,10 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 
+## 5 December
+- Be familiar with the proposed updates to the [WCAG2ICT Work Statement](https://github.com/maryjom/wai-website/blob/patch-1/pages/about/groups/task-forces/wcag2ict/work-statement.md) and existing [PR 942](https://github.com/w3c/wai-website/pull/942/files). The related WAI Deploy Preview (https://deploy-preview-942--wai-website.netlify.app/about/groups/task-forces/wcag2ict/work-statement/) is available as well. We'll be discussing and adjusting the PR live in the meeting.
+
+- Please also review the Explainer work in the Google Document (https://docs.google.com/document/d/1hyei09Viby1bCoZnDLYwY9VWpzRvteK9pqt4v9sWCJE/edit?tab=t.0#heading=h.wlcptmhola14)
+
 ## 21 November
 - Be familiar with the proposed updates to the [WCAG2ICT Work Statement](https://github.com/maryjom/wai-website/blob/patch-1/pages/about/groups/task-forces/wcag2ict/work-statement.md) and existing [PR 942](https://github.com/w3c/wai-website/pull/942/files). We'll be discussing and adjusting the PR live in the meeting based on what was learned in the joint AG WG and WCAG2ICT leadership meeting.
 
