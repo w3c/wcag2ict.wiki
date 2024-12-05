@@ -1,5 +1,13 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 
+## 12 December
+
+- We will be holding our regularly scheduled meeting. Please plan to attend.
+- Continue to review Explainer and whether or not we can fold in to the actual WCAG2ICT note to clarify rather than having a note (Explainer) on a note (Applying WCAG2ICT). 
+- Review https://tag.w3.org/explainers/ to gain further insight to how to write a "good" explainer.
+- Review https://www.w3.org/WAI/perspective-videos/controls/ and https://www.w3.org/WAI/people-use-web/user-stories/story-three/ to gain insight on how we could write notes that clarify impacts to end users.
+-Review Gregg's work on AAA (Need Link) and how we can incorporate in to WCAG2ICT note moving forward. Define people who are going to be in that group to move that part of charter forward.
+
 ## 5 December
 - Be familiar with the proposed updates to the [WCAG2ICT Work Statement](https://github.com/maryjom/wai-website/blob/patch-1/pages/about/groups/task-forces/wcag2ict/work-statement.md) and existing [PR 942](https://github.com/w3c/wai-website/pull/942/files). The related WAI Deploy Preview (https://deploy-preview-942--wai-website.netlify.app/about/groups/task-forces/wcag2ict/work-statement/) is available as well. We'll be discussing and adjusting the PR live in the meeting.
 
