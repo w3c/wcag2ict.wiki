@@ -1,5 +1,10 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
 
+## 12 December
+* Announcements
+* WCAG2ICT Explainer and previous TF decisions on that topic
+* Proposals for changes to the TF work statement
+
 ## 5 December
 * Announcements
 * Work statement update (https://github.com/w3c/wai-website/pull/942/files) and the related WAI Deploy Preview (https://deploy-preview-942--wai-website.netlify.app/about/groups/task-forces/wcag2ict/work-statement/)
