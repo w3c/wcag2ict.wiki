@@ -34,7 +34,6 @@ Comments on our public drafts can be submitted either to our GitHub repository b
 
 ### Templates for Success Criterion
 
-* [Instructional video on using templates](https://ibm.webex.com/ibm/ldr.php?RCID=8c1aeea69e7e4423cde07d6761bfe07c) and use password WpVibHu6
 * [Open an issue](https://github.com/w3c/wcag2ict/issues/new?assignees=&labels=&template=template-for-success-criterion.md&title=Success%20Criterion%20@@%20x.x.x%20@@%20:%20@@%20Short%20name%20@@%20(Level%20@@%20x%20@@)) that incorporates the SC template
     - [Example using Issue template](https://github.com/w3c/wcag2ict/issues/58)
 * [Wiki page template](https://github.com/w3c/wcag2ict/wiki/Template-for-Success-Criterion-using-wiki-markdown)
