@@ -5,9 +5,11 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 - Review Explainer and the meeting discussion on [14 Nov.](https://www.w3.org/2024/11/14-wcag2ict-minutes.html#429d) where we made a resolution on the explainer. Read some other examples of explainers that may cause adjustments to the outline and be ready to make suggestions:
     - Browse the [W3C Explainers guidance](https://tag.w3.org/explainers/) to gain insight into "good" explainer content.
     - Browse the [perspective videos explainer](https://www.w3.org/WAI/perspective-videos/controls/) and [WAI how people use the web user story](https://www.w3.org/WAI/people-use-web/user-stories/story-three/) to see whether we need an explainer section on impacts to end users, a section describing use cases for WCAG2ICT, or something similar.
+
 **Priority of Level AAA**
 - Review the meeting discussion on [21 Nov. regarding Level AAA](https://www.w3.org/2024/11/21-wcag2ict-minutes.html#b298) where we made a resolution to make Level AAA a lower priority.
     - Gregg previously did some an [analysis of AAA criteria](https://ibm.box.com/v/WCAG2ICT-Gregg-Level AAA-SC). Does this change your view on the previous decision to have Level AAA criteria at a lower priority? 
+
 **WCAG2ICT Work Statement Update**
 - Understand where we currently are with the WCAG2ICT work statement [PR 942](https://github.com/w3c/wai-website/pull/942/files) (or to read the built version of the [work statement](https://deploy-preview-942--wai-website.netlify.app/about/groups/task-forces/wcag2ict/work-statement/) or a more friendly [diff version](https://services.w3.org/htmldiff?doc1=https%3A%2F%2Fwww.w3.org%2FWAI%2Fabout%2Fgroups%2Ftask-forces%2Fwcag2ict%2Fwork-statement%2F&doc2=https%3A%2F%2Fdeploy-preview-942--wai-website.netlify.app%2Fabout%2Fgroups%2Ftask-forces%2Fwcag2ict%2Fwork-statement%2F) between the two work statements.)
     - The resolutions made in the 21 November meeting have been incorporated.
