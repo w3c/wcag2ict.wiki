@@ -1,12 +1,14 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 
 ## 12 December
-
-- We will be holding our regularly scheduled meeting. Please plan to attend.
-- Continue to review Explainer and whether or not we can fold in to the actual WCAG2ICT note to clarify rather than having a note (Explainer) on a note (Applying WCAG2ICT). 
-- Review https://tag.w3.org/explainers/ to gain further insight to how to write a "good" explainer.
-- Review https://www.w3.org/WAI/perspective-videos/controls/ and https://www.w3.org/WAI/people-use-web/user-stories/story-three/ to gain insight on how we could write notes that clarify impacts to end users.
-- Review Gregg's work on AAA , [Gregg Vanderheiden's analysis of AAA criteria](https://ibm.box.com/v/WCAG2ICT-Gregg-LevelAAA-SC) and how we can incorporate in to WCAG2ICT note moving forward. Define people who are going to be in that group to move that part of charter forward.
+- Review Explainer and the meeting discussion on [14 Nov.](https://www.w3.org/2024/11/14-wcag2ict-minutes.html#429d) where we made a resolution on the explainer. Read some other examples of explainers that may cause adjustments to the outline and be ready to make suggestions:
+    - Review https://tag.w3.org/explainers/ to gain further insight on "good" explainer content.
+    - Review https://www.w3.org/WAI/perspective-videos/controls/ and https://www.w3.org/WAI/people-use-web/user-stories/story-three/ to gain insight on whether we need an explainer section on impacts to end users or a section describing use cases for WCAG2ICT or other ideas.
+- Review the meeting discussion on [21 Nov. regarding Level AAA](https://www.w3.org/2024/11/21-wcag2ict-minutes.html#b298) where we made a resolution to make Level AAA a lower priority.
+    - Gregg previously did some an [analysis of AAA criteria](https://ibm.box.com/v/WCAG2ICT-Gregg-Level AAA-SC). Does this change your view on the previous decision to have Level AAA criteria at a lower priority? 
+- Understand where we currently are with the WCAG2ICT work statement [PR 942](https://github.com/w3c/wai-website/pull/942/files) (or to read the built version of the [work statement](https://deploy-preview-942--wai-website.netlify.app/about/groups/task-forces/wcag2ict/work-statement/))
+    - The resolutions made in the 21 November meeting have been incorporated.
+    - Consider what further changes might be needed by noting them as comments to the PR.
 
 ## 5 December
 - Be familiar with the proposed updates to the [WCAG2ICT Work Statement](https://github.com/maryjom/wai-website/blob/patch-1/pages/about/groups/task-forces/wcag2ict/work-statement.md) and existing [PR 942](https://github.com/w3c/wai-website/pull/942/files). The related WAI Deploy Preview (https://deploy-preview-942--wai-website.netlify.app/about/groups/task-forces/wcag2ict/work-statement/) is available as well. We'll be discussing and adjusting the PR live in the meeting.
