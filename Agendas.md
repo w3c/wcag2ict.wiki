@@ -2,8 +2,9 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 
 ## 12 December
 * Announcements
-* WCAG2ICT Explainer and previous TF decisions on that topic
-* Proposals for changes to the TF work statement
+* WCAG2ICT Explainer
+* Priority of Level AAA
+* WCAG2ICT Work Statement Update
 
 ## 5 December
 * Announcements
