@@ -1,5 +1,9 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 
+## 9 January
+- WCAG2ICT Work Statement: Review latest proposed updates to PR 942 (link coming soon). Goal this week is to agree upon these updates so we can take forward to the AG WG for review
+- WCAG2ICT Explainer: Determine if you have any proposed changes to the [Explainer outline]() based on conversations we had in December (reference the prior meeting minutes for details).
+
 ## 12 December
 **Explainer**
 - Review Explainer and the meeting discussion on [14 Nov.](https://www.w3.org/2024/11/14-wcag2ict-minutes.html#429d) where we made a resolution on the explainer. Read some other examples of explainers that may cause adjustments to the outline and be ready to make suggestions:
@@ -16,9 +20,9 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
     - Consider what further changes might be needed by noting them as comments to the PR.
 
 ## 5 December
-- Be familiar with the proposed updates to the [WCAG2ICT Work Statement](https://github.com/maryjom/wai-website/blob/patch-1/pages/about/groups/task-forces/wcag2ict/work-statement.md) and existing [PR 942](https://github.com/w3c/wai-website/pull/942/files). The related WAI Deploy Preview (https://deploy-preview-942--wai-website.netlify.app/about/groups/task-forces/wcag2ict/work-statement/) is available as well. We'll be discussing and adjusting the PR live in the meeting.
+- Be familiar with the proposed updates to the [WCAG2ICT Work Statement](https://github.com/maryjom/wai-website/blob/patch-1/pages/about/groups/task-forces/wcag2ict/work-statement.md) and existing [PR 942](https://github.com/w3c/wai-website/pull/942/files). The related [built preview Work statement document](https://deploy-preview-942--wai-website.netlify.app/about/groups/task-forces/wcag2ict/work-statement/) is available as well. We'll be discussing and adjusting the PR live in the meeting.
 
-- Please also review the Explainer work in the Google Document (https://docs.google.com/document/d/1hyei09Viby1bCoZnDLYwY9VWpzRvteK9pqt4v9sWCJE/edit?tab=t.0#heading=h.wlcptmhola14)
+- Please also review the [Explainer outline]((https://docs.google.com/document/d/1hyei09Viby1bCoZnDLYwY9VWpzRvteK9pqt4v9sWCJE/edit?tab=t.0#heading=h.wlcptmhola14)) in the Google Document 
 
 ## 21 November
 - Be familiar with the proposed updates to the [WCAG2ICT Work Statement](https://github.com/maryjom/wai-website/blob/patch-1/pages/about/groups/task-forces/wcag2ict/work-statement.md) and existing [PR 942](https://github.com/w3c/wai-website/pull/942/files). We'll be discussing and adjusting the PR live in the meeting based on what was learned in the joint AG WG and WCAG2ICT leadership meeting.
