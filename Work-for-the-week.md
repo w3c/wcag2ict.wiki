@@ -1,7 +1,7 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 
 ## 9 January
-- WCAG2ICT Work Statement: Review latest proposed updates to PR 942 (link coming soon). Goal this week is to agree upon these updates so we can take forward to the AG WG for review
+- WCAG2ICT Work Statement: Review latest proposed updates to PR 942 (link coming soon) or the clean [updated WCAG2ICT work statement](https://deploy-preview-942--wai-website.netlify.app/about/groups/task-forces/wcag2ict/work-statement/). The goal this week is to agree upon these updates so we can take forward to the AG WG for review.
 - WCAG2ICT Explainer: Determine if you have any proposed changes to the [Explainer outline]() based on conversations we had in December (reference the prior meeting minutes for details).
 
 ## 12 December
