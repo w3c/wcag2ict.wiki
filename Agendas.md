@@ -1,9 +1,13 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
 
+# 2025 Agendas
+
 ## 9 January
 * Announcements
 * WCAG2ICT Phase 2 Work Statement
 * WCAG2ICT Explainer Outline
+
+# 2024 Agendas
 
 ## No meetings 19 December through 2 January
 
