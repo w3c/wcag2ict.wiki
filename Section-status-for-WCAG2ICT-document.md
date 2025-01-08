@@ -1,4 +1,6 @@
-This page contains links to and status of all of the Editor's draft sections and new WCAG 2.1 SC guidance in the current Editor's draft so the group can easily see the status of just those items. Sections preceded by **Done** have completed all AG WG reviews and are ready to incorporate into the next public draft.
+Since Phase 1 of the project is complete and the updated WCAG2ICT Note published, everything is marked done. Any further work for Phase 2 is being tracked in the [Schedule and Milestones](#schedule-and-milestones page) and the [WCAG2ICT GitHub project](https://github.com/orgs/w3c/projects/13).
+
+This page contains links to and status of all of the Editor's draft sections and new WCAG 2.1 SC guidance in the current Editor's draft for Phase 1 of the project. It provides an easy view of the status of just those items. Sections preceded by **Done** have completed all AG WG reviews and are ready to incorporate into the next public draft.
 
 Tables with work items for the working drafts and final version are below:
 - [First Public Working Draft plan](#first-public-working-draft-content)
