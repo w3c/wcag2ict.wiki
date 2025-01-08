@@ -1,23 +1,24 @@
 This page contains the schedule for the WCAG2ICT work, including major milestones and AG WG reviews.
 
-Update Phase 1 included new Level A and AA success criteria and definitions, and the changed 4.1.1 Parsing success criterion. This version was published on 8 October 2024. Phase 2 will add the 31 Level AAA success criteria and 8 definitions as well as establish an explainer for use of the document.
+The WCAG2ICT update Phase 1 included new Level A and AA success criteria and definitions, and the changed 4.1.1 Parsing success criterion. This version was published on 8 October 2024. In Phase 2 the task force plans to  add the 31 Level AAA success criteria and 8 definitions as well as establish an explainer for use of the document.
 
 ## Update Phase 2 - Major milestones only
 |Milestone|Date|Status|Description|
 |---------|----|------|-----------|
-|Explainer draft|6 Feb. 2025|Planned|Contains first draft of all sections.|
-|FPWD|24 June 2025|Planned|Contains 16 Level AAA SCs and their associated definitions (TBD how many), and any changes to introductory content needed. Publish with the explainer.|
+|"Explainer" draft content|6 Feb. 2025|Planned|Contains first draft of all content explaining what WCAG2ICT does and does not include or solve.|
+|FPWD|24 June 2025|Planned|Contains additional guidance for specific technologies 16 Level AAA SCs and their associated definitions (TBD how many), and any changes to introductory content needed. Publish with the explainer.|
 |2nd public draft|3 March 2026|Planned|Contains all WCAG 2.2 Level AAA criteria, and associated definitions, FPWD comment-driven updates.|
-|Final Explainer|3 March 2026|Planned|AG WG approved and published. Plan to make this coincide with 2nd public draft of WCAG2ICT.|
+|Final "Explainer" content|3 March 2026|Planned|AG WG approved and published. Plan to make this coincide with 2nd public draft of WCAG2ICT.|
 |Updated WCAG2ICT Note|9 June 2026|Planned|Addresses all issues raised in public reviews.|
 
-## Update Phase 2 - More detailed plan and schedule
+## Phase 2 - More detailed plan and schedule
 |Milestone|Owner|Start date|End date|Status|Description|
 |---------|-----|----------|--------|------|-----------|
-|Update WCAG2ICT work statement|WCAG2ICT TF|31 Oct. 2024|14 Nov. 2024|Started|Update existing work statement to reflect Phase 2. Initial draft is in [PR 942](https://github.com/w3c/wai-website/pull/942/files).|
-|AG WG review & approval of work statement|AG WG|15 Nov. 2024|19 Nov.2024|Planned|AG WG to review and approve the updated work statement.|
-|WCAG2ICT Explainer - First draft|WCAG2ICT TF|30 Oct. 2024|6 Feb. 2025|Started|Outline started, with TF to give input on the outline on 7 November.|
-|WCAG2ICT Explainer - AG WG review|AG WG|6 Feb. 2025|11 Feb. 2025|Planned|Plan to open an issue for AG review of the explainer once the draft is ready.|
+|Update WCAG2ICT work statement|WCAG2ICT TF|31 Oct. 2024|16 Jan. 2025|Started|TF is working toward agreement on what the goals are this round. Updating existing work statement to reflect Phase 2. Initial draft is in [PR 942](https://github.com/w3c/wai-website/pull/942/files). |
+|AG WG review & approval of work statement|AG WG|16 Jan. 2024|21 Jan. 2025|Planned|AG WG to review and approve the updated work statement.|
+|WCAG2ICT "Explainer" - First draft|WCAG2ICT TF|30 Oct. 2024|8 May 2025|Started|Outline created, and TF will refine it over time as content is developed. Method of publication is TBD. May be published as a web page, incorporated into the WCAG2ICT Note, or as a separate document.|
+|WCAG2ICT "Explainer" - AG WG review|AG WG|8 May 2025|13 May 2025|Planned|Will open an issue for AG review of the explainer once the draft is ready.|
+|Analysis: Additional guidance for existing Note content|WCAG2ICT TF|14 Nov. 2024|6 Feb. 2025|Planned|Due to scope expansion, determine where additional technology-specific guidance is needed and where additional non-web-specific normative language changes should be suggested. Work with MATF to see what guidance they developed is appropriate to add into WCAG2ICT.|
 |Group 1: 6 SC in editor's draft|WCAG2ICT TF|14 Nov. 2024|6 Feb. 2025|Planned|SCs: 1.2.6, 1.2.7, 1.2.8, 1.2.9, 1.3.6 (with definition of "region"), and 1.4.6|
 |AG WG review|AG WG|6 Feb. 2025|18 Feb. 2025|Planned|Plan to open issues for AG review of guidance for each SC.|
 |Group 2: 5 SC in editor's draft|WCAG2ICT TF|6 Feb. 2025|3 Apr. 2025|Planned|SCs: 1.4.7, 1.4.8 (with definitions of "blocks of text" and "on a full-screen window"), 1.4.9, 2.1.3, and 2.2.3|
