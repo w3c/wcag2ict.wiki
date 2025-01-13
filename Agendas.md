@@ -2,6 +2,13 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 
 # 2025 Agendas
 
+## 16 January
+* Announcements
+* WCAG2ICT Phase 2 Work Statement
+* WCAG2ICT Explainer Outline
+* WCAG2ICT Issues/PRs status update
+* Alignment of subject matter experts (SMEs) with tech stack specific content that needs to be edited. Self assignment on issues is welcome. 
+
 ## 9 January
 * Announcements
 * WCAG2ICT Phase 2 Work Statement
