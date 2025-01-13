@@ -5,7 +5,7 @@ The WCAG2ICT update Phase 1 included new Level A and AA success criteria and def
 ## Update Phase 2 - Major milestones only
 |Milestone|Date|Status|Description|
 |---------|----|------|-----------|
-|"Explainer" draft content|6 Feb. 2025|Planned|Contains first draft of all content explaining what WCAG2ICT does and does not include or solve.|
+|"Explainer" draft content|2Q 2025|Planned|Contains first draft of all content explaining what WCAG2ICT does and does not include or solve.|
 |FPWD|24 June 2025|Planned|Contains additional guidance for specific technologies 16 Level AAA SCs and their associated definitions (TBD how many), and any changes to introductory content needed. Publish with the explainer.|
 |2nd public draft|3 March 2026|Planned|Contains all WCAG 2.2 Level AAA criteria, and associated definitions, FPWD comment-driven updates.|
 |Final "Explainer" content|3 March 2026|Planned|AG WG approved and published. Plan to make this coincide with 2nd public draft of WCAG2ICT.|
