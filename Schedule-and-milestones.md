@@ -15,7 +15,7 @@ The WCAG2ICT update Phase 1 included new Level A and AA success criteria and def
 |Milestone|Owner|Start date|End date|Status|Description|
 |---------|-----|----------|--------|------|-----------|
 |Update WCAG2ICT work statement|WCAG2ICT TF|31 Oct. 2024|9 Jan. 2025|**Done**|TF reached agreement on what the goals are for Phase 2. Proposed changes are in [PR 942](https://github.com/w3c/wai-website/pull/942/files). |
-|AG WG review & approval of work statement|AG WG|14 Jan. 2024|21 Jan. 2025|In progress|AG WG to review and approve the updated work statement via [Issue 611](https://github.com/w3c/wcag2ict/issues/611).|
+|AG WG review & approval of work statement updats|AG WG|14 Jan. 2024|21 Jan. 2025|In progress|AG WG to review and approve the updated work statement via [Issue 611](https://github.com/w3c/wcag2ict/issues/611).|
 |WCAG2ICT "Explainer" - First draft|WCAG2ICT TF|30 Oct. 2024|8 May 2025|Started|Outline created, and TF will refine it over time as content is developed. Method of publication is TBD. May be published as a web page, incorporated into the WCAG2ICT Note, or as a separate document.|
 |WCAG2ICT "Explainer" - AG WG review|AG WG|8 May 2025|13 May 2025|Planned|Will open an issue for AG review of the explainer once the draft is ready.|
 |Analysis: Additional guidance for existing Note content|WCAG2ICT TF|14 Nov. 2024|6 Feb. 2025|Planned|Due to scope expansion, determine where additional technology-specific guidance is needed and where additional non-web-specific normative language changes should be suggested. Work with MATF to see what guidance they developed is appropriate to add into WCAG2ICT.|
