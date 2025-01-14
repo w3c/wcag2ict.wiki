@@ -6,15 +6,16 @@ The WCAG2ICT update Phase 1 included new Level A and AA success criteria and def
 |Milestone|Date|Status|Description|
 |---------|----|------|-----------|
 |"Explainer" draft content|May 2025|Planned|Contains first draft of all content explaining what WCAG2ICT does and does not include or solve.|
-|FPWD|4Q 2025|Planned|Contains additional guidance for specific technologies 16 Level AAA SCs and their associated definitions (TBD how many), and any changes to introductory content needed. Publish with the explainer.|
-|2nd public draft|3Q 2026|Planned|Contains all WCAG 2.2 Level AAA criteria, and associated definitions, FPWD comment-driven updates.|
+|FPWD|4Q 2025|Planned|Contains changes due to WCAG 2.2 errata, additional guidance for specific technologies, suggested normative language changes when applied to non-web technologies, and any changes to introductory content needed. Publish with the explainer.|
+|2nd public draft|3Q 2026|Planned|Contains 16 Level AAA SCs and their associated definitions, and FPWD comment-driven updates.|
 |Final "Explainer" content|3Q 2026|Planned|AG WG approved and published. Plan to make this coincide with 2nd public draft of WCAG2ICT.|
+|3rd public draft|3Q 2027|Planned|Adds remaining WCAG 2.2 Level AAA criteria and their associated definitions and 2nd draft comment-driven updates.|
 |Updated WCAG2ICT Note|4Q 2027|Planned|Addresses all issues raised in public reviews.|
 
 ## Phase 2 - More detailed plan and schedule
 |Milestone|Owner|Start date|End date|Status|Description|
 |---------|-----|----------|--------|------|-----------|
-|Update WCAG2ICT work statement|WCAG2ICT TF|31 Oct. 2024|9 Jan. 2025|**Done**|TF reached agreement on what the goals are for Phase 2. Proposed changes are in [PR 942](https://github.com/w3c/wai-website/pull/942/files). |
+|Update WCAG2ICT work statement|WCAG2ICT TF|31 Oct. 2024|9 Jan. 2025|**Done**|TF reached agreement on what the goals are for Phase 2. Proposed changes are in [PR 942](https://github.com/w3c/wai-website/pull/942/files).|
 |AG WG review & approval of work statement updates|AG WG|14 Jan. 2024|21 Jan. 2025|Started|AG WG to review and approve the updated work statement via [Issue 611](https://github.com/w3c/wcag2ict/issues/611).|
 |WCAG2ICT "Explainer" - First draft|WCAG2ICT TF|30 Oct. 2024|8 May 2025|Started|Outline created, and TF will refine it over time as content is developed. Method of publication is TBD. May be published as a web page, incorporated into the WCAG2ICT Note, or as a separate document.|
 |WCAG2ICT "Explainer" - AG WG review|AG WG|8 May 2025|13 May 2025|Planned|Will open an issue for AG review of the explainer once the draft is ready.|
