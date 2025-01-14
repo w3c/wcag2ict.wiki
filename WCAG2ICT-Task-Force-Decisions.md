@@ -1,8 +1,13 @@
 WCAG2ICT Task Force decisions on this page are recorded as indicated in the [AG WG Decision Policy](http://www.w3.org/WAI/GL/decision-policy).
 
-## 2024
+
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
-* 21 November: [Remove bullet on "providing a determination..." from out of scope to add phil's suggested language (above in minutes) to the in-scope list.](https://www.w3.org/2024/11/21-wcag2ict-minutes.html#c402)
+## 2025
+* 14 January: [CfC to send the work statement and "Explainer" outline to the AG WG for review and approval](https://lists.w3.org/Archives/Public/public-wcag2ict-tf/2025Jan/0010.html)
+* 9 January:  [Once all of the noted edits (from the meeting) have been incorporated into the work statement, it is ready to send to the AG WG for review and approval](https://www.w3.org/2025/01/09-wcag2ict-minutes#f90b)
+
+## 2024
+* 21 November: [Remove bullet on "providing a determination..." from out of scope to add Phil's suggested language (above in minutes) to the in-scope list.](https://www.w3.org/2024/11/21-wcag2ict-minutes.html#c402)
 * 21 November: [Move Level AAA to its own in-scope bullet and put it at the bottom of the list](https://www.w3.org/2024/11/21-wcag2ict-minutes.html#f10a)
 * 14 November: [The proposed WCAG2ICT Explainer outline is ready to send to the AG WG for review, as-is.](https://www.w3.org/2024/11/14-wcag2ict-minutes.html#747c)
 * 17 September: [CfC on update to Security Considerations with WAI updated draft content](https://lists.w3.org/Archives/Public/public-wcag2ict-tf/2024Sep/0023.html)
