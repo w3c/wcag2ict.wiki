@@ -18,39 +18,39 @@ The WCAG2ICT update Phase 1 included new Level A and AA success criteria and def
 |AG WG review & approval of work statement updates|AG WG|14 Jan. 2024|21 Jan. 2025|In progress|AG WG to review and approve the updated work statement via [Issue 611](https://github.com/w3c/wcag2ict/issues/611).|
 |WCAG2ICT "Explainer" - First draft|WCAG2ICT TF|30 Oct. 2024|8 May 2025|Started|Outline created, and TF will refine it over time as content is developed. Method of publication is TBD. May be published as a web page, incorporated into the WCAG2ICT Note, or as a separate document.|
 |WCAG2ICT "Explainer" - AG WG review|AG WG|8 May 2025|13 May 2025|Planned|Will open an issue for AG review of the explainer once the draft is ready.|
-|Add WCAG 2.2 errata content|WCAG2ICT TF| 1Q2025 | 2Q2025 |Planned|See [Issue 580](https://github.com/w3c/wcag2ict/issues/580) for a list of changes to determine whether changes need incorporation.|
+|Add WCAG 2.2 errata content|WCAG2ICT TF| 1Q 2025 | 2Q 2025 |Planned|See [Issue 580](https://github.com/w3c/wcag2ict/issues/580) for a list of changes to determine whether changes need incorporation.|
 |Analysis: Additional guidance for existing Note content|WCAG2ICT TF|March 2025|May 2025|Planned|Due to scope expansion, determine where additional technology-specific guidance is needed and where additional non-web-specific normative language changes should be suggested. Work with MATF to see what guidance they developed is appropriate to add into WCAG2ICT.|
-|Develop additional guidance or language changes|WCAG2ICT TF|May 2025|Dec. 2025|Planned|Unknown exactly which SC guidance would change. Sizing will depend on results of the analysis.|
-|Level AAA Group 1: 6 SC in editor's draft|WCAG2ICT TF|1Q2025|2Q2025|Planned|SCs: 1.2.6, 1.2.7, 1.2.8, 1.2.9, 1.3.6 (with definition of "region"), and 1.4.6|
-|Group 1: AG WG review|AG WG|6 Feb. 2025|18 Feb. 2025|Planned|Plan to open issues for AG review of guidance for each SC.|
-|Level AAA Group 2: 5 SC in editor's draft|WCAG2ICT TF|2Q2025|3Q2025|Planned|SCs: 1.4.7, 1.4.8 (with definitions of "blocks of text" and "on a full-screen window"), 1.4.9, 2.1.3, and 2.2.3|
-|Group 2: AG WG review|AG WG|3Q2026|(1 week long)|Planned|Plan to open issues for AG review of SC guidance.|
-|Level AAA Group 3: 5 SC in editor's draft|WCAG2ICT TF|4Q2025|4Q2025|Planned|SCs: 2.2.4, 2.2.5, 2.2.6 (with definition of "user inactivity", 2.3.2, and 2.3.3 (with definition of "motion animation"|
-|AG WG review|AG WG|4Q2026|4Q2026|Planned|Plan to open issues for AG review of SC guidance.|
-|TF CfC for wide review|WCAG2ICT TF start|4Q2025|4Q2025|Planned|CfC to send to AG WG for approval to publish FPWD.|
-|CfC to publish FPWD|AG WG|4Q2026|4Q2026|Planned|Allowing 5 working days for the CfC.|
-|FPWD publication process|Facilitator, W3C staff|4Q2025|4Q2025|Planned|Develop communication with Shawn to accompany publication.|
-|FPWD review|Public|4Q2025|1Q2026|Planned|30 day review period.|
-|Handle FPWD comments|WCAG2ICT TF|1Q2026|1Q2026Planned|All FPWD comments must be addressed prior to 2nd publication.|
-|Group 4: 5 SC in editor's draft|WCAG2ICT TF|1Q2026|1Q2026|Planned|SCs: 2.4.8, 2.4.9, 2.4.10 (with definition of "section"), 2.4.12, and 2.4.13 (with definition of "perimeter")|
-|AG WG review|AG WG|1Q2026|1Q 2026|Planned|Plan to open issues for AG review of SC guidance.|
-|Group 5: 5 SC in editor's draft|WCAG2ICT TF|2Q 2026|2Q 2026|Planned|SCs: 2.5.5, 2.5.6, 3.1.3, 3.1.4, and 3.1.5 (with definition of "supplemental content".|
-|AG WG review|AG WG|2Q 2026|2Q 2026|Planned|Plan to open issues for AG review of SC guidance.|
-|Group 6: 5 SC in editor's draft|WCAG2ICT TF|2Q 2026|2Q 2026|Planned|SCs: 3.1.6, 3.2.5, 3.3.5 (with definition of "context-sensitive help", 3.3.6, and 3.3.9|
-|AG WG review|AG WG|2Q2026|2Q2026|Planned|Will open issues for AG review of SC guidance.|
-|TF CfC for wide review|WCAG2ICT TF|3Q 2026|3Q 2026|Planned|CfC to send to AG WG for approval to publish wide review draft.|
-|CfC to publish second draft|AG WG|3Q 2026|3Q 2026|Planned|AG WG to complete a 1-week long CfC to publish the second draft.|
-|Second draft publication process|Facilitator, W3C staff|3Q2026|3Q 2026|Planned|Develop communication with Shawn to accompany publication.|
-|Second draft review|Public|3Q2026|3Q 2026|Planned|30 day review period.|
-|Horizontal review|WCAG2ICT TF|3Q2026|3Q 2026|Planned|Open issues with the 5 review groups to begin 30 day review period.| 
-|Handle second draft public comments|3Q 2026|4Q 2026|4Q 2026|Planned|All 2nd draft comments must be addressed prior to final publication.|
-|Handle horizontal review comments|WCAG2ICT TF|4Q 2026|4Q 2026|Planned|Handle issues found in horizontal review - must be done before final publication.|
-|Editorial cleanup|Editors, WCAG2ICT TF|4Q 2026|4Q 2026|Planned|Overlapping with the review and comment handling timeframe.|
-|CfC to send draft to AG WG|WCAG2ICT TF|4Q 2026|4Q 2026|Planned|Group reviews during editorial cleanup, CfC in meeting.|
-|AG WG review of changes made to draft|AG WG|4Q 2026|4Q 2026|Planned|7 days, AGWG was given a list of issues and diff file to review.|
-|CfC to publish final Note|AG WG|4Q 2026|4Q 2026|In progress|Agreement to finalize note made by AG WG.|
-|Publication process, transition request|Facilitator, W3C staff|4Q 2026|4Q 2026|Planned|Prepare for final publication and draft communications.|
-|Publish final note|W3C Staff|4Q 2026|4Q 2026|Planned|If all goes according to plan, no blackout dates as of the publication time.|
+|Develop additional guidance or language changes|WCAG2ICT TF|2Q 2025|4Q 2025?|Planned|Unknown exactly which SC guidance would change until analysis is performed. Timeline will depend on how many SC or notes need to be worked on.|
+|Level AAA Group 1: 6 SC in editor's draft|WCAG2ICT TF|1Q 2026|2Q 2026|Planned|SCs: 1.2.6, 1.2.7, 1.2.8, 1.2.9, 1.3.6 (with definition of "region"), and 1.4.6|
+|Group 1: AG WG review|AG WG|2Q 2026|2Q 2026|Planned|(1 week long) Plan to open issues for AG review of guidance for each SC.|
+|Level AAA Group 2: 5 SC in editor's draft|WCAG2ICT TF|2Q 2026|3Q 2026|Planned|SCs: 1.4.7, 1.4.8 (with definitions of "blocks of text" and "on a full-screen window"), 1.4.9, 2.1.3, and 2.2.3|
+|Group 2: AG WG review|AG WG|3Q 2026|3Q 2026|Planned|(1 week long) Plan to open issues for AG review of SC guidance.|
+|Level AAA Group 3: 5 SC in editor's draft|WCAG2ICT TF|4Q 2026|4Q 2026|Planned|SCs: 2.2.4, 2.2.5, 2.2.6 (with definition of "user inactivity", 2.3.2, and 2.3.3 (with definition of "motion animation"|
+|AG WG review|AG WG|4Q 2026|4Q 2026|Planned|Plan to open issues for AG review of SC guidance.|
+|TF CfC for wide review|WCAG2ICT TF start|4Q 2026|4Q 2026|Planned|CfC to send to AG WG for approval to publish FPWD.|
+|CfC to publish FPWD|AG WG|4Q 2026|4Q 2026|Planned|Allowing 5 working days for the CfC.|
+|FPWD publication process|Facilitator, W3C staff|4Q 2026|4Q 2026|Planned|Develop communication with Shawn to accompany publication.|
+|FPWD review|Public|4Q 2026|1Q 2027|Planned|30 day review period.|
+|Handle FPWD comments|WCAG2ICT TF|1Q 2027|1Q 2027|Planned|All FPWD comments must be addressed prior to 2nd publication.|
+|Group 4: 5 SC in editor's draft|WCAG2ICT TF|1Q 2027|1Q 2027|Planned|SCs: 2.4.8, 2.4.9, 2.4.10 (with definition of "section"), 2.4.12, and 2.4.13 (with definition of "perimeter")|
+|AG WG review|AG WG|1Q2027|1Q 2027|Planned|Plan to open issues for AG review of SC guidance.|
+|Group 5: 5 SC in editor's draft|WCAG2ICT TF|2Q 2027|2Q 2027|Planned|SCs: 2.5.5, 2.5.6, 3.1.3, 3.1.4, and 3.1.5 (with definition of "supplemental content".|
+|AG WG review|AG WG|2Q 2027|2Q 2027|Planned|Plan to open issues for AG review of SC guidance.|
+|Group 6: 5 SC in editor's draft|WCAG2ICT TF|2Q 2027|2Q 2027|Planned|SCs: 3.1.6, 3.2.5, 3.3.5 (with definition of "context-sensitive help", 3.3.6, and 3.3.9|
+|AG WG review|AG WG|2Q 2027|2Q 2027|Planned|Will open issues for AG review of SC guidance.|
+|TF CfC for wide review|WCAG2ICT TF|3Q 2027|3Q 2027|Planned|CfC to send to AG WG for approval to publish wide review draft.|
+|CfC to publish second draft|AG WG|3Q 2027|3Q 2027|Planned|AG WG to complete a 1-week long CfC to publish the second draft.|
+|Second draft publication process|Facilitator, W3C staff|3Q 2027|3Q 2027|Planned|Develop communication with Shawn to accompany publication.|
+|Second draft review|Public|3Q 2027|3Q 2027|Planned|30 day review period.|
+|Horizontal review|WCAG2ICT TF|3Q 2027|3Q 2027|Planned|Open issues with the 5 review groups to begin 30 day review period.| 
+|Handle second draft public comments|3Q 2027|4Q 2027|4Q 2027|Planned|All 2nd draft comments must be addressed prior to final publication.|
+|Handle horizontal review comments|WCAG2ICT TF|4Q 2027|4Q 2027|Planned|Handle issues found in horizontal review - must be done before final publication.|
+|Editorial cleanup|Editors, WCAG2ICT TF|4Q 2027|4Q 2027|Planned|Overlapping with the review and comment handling timeframe.|
+|CfC to send draft to AG WG|WCAG2ICT TF|4Q 2027|4Q 2027|Planned|Group reviews during editorial cleanup, CfC in meeting.|
+|AG WG review of changes made to draft|AG WG|4Q 2027|4Q 2027|Planned|7 days, AGWG was given a list of issues and diff file to review.|
+|CfC to publish final Note|AG WG|4Q 2027|4Q 2027|In progress|Agreement to finalize note made by AG WG.|
+|Publication process, transition request|Facilitator, W3C staff|4Q 2027|4Q 2027|Planned|Prepare for final publication and draft communications.|
+|Publish final note|W3C Staff|4Q 2027|4Q 2027|Planned|If all goes according to plan, no blackout dates as of the publication time.|
 
 
 ## Update Phase 1 - Major milestones only
