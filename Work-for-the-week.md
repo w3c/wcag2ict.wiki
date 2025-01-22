@@ -1,6 +1,12 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 
 ## 2025
+
+### 23 January
+- Read [Issue 605](https://github.com/w3c/wcag2ict/issues/605) and [Issue 606](https://github.com/w3c/wcag2ict/issues/606). We'll discuss the issues in the meeting and would like someone to self-assign creating a PR to propose changes, if needed.
+- Consider volunteering to help with the analysis of what SC could use some additional normative changes when applied to non-web documents or software and what SC might benefit from additional technology-specific notes (per the expansion to the scope of work in the work statement. Initially, this will be a parallel task to the Explainer work.
+- Work on the [WCAG2ICT "Explainer"](https://docs.google.com/document/d/1hyei09Viby1bCoZnDLYwY9VWpzRvteK9pqt4v9sWCJE/edit?tab=t.0#heading=h.wlcptmhola14) if you have any proposed text or comments.
+
 ### 16 January
 - Working session on the WCAG2ICT Explainer: Determine if you have any proposed changes to the [Explainer outline](https://docs.google.com/document/d/1hyei09Viby1bCoZnDLYwY9VWpzRvteK9pqt4v9sWCJE/edit?tab=t.0#heading=h.wlcptmhola14) based on conversations we had in December (reference the prior meeting minutes for details). This document has not been changed since our last discussion in December. We will be editing the old document, flushing out ideas to incorporate in to the explainer. We won't be editing the proposed explainer to AG.
 - Work statement will have been presented to AG on 1/14/25's call, thus waiting for their full review to move forward on work related to the work statement. Once this is approved, we'd like to have people nominate themselves to develop content in the respective areas of work to be done. 
