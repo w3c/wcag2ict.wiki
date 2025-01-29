@@ -2,6 +2,10 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 
 # 2025 Agendas
 
+## 29 January
+* Announcements
+* Develop WCAG2ICT "Explainer" Content
+
 ## 23 January
 * Announcements
 * WCAG2ICT Issues/PRs status update
