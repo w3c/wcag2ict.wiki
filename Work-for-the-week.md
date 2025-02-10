@@ -5,6 +5,7 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 ### 13 February
 - Work on the [WCAG2ICT "Explainer"](https://docs.google.com/document/d/1hyei09Viby1bCoZnDLYwY9VWpzRvteK9pqt4v9sWCJE/edit?tab=t.0#heading=h.wlcptmhola14) if you have self-assigned a section, and review the latest changes to the document. Add comments if you have any.
 - Look at the analysis spreadsheets: [analysis for potential SC language changes](https://docs.google.com/spreadsheets/d/1cRGxHxV0mBEI_rvcc2EXS9xcBanQjG6k/edit?usp=drive_link&ouid=102514231055078432542&rtpof=true&sd=true) and [analysis for technology-specific notes](https://docs.google.com/spreadsheets/d/1uhTMgAMVbYjPV26Ye6ladXTBNe5SVAx2/edit?usp=drive_link&ouid=102514231055078432542&rtpof=true&sd=true). Even if you can't participate in the sub-team, if you feel there are certain SC that should be worked on, add to the comments.
+- Review https://github.com/w3c/wcag2ict/issues/614 and have a conversation around Should "software with closed functionality" instead be "software on ICT with closed functionality"
 
 ### 29 January
 - Work on the [WCAG2ICT "Explainer"](https://docs.google.com/document/d/1hyei09Viby1bCoZnDLYwY9VWpzRvteK9pqt4v9sWCJE/edit?tab=t.0#heading=h.wlcptmhola14) if you have self-assigned a section, and review the latest changes to the document. Add comments if you have any.
