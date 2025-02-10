@@ -5,6 +5,7 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 ## 13 February
 * Announcements
 * Develop WCAG2ICT "Explainer" Content
+* - Review https://github.com/w3c/wcag2ict/issues/614 and have a conversation around Should "software with closed functionality" instead be "software on ICT with closed functionality"
 
 ## 6 February
 * Announcements
