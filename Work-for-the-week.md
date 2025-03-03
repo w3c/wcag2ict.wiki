@@ -1,6 +1,9 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 
 ## 2025
+### 6 March
+- Work on the [WCAG2ICT "Explainer"](https://docs.google.com/document/d/1hyei09Viby1bCoZnDLYwY9VWpzRvteK9pqt4v9sWCJE/edit?tab=t.0#heading=h.wlcptmhola14).  We are getting close to having all of the content with a few sections that need some work, so if you have self-assigned a section please try to add remaining content. Then we can review the changes in the meeting. 
+- Provide input in the analysis spreadsheet: [analysis for potential SC language changes](https://docs.google.com/spreadsheets/d/1cRGxHxV0mBEI_rvcc2EXS9xcBanQjG6k/edit?usp=drive_link&ouid=102514231055078432542&rtpof=true&sd=true). We'll try to go through as many as we can in 30 minutes time.
 
 ### 27 February
 - Work on the [WCAG2ICT "Explainer"](https://docs.google.com/document/d/1hyei09Viby1bCoZnDLYwY9VWpzRvteK9pqt4v9sWCJE/edit?tab=t.0#heading=h.wlcptmhola14) if you have self-assigned a section, and review document that is essentially cleaned up of most comments at this point. 
