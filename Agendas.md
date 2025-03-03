@@ -2,6 +2,11 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 
 # 2025 Agendas
 
+## 6 March
+* Announcements
+* Develop WCAG2ICT "Explainer" Content
+* Analysis spreadsheet - SC that could use more extensive language changes
+
 ## 27 February
 * Announcements
 * Develop WCAG2ICT "Explainer" Content
