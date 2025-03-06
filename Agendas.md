@@ -1,6 +1,13 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
 
 # 2025 Agendas
+## 20 March
+* Announcements
+* Develop WCAG2ICT "Explainer" Content
+* Analysis spreadsheet - SC that could use more extensive language changes
+
+## 13 March (cancelled)
+No meeting due to CSUN this week.
 
 ## 6 March
 * Announcements
