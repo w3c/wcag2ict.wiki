@@ -5,6 +5,7 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 - Approve the contents of the [WCAG2ICT "Explainer"](https://docs.google.com/document/d/1hyei09Viby1bCoZnDLYwY9VWpzRvteK9pqt4v9sWCJE/edit?tab=t.0#heading=h.wlcptmhola14).  We will discuss/incorporate any remaining changes in the meeting and hopefully agree that it is complete.
 - Be ready to discuss and decide upon how we might deliver the Explainer...and what we might call it. 
 - Continue providing input in the analysis spreadsheet: [analysis for potential SC language changes](https://docs.google.com/spreadsheets/d/1cRGxHxV0mBEI_rvcc2EXS9xcBanQjG6k/edit?usp=drive_link&ouid=102514231055078432542&rtpof=true&sd=true).
+- Review [Guidance on Applying WCAG 2.2 to Mobile Applications (WCAG2Mobile)](https://w3c.github.io/matf/) and be ready to talk through any issues you've found / provide feedback on review.
 
 ### 13 March (meeting cancelled)
 No meeting, but please work on reviewing the WCAG2ICT "Explainer"](https://docs.google.com/document/d/1hyei09Viby1bCoZnDLYwY9VWpzRvteK9pqt4v9sWCJE/edit?tab=t.0#heading=h.wlcptmhola14) for any flaws or necessary updates which we'll go over in the 20 March meeting. Think about how the document might be delivered - as a web page, downloadable file, and/or incorporated into the WCAG2ICT Note itself.
