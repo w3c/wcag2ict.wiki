@@ -5,6 +5,7 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 * Announcements
 * Develop WCAG2ICT "Explainer" Content
 * Analysis spreadsheet - SC that could use more extensive language changes
+* Continue to review [Guidance on Applying WCAG 2.2 to Mobile Applications (WCAG2Mobile)](https://w3c.github.io/matf/) . Talk through any issues you've found / provide feedback on review.
 
 ## 13 March (cancelled)
 No meeting due to CSUN this week.
