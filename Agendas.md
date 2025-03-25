@@ -1,7 +1,14 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
 
 # 2025 Agendas
-## 20 March
+
+## 27 March
+* Announcements
+* Develop WCAG2ICT "Explainer" Content
+* Analysis spreadsheet - SC that could use more extensive language changes
+* Continue to review [Guidance on Applying WCAG 2.2 to Mobile Applications (WCAG2Mobile)](https://w3c.github.io/matf/) . Talk through any issues you've found / provide feedback on review
+
+## 20 March Canceled due to low attendance
 * Announcements
 * Develop WCAG2ICT "Explainer" Content
 * Analysis spreadsheet - SC that could use more extensive language changes
