@@ -2,6 +2,12 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 
 ## 2025
 
+### 3 April
+- Discuss Placement and naming [WCAG2ICT "Explainer"](https://docs.google.com/document/d/1hyei09Viby1bCoZnDLYwY9VWpzRvteK9pqt4v9sWCJE/edit?tab=t.0#heading=h.wlcptmhola14) document.  
+- Continue providing input in the analysis spreadsheet: [Analysis for SC language changes](https://docs.google.com/spreadsheets/d/1cRGxHxV0mBEI_rvcc2EXS9xcBanQjG6k/edit?gid=1726579776#gid=1726579776).
+- Review [Guidance on Applying WCAG 2.2 to Mobile Applications (WCAG2Mobile)](https://w3c.github.io/matf/) and be ready to talk through any issues you've found / provide feedback on review.
+- WCAG2ICT Open Issue review [SC 1.4.3 Contrast (Minimum) and Assistive Technology enablement on Mobile](https://github.com/w3c/wcag2ict/issues/621) and [Closed Functionality, Assistive Technology and Keyboard Topic](https://github.com/w3c/wcag2ict/issues/620)
+
 ### 27 March
 - Approve the contents of the [WCAG2ICT "Explainer"](https://docs.google.com/document/d/1hyei09Viby1bCoZnDLYwY9VWpzRvteK9pqt4v9sWCJE/edit?tab=t.0#heading=h.wlcptmhola14).  We will discuss/incorporate any remaining changes in the meeting and hopefully agree that it is complete.
 - Be ready to discuss and decide upon how we might deliver the Explainer...and what we might call it. 
