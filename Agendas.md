@@ -6,7 +6,7 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 * Placement and naming of WCAG2ICT "Explainer" Content document
 * Analysis spreadsheet - SC that could use more extensive language changes
 * Continue to review [Guidance on Applying WCAG 2.2 to Mobile Applications (WCAG2Mobile)](https://w3c.github.io/matf/) . Talk through any issues you've found / provide feedback on review
-* WCAG2ICT open Issue Review 
+* WCAG2ICT Open Issue review [SC 1.4.3 Contrast (Minimum) and Assistive Technology enablement on Mobile](https://github.com/w3c/wcag2ict/issues/621) and [Closed Functionality, Assistive Technology and Keyboard Topic](https://github.com/w3c/wcag2ict/issues/620)
 
 ## 27 March
 * Announcements
