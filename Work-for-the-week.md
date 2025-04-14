@@ -1,6 +1,11 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 
 ## 2025
+### 17 April
+- Review proposal in [PR 1197](https://github.com/w3c/wai-website/pull/1197) to update the WCAG2ICT overview page to incorporate our "explainer" content. Link to [built proposal for WCAG2ICT overview](https://deploy-preview-1197--wai-website.netlify.app/standards-guidelines/wcag/non-web-ict/) page
+- EN 301 549 topics - be familiar with the two email threads regarding [2.4.2 Page Titled (RE: ERROR spotted in WCAG2ICT)](https://lists.w3.org/Archives/Public/public-wcag2ict-tf/2025Apr/subject.html) and [Issue #622](https://github.com/w3c/wcag2ict/issues/622) Edit to 2.1.1 Keyboard Note 1 to make it more understandable
+- Continue providing input in the analysis spreadsheet: [Analysis for SC language changes](https://docs.google.com/spreadsheets/d/1cRGxHxV0mBEI_rvcc2EXS9xcBanQjG6k/edit?gid=1726579776#gid=1726579776).
+
 ### 10 April
 - Review proposal in [PR 1197](https://github.com/w3c/wai-website/pull/1197) to update the WCAG2ICT overview page to incorporate our "explainer" content. Link to [built proposal for WCAG2ICT overview](https://deploy-preview-1197--wai-website.netlify.app/standards-guidelines/wcag/non-web-ict/) page
 - EN 301 549 topics - be familiar with the two email threads regarding [2.4.2 Page Titled (RE: ERROR spotted in WCAG2ICT)](https://lists.w3.org/Archives/Public/public-wcag2ict-tf/2025Apr/subject.html) and [Issue #622](https://github.com/w3c/wcag2ict/issues/622) Edit to 2.1.1 Keyboard Note 1 to make it more understandable
