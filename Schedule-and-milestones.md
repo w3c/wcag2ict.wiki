@@ -5,7 +5,7 @@ The WCAG2ICT update Phase 1 included new Level A and AA success criteria and def
 ## Update Phase 2 - Major milestones only
 |Milestone|Date|Status|Description|
 |---------|----|------|-----------|
-|"Explainer" draft content|May 2025|Started|Contains first draft of all content explaining what WCAG2ICT does and does not include or solve.|
+|"Explainer" draft content|May 2025|**Done**|Contains first draft of all content explaining what WCAG2ICT does and does not include or solve.|
 |Published "Explainer" content|3Q 2025|Planned|AG WG approved and published.|
 |FPWD|4Q 2025|Planned|Contains changes due to WCAG 2.2 errata, additional guidance for specific technologies, suggested normative language changes when applied to non-web technologies, and any changes to introductory content needed. Publish with the explainer.|
 |2nd public draft|3Q 2026|Planned|Adds 16 Level AAA SCs and their associated definitions, and FPWD comment-driven updates.|
@@ -16,13 +16,13 @@ The WCAG2ICT update Phase 1 included new Level A and AA success criteria and def
 |Milestone|Owner|Start date|End date|Status|Description|
 |---------|-----|----------|--------|------|-----------|
 |Update WCAG2ICT work statement|WCAG2ICT TF|31 Oct. 2024|9 Jan. 2025|**Done**|TF reached agreement on what the goals are for Phase 2. Proposed changes are in [PR 942](https://github.com/w3c/wai-website/pull/942/files).|
-|AG WG review & approval of work statement updates|AG WG|14 Jan. 2024|21 Jan. 2025|Started|AG WG to review and approve the updated work statement via [Issue 611](https://github.com/w3c/wcag2ict/issues/611).|
-|WCAG2ICT "Explainer" - First draft|WCAG2ICT TF|30 Oct. 2024|8 May 2025|Started|Outline created, and TF will refine it over time as content is developed. Method of publication is TBD. May be published as a web page, incorporated into the WCAG2ICT Note, or as a separate document.|
-|WCAG2ICT "Explainer" - AG WG review|AG WG|8 May 2025|13 May 2025|Planned|Will open an issue for AG review of the explainer once the draft is ready.|
+|AG WG review & approval of work statement updates|AG WG|14 Jan. 2024|24 Jan. 2025|**Done**|AG WG reviewed and WG leaders approved the updated work statement via [Issue 611](https://github.com/w3c/wcag2ict/issues/611).|
+|WCAG2ICT "Explainer" - Draft|WCAG2ICT TF|30 Oct. 2024|8 May 2025|**Done**|TF has agreed on all content and have incorporated the content into [PR 1197](https://github.com/w3c/wai-website/pull/1197) to update the WAI web page - WCAG2ICT Overview.|
+|WCAG2ICT "Explainer" - WAI review|WAI leadership|16 April 2025|13 May 2025|In progress| See [Issue 600](https://github.com/w3c/wcag2ict/issues/600) which is tracking the WAI review prior to updating the WCAG2ICT Overview web page.|
 |Address editorial open issues|WCAG2ICT TF|1Q 2025|1Q 2025|Planned|See [Issues opened by Mitch](https://github.com/w3c/wcag2ict/issues/created_by/mitchellevan).|
 |Add WCAG 2.2 errata content|WCAG2ICT TF| 1Q 2025 | 2Q 2025 |Planned|See [Issue 580](https://github.com/w3c/wcag2ict/issues/580) for a list of changes to determine whether changes need incorporation.|
-|Analysis: Additional guidance for existing Note content|WCAG2ICT TF|March 2025|May 2025|Planned|Due to scope expansion, determine where additional technology-specific guidance is needed and where additional non-web-specific normative language changes should be suggested. Work with MATF to see what guidance they developed is appropriate to add into WCAG2ICT.|
-|Develop additional guidance or language changes|WCAG2ICT TF|2Q 2025|4Q 2025?|Planned|Unknown exactly which SC guidance would change until analysis is performed. Timeline will depend on how many SC or notes need to be worked on.|
+|Analysis: Additional guidance for existing Note content|WCAG2ICT TF|March 2025|May 2025|In progress|Due to scope expansion, determine where additional technology-specific guidance is needed and where additional non-web-specific normative language changes should be suggested. Work with MATF to see what guidance they developed is appropriate to add into WCAG2ICT. Working in an [analysis spreadsheet](https://docs.google.com/spreadsheets/d/1cRGxHxV0mBEI_rvcc2EXS9xcBanQjG6k/edit?usp=sharing&ouid=102514231055078432542&rtpof=true&sd=true) where most of the SCs have been analyzed but not yet agreed by the TF.|
+|Develop additional guidance or language changes|WCAG2ICT TF|2Q 2025|4Q 2025?|Planned|As the TF agrees on the analysis spreadsheet results, draft language changes will be developed.|
 |TF CfC for wide review|WCAG2ICT TF start|4Q 2025|4Q 2025|Planned|CfC to send to AG WG for approval to publish FPWD.|
 |CfC to publish FPWD|AG WG|4Q 2025|4Q 2025|Planned|Allowing 5 working days for the CfC.|
 |FPWD publication process|Facilitator, W3C staff|4Q 2025|4Q 2025|Planned|Develop communication with Shawn to accompany publication.|
