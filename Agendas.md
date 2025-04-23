@@ -1,6 +1,13 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
 
 # 2025 Agendas
+## 24 April
+* Announcements
+* [Issue #622: edit to note in 2.1.1 to make it more understandable](https://github.com/w3c/wcag2ict/issues/622)
+* [Issue #625: Need further clarity in the key term definition of "content (on and off the web)"](https://github.com/w3c/wcag2ict/issues/625)
+* Issue 627: 2.4.2 Page Titled [PR #626](https://github.com/w3c/wcag2ict/pull/626) 
+* [Analysis for SC language changes](https://docs.google.com/spreadsheets/d/1cRGxHxV0mBEI_rvcc2EXS9xcBanQjG6k/edit?gid=1726579776#gid=1726579776)
+
 ## 17 April
 * Announcements
 * PR to update WCAG2ICT overview page to incorporate our "explainer" content
