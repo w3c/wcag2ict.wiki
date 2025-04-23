@@ -1,6 +1,12 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 
 ## 2025
+### 24 April
+- Be familiar with [Issue #622: edit to note in 2.1.1 to make it more understandable](https://github.com/w3c/wcag2ict/issues/622) and the proposed changes to Note 1 in [PR 629](https://github.com/w3c/wcag2ict/pull/629). Changes can be viewed in-context in the section [Applying 2.1.1 Keyboard to Non-web Documents and Software](https://deploy-preview-629--wcag2ict.netlify.app/#applying-sc-2-1-1-keyboard-to-non-web-documents-and-software)
+- Be familiar with [Issue #625: Need further clarity in the key term definition of "content (on and off the web)"](https://github.com/w3c/wcag2ict/issues/625)
+- EN 301 549 topics - be familiar with the new proposed change to WCAG2ICT in [PR #626](https://github.com/w3c/wcag2ict/pull/626) regarding  [Issue 627: 2.4.2 Page Titled (RE: ERROR spotted in WCAG2ICT)](https://github.com/w3c/wcag2ict/issues/627)
+- Review the first 5 SC in the [Analysis for SC language changes](https://docs.google.com/spreadsheets/d/1cRGxHxV0mBEI_rvcc2EXS9xcBanQjG6k/edit?gid=1726579776#gid=1726579776) so we can have a discussion in the meeting.
+
 ### 17 April
 - Review proposal in [PR 1197](https://github.com/w3c/wai-website/pull/1197) to update the WCAG2ICT overview page to incorporate our "explainer" content. Link to [built proposal for WCAG2ICT overview](https://deploy-preview-1197--wai-website.netlify.app/standards-guidelines/wcag/non-web-ict/) page
 - EN 301 549 topics - be familiar with the two email threads regarding [2.4.2 Page Titled (RE: ERROR spotted in WCAG2ICT)](https://lists.w3.org/Archives/Public/public-wcag2ict-tf/2025Apr/subject.html) and [Issue #622](https://github.com/w3c/wcag2ict/issues/622) Edit to 2.1.1 Keyboard Note 1 to make it more understandable
