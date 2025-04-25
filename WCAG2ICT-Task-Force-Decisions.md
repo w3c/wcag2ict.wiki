@@ -6,6 +6,7 @@ WCAG2ICT Task Force decisions on this page are recorded as indicated in the [AG 
 * 24 April: [Accept the changes to 2.1.1 Keyboard Note 1, as proposed](https://www.w3.org/2025/04/24-wcag2ict-minutes.html#b4f5) in [PR 629](https://github.com/w3c/wcag2ict/pull/629)
 * 24 April: [Add note to key term "content" regarding 3rd party content as shown in the minutes above.](https://www.w3.org/2025/04/24-wcag2ict-minutes.html#79ec)
 * 24 April: [Add the note "For non-web software, content also includes the user interface." to the key term "content (on and off the web)"](https://www.w3.org/2025/04/24-wcag2ict-minutes.html#a343)
+* 10 April: [Proposed update to the WCAG2ICT Overview (PR 1197), with the changes to the PR agreed in today’s meeting, can be incorporated into the WAI website.](https://www.w3.org/2025/04/10-wcag2ict-minutes.html#3189)
 * 14 January: [CfC to send the work statement and "Explainer" outline to the AG WG for review and approval](https://lists.w3.org/Archives/Public/public-wcag2ict-tf/2025Jan/0010.html)
 * 9 January:  [Once all of the noted edits (from the meeting) have been incorporated into the work statement, it is ready to send to the AG WG for review and approval](https://www.w3.org/2025/01/09-wcag2ict-minutes#f90b)
 
