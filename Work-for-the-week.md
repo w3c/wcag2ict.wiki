@@ -1,6 +1,13 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 
 ## 2025
+## 1 May
+* Issue 627: 2.4.2 Page Titled [PR #626](https://github.com/w3c/wcag2ict/pull/626) 
+* Work through edits on [2.4.2 Page Title Issue 627 Google Doc](https://docs.google.com/document/d/1-U-EpohlWn5DzaG5kDGhuQIItYI5pCq_gCLFxLhcQH4/edit?tab=t.0#heading=h.gkkxafowxdeb)
+* Proposal 1 is Bruce’s PR contents 
+* Proposal 2 is an alternative proposal to follow EN 301 549’s application of this SC to non-web documents with the simple word substitution and an alternate word substitution/different language to be used only for non-web software.
+* [Analysis for SC language changes](https://docs.google.com/spreadsheets/d/1cRGxHxV0mBEI_rvcc2EXS9xcBanQjG6k/edit?gid=1726579776#gid=1726579776)
+
 ### 24 April
 - Be familiar with [Issue #622: edit to note in 2.1.1 to make it more understandable](https://github.com/w3c/wcag2ict/issues/622) and the proposed changes to Note 1 in [PR 629](https://github.com/w3c/wcag2ict/pull/629). Changes can be viewed in-context in the section [Applying 2.1.1 Keyboard to Non-web Documents and Software](https://deploy-preview-629--wcag2ict.netlify.app/#applying-sc-2-1-1-keyboard-to-non-web-documents-and-software)
 - Be familiar with [Issue #625: Need further clarity in the key term definition of "content (on and off the web)"](https://github.com/w3c/wcag2ict/issues/625)
