@@ -4,7 +4,9 @@ Welcome to the WCAG2ICT wiki.  This wiki will be used to track information regar
 
 * [WCAG2ICT Task Force page](https://www.w3.org/WAI/GL/task-forces/wcag2ict/)
 * [WCAG2ICT Work Statement](https://www.w3.org/WAI/GL/task-forces/wcag2ict/work-statement)
+* [WCAG2ICT Overview](https://www.w3.org/WAI/standards-guidelines/wcag/non-web-ict/)
 * [WCAG2ICT participants](https://www.w3.org/groups/tf/wcag2ict/participants)
+* [WCAG2ICT calendar](https://www.w3.org/groups/tf/wcag2ict/calendar/)
 * [WCAG2ICT surveys](https://www.w3.org/2002/09/wbs/55145/)
 
 ## Meetings
