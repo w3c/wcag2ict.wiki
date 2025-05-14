@@ -3,7 +3,7 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 # 2025 Agendas
 ## 15 May
 * Announcements
-* Survey results: Review proposed updates to 2.4.2 Page Titled
+* [Survey results: Review proposed updates to 2.4.2 Page Titled](https://www.w3.org/wbs/55145/WCAG2ICTMay8/results/)
 * [Analysis for SC language changes](https://docs.google.com/spreadsheets/d/1cRGxHxV0mBEI_rvcc2EXS9xcBanQjG6k/edit?gid=1726579776#gid=1726579776) (if time permits)
 
 ## 8 May
