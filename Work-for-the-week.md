@@ -1,6 +1,9 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 
 ## 2025
+## 15 May
+* Complete the survey [Review proposed updates to 2.4.2 Page Titled to address issue 627](https://www.w3.org/wbs/55145/WCAG2ICTMay8)
+
 ## 8 May
 * Issue 627: 2.4.2 Page Titled [PR #626](https://github.com/w3c/wcag2ict/pull/626) 
 * Work through edits on [2.4.2 Page Title Issue 627 Google Doc](https://docs.google.com/document/d/1-U-EpohlWn5DzaG5kDGhuQIItYI5pCq_gCLFxLhcQH4/edit?tab=t.0#heading=h.gkkxafowxdeb)
