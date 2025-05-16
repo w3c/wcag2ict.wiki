@@ -1,6 +1,10 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 
 ## 2025
+## 22 May
+* Complete the survey [Review proposed updates to 2.4.2 Page Titled to address issue 627](https://www.w3.org/wbs/55145/WCAG2ICTMay8)
+* Review the [WCAG2Mobile FPWD](https://www.w3.org/TR/wcag2mobile-22/) and see if you agree with comments posted in the WCAG2Mobile column of analysis spreadsheet.
+
 ## 15 May
 * Complete the survey [Review proposed updates to 2.4.2 Page Titled to address issue 627](https://www.w3.org/wbs/55145/WCAG2ICTMay8)
 
