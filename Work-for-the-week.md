@@ -2,7 +2,7 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 
 ## 2025
 ## 5 June
-* Review the [Bruce's proposed change to PR 633](https://github.com/w3c/wcag2ict/pull/633#issuecomment-2919669683) on the software guidance for 2.4.2 Page Titled. Put a Thumbs up if you agree with that change or thumbs down to leave as-is. If you want something else, add a comment to the PR.
+* Review [Bruce's proposed change to PR 633](https://github.com/w3c/wcag2ict/pull/633#issuecomment-2919669683) on the software guidance for 2.4.2 Page Titled. Put a Thumbs up if you agree with that change or thumbs down to leave as-is. If you want something else, add a comment to the PR.
 
 ## 29 May
 * Review the [WCAG2Mobile FPWD](https://www.w3.org/TR/wcag2mobile-22/) and see if you agree with comments posted in the "Notes/Comments
