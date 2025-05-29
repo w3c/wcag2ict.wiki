@@ -3,6 +3,13 @@ WCAG2ICT Task Force decisions on this page are recorded as indicated in the [AG 
 
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
 ## 2025
+
+* 29 May: [Do not have any notes for the newly created Non-web Software Titled criterion](https://www.w3.org/2025/05/29-wcag2ict-minutes.html#fc84)
+* 29 May: [Remove the closed functionality bullet for 2.4.2 Page Titled](https://www.w3.org/2025/05/29-wcag2ict-minutes.html#2243)
+* 22 May: Regarding 2.4.2 Page Titled - 
+    * [Use proposal 2 introductory verbiage replacing "This should not be applied" with "This success criterion is problematic to apply".](https://www.w3.org/2025/05/22-wcag2ict-minutes.html#f70b)
+    * [Use proposal 2 substituting "Named" with "Titled" in the short name.](https://www.w3.org/2025/05/22-wcag2ict-minutes.html#467b)
+* 15 May: [Use headings to denote non-web document vs. non-web software guidance where it makes it clearer - including for 2.4.2.](https://www.w3.org/2025/05/15-wcag2ict-minutes.html#42e4)
 * 24 April: [Accept the changes to 2.1.1 Keyboard Note 1, as proposed](https://www.w3.org/2025/04/24-wcag2ict-minutes.html#b4f5) in [PR 629](https://github.com/w3c/wcag2ict/pull/629)
 * 24 April: [Add note to key term "content" regarding 3rd party content as shown in the minutes above.](https://www.w3.org/2025/04/24-wcag2ict-minutes.html#79ec)
 * 24 April: [Add the note "For non-web software, content also includes the user interface." to the key term "content (on and off the web)"](https://www.w3.org/2025/04/24-wcag2ict-minutes.html#a343)
