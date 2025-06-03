@@ -1,6 +1,12 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
 
 # 2025 Agendas
+## 5 June
+* Announcements
+* [Survey results: Review proposed updates to 2.4.2 Page Titled](https://www.w3.org/wbs/55145/WCAG2ICTMay8/results/)
+* In order to move 2.4.2 for WCAG2ICT discussion forward, please propose alternatives to proposal two regarding non web documents.
+* [Analysis for SC language changes](https://docs.google.com/spreadsheets/d/1cRGxHxV0mBEI_rvcc2EXS9xcBanQjG6k/edit?gid=1726579776#gid=1726579776) (if time permits)
+
 ## 29 May
 * Announcements
 * [Survey results: Review proposed updates to 2.4.2 Page Titled](https://www.w3.org/wbs/55145/WCAG2ICTMay8/results/)
