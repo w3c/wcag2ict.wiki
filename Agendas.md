@@ -4,6 +4,7 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 ## 5 June
 * Announcements
 * [Survey results: Review proposed updates to 2.4.2 Page Titled](https://www.w3.org/wbs/55145/WCAG2ICTMay8/results/)
+* Edits to work on for EN 301 549
 * [Analysis for SC language changes](https://docs.google.com/spreadsheets/d/1cRGxHxV0mBEI_rvcc2EXS9xcBanQjG6k/edit?gid=1726579776#gid=1726579776) (if time permits) 
 
 ## 29 May
