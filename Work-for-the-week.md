@@ -3,6 +3,7 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 ## 2025
 
 ## 12 June
+This week we'll be approving changes to address several open issues. Many would have an effect on language in the EN 301 549.
 * Review the proposed changes in [PR 632](https://github.com/w3c/wcag2ict/pull/632) which is to solve [issue 605](https://github.com/w3c/wcag2ict/issues/605). See the in-context word replacement change to [4.1.2 Name, Role, Value](https://deploy-preview-632--wcag2ict.netlify.app/#applying-sc-4-1-2-name-role-value-to-non-web-documents-and-software).
 * Review the two proposals in [PR 681](https://github.com/w3c/wcag2ict/pull/681) and [PR 682](https://github.com/w3c/wcag2ict/pull/682) to eliminate "must" from the the note use in the four SCs per [issue 680](https://github.com/w3c/wcag2ict/issue/680).
 * Proposals in 681 and 682 were changed to make these notes exactly the same in all four SCs (like it is the same in WCAG) per [issue 683](https://github.com/w3c/wcag2ict/issue/683). Review [PR 683](https://github.com/w3c/wcag2ict/pull/683) and [PR 685](https://github.com/w3c/wcag2ict/pull/685). You can read the in-context changes in the built documents linked in the PRs.
