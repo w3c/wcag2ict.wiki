@@ -3,7 +3,8 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 # 2025 Agendas
 ## 12 June
 * Announcements
-* PR Reviews (see [work for the week](https://github.com/w3c/wcag2ict/wiki/work-for-the-week) for the list)
+* PR proposal approvals (see [work for the week](https://github.com/w3c/wcag2ict/wiki/work-for-the-week) for the list)
+
 ## 5 June
 * Announcements
 * [Survey results: Review proposed updates to 2.4.2 Page Titled](https://www.w3.org/wbs/55145/WCAG2ICTMay8/results/)
