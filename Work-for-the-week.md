@@ -1,8 +1,15 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 
 ## 2025
-## 5 June
 
+## 12 June
+* Review the proposed changes in [PR 632](https://github.com/w3c/wcag2ict/pull/632) which is to solve [issue 605](https://github.com/w3c/wcag2ict/issues/605).
+* Review the two proposals in [PR 681](https://github.com/w3c/wcag2ict/pull/681) and [PR 682](https://github.com/w3c/wcag2ict/pull/682) to eliminate "must" from the the note use in the four SCs per [issue 680](https://github.com/w3c/wcag2ict/issue/680).
+* Proposals in 681 and 682 were changed to make these notes exactly the same in all four SCs (like it is the same in WCAG) per [issue 683](https://github.com/w3c/wcag2ict/issue/683). Review [PR 683]() and [PR 685]().
+* Review edits made to 3.2.3 Consistent Navigation in [PR 687](https://github.com/w3c/wcag2ict/pull/687) per [issue 686](https://github.com/w3c/wcag2ict/issue/686). See in-context changes to [3.2.3 Consistent Navigation](https://deploy-preview-687--wcag2ict.netlify.app/#applying-sc-3-2-3-consistent-navigation-to-non-web-documents-and-software).
+* Review [PR 688](https://github.com/w3c/wcag2ict/pull/688) edits to make "closed functionality" uses more consistent per [issue 614](https://github.com/w3c/wcag2ict/issue/614)
+
+## 5 June
 * [Survey results: Review proposed updates to 2.4.2 Page Titled](https://www.w3.org/wbs/55145/WCAG2ICTMay8/results/)
 * In order to move 2.4.2 for WCAG2ICT discussion forward, please propose alternatives to proposal two regarding non web documents.
 * Review [Bruce's proposed change to PR 633](https://github.com/w3c/wcag2ict/pull/633#issuecomment-2919669683) on the software guidance for 2.4.2 Page Titled. Put a Thumbs up if you agree with that change or thumbs down to leave as-is. If you want something else, add a comment to the PR.
