@@ -3,11 +3,13 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 ## 2025
 
 ## 19 June
-* Review the proposed changes in [PR 632](https://github.com/w3c/wcag2ict/pull/632) which is to solve [issue 605](https://github.com/w3c/wcag2ict/issues/605). See the in-context word replacement change to [4.1.2 Name, Role, Value](https://deploy-preview-632--wcag2ict.netlify.app/#applying-sc-4-1-2-name-role-value-to-non-web-documents-and-software).
-* Review the proposed changes in [issue #689](https://github.com/w3c/wcag2ict/pull/689) which are various language clean-up items documented in [Issue 618](https://github.com/w3c/wcag2ict/issues/618).
-* Review proposed changes in [PR 697](https://github.com/w3c/wcag2ict/pull/697) to address [Issue 696: 2.2.2 Pause, stop, hide: Note 5 should provide the full info about the WCAG 2.2 Intent section](https://github.com/w3c/wcag2ict/issues/696)
-* Review [proposed TF answer](https://github.com/w3c/wcag2ict/issues/620#issuecomment-2963514062) to [Issue 620](https://github.com/w3c/wcag2ict/issues/620).
-* Review proposed changes in [PR 698](https://github.com/w3c/wcag2ict/pull/698) to address [Issue 605: Revise word substitution in glossary "target"](https://github.com/w3c/wcag2ict/issues/606)
+|Issue|Description|PR #|Task|
+|-----|-----------|--|----|
+|[620](https://github.com/w3c/wcag2ict/issues/620)|Closed functionality|No PR needed|Review [draft TF answer](https://github.com/w3c/wcag2ict/issues/620#issuecomment-2963514062). Is it sufficient?|
+|[696](https://github.com/w3c/wcag2ict/issues/696)|2.2.2 Pause, stop, hide: Note 5 should provide the full info about the WCAG 2.2 Intent section|[697](https://github.com/w3c/wcag2ict/pull/697)|Review for merging|
+|[618](https://github.com/w3c/wcag2ict/issues/618)|[Editorial issues (mostly consistency) within the WCAG2ICT language|[689](https://github.com/w3c/wcag2ict/pull/689)|Review for merging|
+|[605](https://github.com/w3c/wcag2ict/issues/605)|Name, Role, Value: clarify that non-web software does not have a user agent|[632](https://github.com/w3c/wcag2ict/pull/632)|Review for merging|
+|[606](https://github.com/w3c/wcag2ict/issues/606)|Revise word substitution in glossary "target"|[698](https://github.com/w3c/wcag2ict/pull/698)|Review for merging|
 
 ## 12 June
 This week we'll be approving changes to address several open issues. Many would have an effect on language in the EN 301 549.
