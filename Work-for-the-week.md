@@ -3,6 +3,7 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 ## 2025
 
 ## 19 June
+Do the review tasks for this week to help EN 301 549 work and close out some of our older issues. 
 |Issue|Description|PR #|Task|
 |-----|-----------|--|----|
 |[620](https://github.com/w3c/wcag2ict/issues/620)|Closed functionality|No PR needed|Review [draft TF answer](https://github.com/w3c/wcag2ict/issues/620#issuecomment-2963514062). Is it sufficient?|
