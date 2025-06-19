@@ -4,7 +4,7 @@ WCAG2ICT Task Force decisions on this page are recorded as indicated in the [AG 
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
 ## 2025
 * 19 June: [To resolve issue 620, use the proposed answer, as-is](https://www.w3.org/2025/06/19-wcag2ict-minutes.html#9698)
-* 19 June: [To resolve issue 686, merge PR 697, as-is](https://www.w3.org/2025/06/19-wcag2ict-minutes.html#fe82)
+* 19 June: [To resolve issue 686, merge PR 697, as-is](https://www.w3.org/2025/06/19-wcag2ict-minutes.html#fe82) (NOTE: Typo of issue number in resolution - Issue resolved was 696.)
 * 19 June: [To resolve issue 618, merge PR 689, as-is](https://www.w3.org/2025/06/19-wcag2ict-minutes.html#3108)
 * 19 June: [To resolve issue 605, merge PR 632, as-is](https://www.w3.org/2025/06/19-wcag2ict-minutes.html#2b59)
 * 19 June: [To resolve issue 606, merge PR 698, as-is](https://www.w3.org/2025/06/19-wcag2ict-minutes.html#b9a4)
