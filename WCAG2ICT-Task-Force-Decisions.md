@@ -3,7 +3,14 @@ WCAG2ICT Task Force decisions on this page are recorded as indicated in the [AG 
 
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
 ## 2025
-
+* 19 June: [To resolve issue 620, use the proposed answer, as-is](https://www.w3.org/2025/06/19-wcag2ict-minutes.html#9698)
+* 19 June: [To resolve issue 686, merge PR 697, as-is](https://www.w3.org/2025/06/19-wcag2ict-minutes.html#fe82)
+* 19 June: [To resolve issue 618, merge PR 689, as-is](https://www.w3.org/2025/06/19-wcag2ict-minutes.html#3108)
+* 19 June: [To resolve issue 605, merge PR 632, as-is](https://www.w3.org/2025/06/19-wcag2ict-minutes.html#2b59)
+* 19 June: [To resolve issue 606, merge PR 698, as-is](https://www.w3.org/2025/06/19-wcag2ict-minutes.html#b9a4)
+* 12 June: [To replace "must" with "it would be necessary for" in SCs 1.4.2, 2.1.2, 2.2.2, and 2.3.1](https://www.w3.org/2025/06/12-wcag2ict-minutes.html#cb09)
+* 12 June: [Word replacement language use proposal 2 changing "word "must"" to "normative term "must"".](https://www.w3.org/2025/06/12-wcag2ict-minutes.html#abee)
+* 12 June: [Update SC 3.2.3 with changes from PR 687.](https://www.w3.org/2025/06/12-wcag2ict-minutes.html#080b)
 * 29 May: [Do not have any notes for the newly created Non-web Software Titled criterion](https://www.w3.org/2025/05/29-wcag2ict-minutes.html#fc84)
 * 29 May: [Remove the closed functionality bullet for 2.4.2 Page Titled](https://www.w3.org/2025/05/29-wcag2ict-minutes.html#2243)
 * 22 May: Regarding 2.4.2 Page Titled - 
