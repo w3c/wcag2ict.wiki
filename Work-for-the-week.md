@@ -6,7 +6,7 @@ Do the review tasks for this week to finish items  EN 301 549 work.
 |Issue|Description|PR #|Task|
 |-----|-----------|--|----|
 |[612](https://github.com/w3c/wcag2ict/issues/612)|2.5.7 Dragging Movements - "underlying platform software" vs "user agent or platform software"|In progress|Review for merging|
-|[691](https://github.com/w3c/wcag2ict/issues/691)|Differences between 2.1.1 keyboard guidance in WCAG2ICT and EN 301 549 content in clause 11.2.1.1 Keyboard|Needs discussion first|Read the issue and comments thus so we can discuss and decide what should be done for this SC.
+|[691](https://github.com/w3c/wcag2ict/issues/691)|Differences between 2.1.1 keyboard guidance in WCAG2ICT and EN 301 549 content in clause 11.2.1.1 Keyboard|Needs discussion first|Read the issue and its comments so we can discuss and decide what should be done for this SC.
 |[692](https://github.com/w3c/wcag2ict/issues/692)|2.1.1 Keyboard - notes seem to only apply to software but not noted that way|In progress|Review for merging|
 |[695](https://github.com/w3c/wcag2ict/issues/695)|1.4.10 Reflow: Note 7 applies to non-web documents and to software but is listed under non-web software parenthetic]|In progress|Review for merging|
 
