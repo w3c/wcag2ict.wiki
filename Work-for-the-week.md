@@ -11,7 +11,7 @@ Do the review tasks for this week to finish items  EN 301 549 work.
 |[695](https://github.com/w3c/wcag2ict/issues/695)|1.4.10 Reflow: Note 7 applies to non-web documents and to software but is listed under non-web software parenthetic]|Needs discussion first|Review the two proposals in the issue and decide which one you prefer.|
 |[702](https://github.com/w3c/wcag2ict/issues/702)|1.3.1: The EN 301 549 added a note for non-web documents we should consider including in WCAG2ICT|Needs discussion|Review the note the EN added for non-web documents and be ready to state whether WCAG2ICT should include it.|
 |[704](https://github.com/w3c/wcag2ict/issues/704)|1.4.4 Resize Text: EN 301 549 did not incorporate our updated notes|Needs discussion first|Read the issue so we can discuss and decide what should be done for this SC.|
-|[707](https://github.com/w3c/wcag2ict/issues/707)|Add in "non-web" where needed for consistency with the EN 301 549|[PR 707](https://github.com/w3c/wcag2ict/issues/707)|Review for merging|
+|[707](https://github.com/w3c/wcag2ict/issues/707)|Add in "non-web" where needed for consistency with the EN 301 549|[PR 694](https://github.com/w3c/wcag2ict/pull/694)|Review for merging|
 
 ## 19 June
 Do the review tasks for this week to help EN 301 549 work and close out some of our older issues. 
