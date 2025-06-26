@@ -7,7 +7,7 @@ Do the review tasks for this week to finish items  EN 301 549 work.
 |-----|-----------|--|----|
 |[612](https://github.com/w3c/wcag2ict/issues/612)|2.5.7 Dragging Movements - "underlying platform software" vs "user agent or platform software"|In progress|Review for merging|
 |[691](https://github.com/w3c/wcag2ict/issues/691)|Differences between 2.1.1 keyboard guidance in WCAG2ICT and EN 301 549 content in clause 11.2.1.1 Keyboard|Needs discussion first|Read the issue and its comments so we can discuss and decide what should be done for this SC.
-|[692](https://github.com/w3c/wcag2ict/issues/692)|2.1.1 Keyboard - notes seem to only apply to software but not noted that way|In progress|Review for merging|
+|[692](https://github.com/w3c/wcag2ict/issues/692)|2.1.1 Keyboard - notes seem to only apply to software but not noted that way|[PR 703](https://github.com/w3c/wcag2ict/pull/703)|Review for merging|
 |[695](https://github.com/w3c/wcag2ict/issues/695)|1.4.10 Reflow: Note 7 applies to non-web documents and to software but is listed under non-web software parenthetic]|Needs discussion first|Review the two proposals in the issue and decide which one you prefer.|
 |[702](https://github.com/w3c/wcag2ict/issues/702)|1.3.1: The EN 301 549 added a note for non-web documents we should consider including in WCAG2ICT|Needs discussion|Review the note the EN added for non-web documents and be ready to state whether WCAG2ICT should include it.|
 |[704](https://github.com/w3c/wcag2ict/issues/704)|1.4.4 Resize Text: EN 301 549 did not incorporate our updated notes|Needs discussion first|Read the issue so we can discuss and decide what should be done for this SC.|
