@@ -2,7 +2,7 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 
 ## 2025
 ## 3 July
-Do the review tasks for this week to finish items  EN 301 549 work.
+Do the review tasks for this week to finish items for the EN 301 549 work.
 |Issue|Description|PR #|Task|
 |-----|-----------|--|----|
 |[612](https://github.com/w3c/wcag2ict/issues/612)|2.5.7 Dragging Movements - "underlying platform software" vs "user agent or platform software"|In progress|Review for merging|
@@ -13,7 +13,7 @@ Do the review tasks for this week to finish items  EN 301 549 work.
 |[706](https://github.com/w3c/wcag2ict/issues/706)|3.1.2 Language of Parts: EN 301 549 has an extra note for non-web docs - do we need it in WCAG2ICT?|[PR 714](https://github.com/w3c/wcag2ict/pull/714)|Review the [three alternate proposals](https://deploy-preview-714--wcag2ict.netlify.app/#applying-sc-3-1-2-language-of-parts-to-non-web-documents-and-software) (located after Note 1 and identified as editor's notes for now) and choose which to merge or suggest further changes in the PR.|
 
 ## 26 June
-Do the review tasks for this week to finish items  EN 301 549 work.
+Do the review tasks for this week to finish items for the EN 301 549 work.
 |Issue|Description|PR #|Task|
 |-----|-----------|--|----|
 |[612](https://github.com/w3c/wcag2ict/issues/612)|2.5.7 Dragging Movements - "underlying platform software" vs "user agent or platform software"|In progress|Review for merging|
