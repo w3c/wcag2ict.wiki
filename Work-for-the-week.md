@@ -6,7 +6,7 @@ Do the review tasks for this week to finish items for the EN 301 549 work.
 |Issue|Description|PR #|Task|
 |-----|-----------|--|----|
 |[612](https://github.com/w3c/wcag2ict/issues/612)|2.5.7 Dragging Movements - "underlying platform software" vs "user agent or platform software"|In progress|Review for merging|
-|[691](https://github.com/w3c/wcag2ict/issues/691)|Differences between 2.1.1 keyboard guidance in WCAG2ICT (2 different notes) and EN 301 549 content in clause 11.2.1.1 Keyboard|Needs discussion first|Read the issue and its comments so we can discuss and decide what should be done for this SC.|
+|[691](https://github.com/w3c/wcag2ict/issues/691)|Differences between 2.1.1 keyboard guidance in WCAG2ICT and EN 301 549 content in clause 11.2.1.1 Keyboard|Needs discussion first|Read the issue and its comments so we can discuss and decide what should be done for this SC. This involves multiple notes, and we had previously only discussed one of them.|
 |[702](https://github.com/w3c/wcag2ict/issues/702)|1.3.1: The EN 301 549 added a note for non-web documents we should consider including in WCAG2ICT|[PR 715](https://github.com/w3c/wcag2ict/pull/715)|Review the note the EN added for non-web documents and be ready to state whether WCAG2ICT should include it.|
 |[704](https://github.com/w3c/wcag2ict/issues/704)|1.4.4 Resize Text: EN 301 549 did not incorporate our updated notes|Needs discussion first|Read the issue so we can discuss and decide what should be done for this SC.|
 |[705](https://github.com/w3c/wcag2ict/issues/705)|2.5.2 Pointer Cancellation: EN 301 549 made adjustments to WCAG2ICT's Note 3 that we may want to incorporate|[PR 717](https://github.com/w3c/wcag2ict/pull/717)|Purely editorial, can merge once reviewed by editors.|
