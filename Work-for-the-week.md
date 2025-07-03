@@ -1,6 +1,17 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 
 ## 2025
+
+### 10 July
+Do the review tasks for this week to finish items for the EN 301 549 work.
+|Issue|Description|PR #|Task|
+|-----|-----------|--|----|
+|[605](https://github.com/w3c/wcag2ict/issues/605)|4.1.2 Name, Role, Value: clarify that non-web software does not have a user agent|[merged PR 632](https://github.com/w3c/wcag2ict/pull/632)|Read [Gregg's comment](https://github.com/w3c/wcag2ict/issues/605#issuecomment-3028826783) for reopening this issue and be ready to make a determination on whether further change is needed.|
+|[612](https://github.com/w3c/wcag2ict/issues/612)|2.5.7 Dragging Movements - "underlying platform software" vs "user agent or platform software"|In progress|Review for merging|
+|[691](https://github.com/w3c/wcag2ict/issues/691)|Differences between 2.1.1 keyboard guidance in WCAG2ICT and EN 301 549 content in clause 11.2.1.1 Keyboard|[PR 718 has proposals](https://github.com/w3c/wcag2ict/pull/718)|3 parts: 1) Note 1 we are close on and PR was updated to reflect what we agreed on 3 July, but concern around the term "keystrokes" may require additional changes. If you have suggested alternate language, add to the issue or the PR.  2) 3 proposals to review in the PR - for a Note 2 or splitting it into Notes 2 and 3. 3) Possible scoping language on the applicability of the SC which was discussed in the issue comments and in the PR as Intro language Proposals 1 through 3.|
+|[704](https://github.com/w3c/wcag2ict/issues/704)|1.4.4 Resize Text: EN 301 549 did not incorporate our updated notes|Needs discussion first|Read the issue so we can discuss and decide what should be done for this SC. Here's some history on the changes: [Google doc developing changes](https://docs.google.com/document/d/1p5EX9d5Q9L1CghcECjPMVqIBxg4UJUZ5U3A3EZhNxUQ/edit?tab=t.0#heading=h.gjdjsl6m9xn0) and [Issue 4 regarding text resizing on mobile](https://github.com/w3c/wcag2ict/issues/4#issuecomment-2183357940)|
+|[706](https://github.com/w3c/wcag2ict/issues/706)|3.1.2 Language of Parts: EN 301 549 has an extra note for non-web docs - do we need it in WCAG2ICT?|[PR 714](https://github.com/w3c/wcag2ict/pull/714)|Review the [three alternate proposals](https://deploy-preview-714--wcag2ict.netlify.app/#applying-sc-3-1-2-language-of-parts-to-non-web-documents-and-software) (located after Note 1 and identified as editor's notes for now) and choose which to merge or suggest further changes in the PR.|
+
 ### 3 July
 Do the review tasks for this week to finish items for the EN 301 549 work.
 |Issue|Description|PR #|Task|
