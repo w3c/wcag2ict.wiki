@@ -4,6 +4,8 @@ WCAG2ICT Task Force decisions on this page are recorded as indicated in the [AG 
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
 ## 2025
 
+* 3 July: [Add the proposed Note 1 for non-web documents to SC 1.3.1, as-is](https://www.w3.org/2025/07/03-wcag2ict-minutes.html#50f9)
+* 3 July: [Modify Note 1 of 2.1.1 Keyboard to the text noted in IRC above](https://www.w3.org/2025/07/03-wcag2ict-minutes.html#5538). There may still be a tweak to the language regarding use of "keystroke" and the group is searching for a better term.
 * 26 June: [Add in “non-web” in front of “document” per PR 694 to make WCAG2ICT consistent with the EN 301 549](https://www.w3.org/2025/06/26-wcag2ict-minutes.html#4276)
 * 26 June: [For 1.4.10 Reflow, implement proposal 1 in Issue 695, as-is](https://www.w3.org/2025/06/26-wcag2ict-minutes.html#5fe9)
 * 19 June: [To resolve issue 620, use the proposed answer, as-is](https://www.w3.org/2025/06/19-wcag2ict-minutes.html#9698)
