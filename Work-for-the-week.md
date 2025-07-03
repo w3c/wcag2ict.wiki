@@ -1,7 +1,7 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 
 ## 2025
-## 3 July
+### 3 July
 Do the review tasks for this week to finish items for the EN 301 549 work.
 |Issue|Description|PR #|Task|
 |-----|-----------|--|----|
@@ -13,7 +13,7 @@ Do the review tasks for this week to finish items for the EN 301 549 work.
 |[705](https://github.com/w3c/wcag2ict/issues/705)|2.5.2 Pointer Cancellation: EN 301 549 made adjustments to WCAG2ICT's Note 3 that we may want to incorporate|[PR 717](https://github.com/w3c/wcag2ict/pull/717)|Purely editorial, can merge once reviewed by editors.|
 |[706](https://github.com/w3c/wcag2ict/issues/706)|3.1.2 Language of Parts: EN 301 549 has an extra note for non-web docs - do we need it in WCAG2ICT?|[PR 714](https://github.com/w3c/wcag2ict/pull/714)|Review the [three alternate proposals](https://deploy-preview-714--wcag2ict.netlify.app/#applying-sc-3-1-2-language-of-parts-to-non-web-documents-and-software) (located after Note 1 and identified as editor's notes for now) and choose which to merge or suggest further changes in the PR.|
 
-## 26 June
+### 26 June
 Do the review tasks for this week to finish items for the EN 301 549 work.
 |Issue|Description|PR #|Task|
 |-----|-----------|--|----|
@@ -25,7 +25,7 @@ Do the review tasks for this week to finish items for the EN 301 549 work.
 |[704](https://github.com/w3c/wcag2ict/issues/704)|1.4.4 Resize Text: EN 301 549 did not incorporate our updated notes|Needs discussion first|Read the issue so we can discuss and decide what should be done for this SC.|
 |[707](https://github.com/w3c/wcag2ict/issues/707)|Add in "non-web" where needed for consistency with the EN 301 549|[PR 694](https://github.com/w3c/wcag2ict/pull/694)|Review for merging|
 
-## 19 June
+### 19 June
 Do the review tasks for this week to help EN 301 549 work and close out some of our older issues. 
 |Issue|Description|PR #|Task|
 |-----|-----------|--|----|
@@ -35,7 +35,7 @@ Do the review tasks for this week to help EN 301 549 work and close out some of 
 |[605](https://github.com/w3c/wcag2ict/issues/605)|Name, Role, Value: clarify that non-web software does not have a user agent|[632](https://github.com/w3c/wcag2ict/pull/632)|Review for merging|
 |[606](https://github.com/w3c/wcag2ict/issues/606)|Revise word substitution in glossary "target"|[698](https://github.com/w3c/wcag2ict/pull/698)|Review for merging|
 
-## 12 June
+### 12 June
 This week we'll be approving changes to address several open issues. Many would have an effect on language in the EN 301 549.
 * Review the proposed changes in [PR 632](https://github.com/w3c/wcag2ict/pull/632) which is to solve [issue 605](https://github.com/w3c/wcag2ict/issues/605). See the in-context word replacement change to [4.1.2 Name, Role, Value](https://deploy-preview-632--wcag2ict.netlify.app/#applying-sc-4-1-2-name-role-value-to-non-web-documents-and-software).
 * Review the two proposals in [PR 681](https://github.com/w3c/wcag2ict/pull/681) and [PR 682](https://github.com/w3c/wcag2ict/pull/682) to eliminate "must" from the the note use in the four SCs per [issue 680](https://github.com/w3c/wcag2ict/issue/680).
@@ -43,33 +43,33 @@ This week we'll be approving changes to address several open issues. Many would 
 * Review edits made to 3.2.3 Consistent Navigation in [PR 687](https://github.com/w3c/wcag2ict/pull/687) per [issue 686](https://github.com/w3c/wcag2ict/issue/686). See in-context changes to [3.2.3 Consistent Navigation](https://deploy-preview-687--wcag2ict.netlify.app/#applying-sc-3-2-3-consistent-navigation-to-non-web-documents-and-software).
 * Review [PR 688](https://github.com/w3c/wcag2ict/pull/688) edits to make "closed functionality" uses more consistent per [issue 614](https://github.com/w3c/wcag2ict/issue/614)
 
-## 5 June
+### 5 June
 * [Survey results: Review proposed updates to 2.4.2 Page Titled](https://www.w3.org/wbs/55145/WCAG2ICTMay8/results/)
 * In order to move 2.4.2 for WCAG2ICT discussion forward, please propose alternatives to proposal two regarding non web documents.
 * Review [Bruce's proposed change to PR 633](https://github.com/w3c/wcag2ict/pull/633#issuecomment-2919669683) on the software guidance for 2.4.2 Page Titled. Put a Thumbs up if you agree with that change or thumbs down to leave as-is. If you want something else, add a comment to the PR.
 * [Analysis for SC language changes](https://docs.google.com/spreadsheets/d/1cRGxHxV0mBEI_rvcc2EXS9xcBanQjG6k/edit?gid=1726579776#gid=1726579776) (if time permits)
 * WCAG2Mobile: Draft feedback issues have been opened on https://github.com/w3c/wcag2ict/issues, please add your comments on these issues moving forward. We will gather feedback and move these issues to WCAG2Mobile as appropriate. 
 
-## 29 May
+### 29 May
 * Review the [WCAG2Mobile FPWD](https://www.w3.org/TR/wcag2mobile-22/) and see if you agree with comments posted in the "Notes/Comments
 for the WCAG2Mobile FPWD" column of [analysis spreadsheet](https://docs.google.com/spreadsheets/d/1cRGxHxV0mBEI_rvcc2EXS9xcBanQjG6k/edit?gid=1726579776#gid=1726579776).
 
-## 22 May
+### 22 May
 * Complete the survey [Review proposed updates to 2.4.2 Page Titled to address issue 627](https://www.w3.org/wbs/55145/WCAG2ICTMay8)
 * Review the [WCAG2Mobile FPWD](https://www.w3.org/TR/wcag2mobile-22/) and see if you agree with comments posted in the "Notes/Comments
 for the WCAG2Mobile FPWD" column of [analysis spreadsheet](https://docs.google.com/spreadsheets/d/1cRGxHxV0mBEI_rvcc2EXS9xcBanQjG6k/edit?gid=1726579776#gid=1726579776).
 
-## 15 May
+### 15 May
 * Complete the survey [Review proposed updates to 2.4.2 Page Titled to address issue 627](https://www.w3.org/wbs/55145/WCAG2ICTMay8)
 
-## 8 May
+### 8 May
 * Issue 627: 2.4.2 Page Titled [PR #626](https://github.com/w3c/wcag2ict/pull/626) 
 * Work through edits on [2.4.2 Page Title Issue 627 Google Doc](https://docs.google.com/document/d/1-U-EpohlWn5DzaG5kDGhuQIItYI5pCq_gCLFxLhcQH4/edit?tab=t.0#heading=h.gkkxafowxdeb)
 * Proposal 1 is Bruce’s PR contents 
 * Proposal 2 is an alternative proposal to follow EN 301 549’s application of this SC to non-web documents with the simple word substitution and an alternate word substitution/different language to be used only for non-web software.
 * [Analysis for SC language changes](https://docs.google.com/spreadsheets/d/1cRGxHxV0mBEI_rvcc2EXS9xcBanQjG6k/edit?gid=1726579776#gid=1726579776)
 
-## 1 May
+### 1 May
 * Issue 627: 2.4.2 Page Titled [PR #626](https://github.com/w3c/wcag2ict/pull/626) 
 * Work through edits on [2.4.2 Page Title Issue 627 Google Doc](https://docs.google.com/document/d/1-U-EpohlWn5DzaG5kDGhuQIItYI5pCq_gCLFxLhcQH4/edit?tab=t.0#heading=h.gkkxafowxdeb)
 * Proposal 1 is Bruce’s PR contents 
