@@ -1,21 +1,25 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
 
 # 2025 Agendas
+## 10 July
+* Announcements
+* PR proposal approvals and discussion items (see [work for the week](https://github.com/w3c/wcag2ict/wiki/work-for-the-week#10-july) for the list)
+
 ## 3 July
 * Announcements
-* PR proposal approvals and discussion items (see [work for the week](https://github.com/w3c/wcag2ict/wiki/work-for-the-week) for the list)
+* PR proposal approvals and discussion items (see [work for the week](https://github.com/w3c/wcag2ict/wiki/work-for-the-week#3-july) for the list)
 
 ## 26 June
 * Announcements
-* PR proposal approvals (see [work for the week](https://github.com/w3c/wcag2ict/wiki/work-for-the-week) for the list)
+* PR proposal approvals (see [work for the week](https://github.com/w3c/wcag2ict/wiki/work-for-the-week#26-june) for the list)
 
 ## 19 June
 * Announcements
-* PR proposal approvals (see [work for the week](https://github.com/w3c/wcag2ict/wiki/work-for-the-week) for the list)
+* PR proposal approvals (see [work for the week](https://github.com/w3c/wcag2ict/wiki/work-for-the-week#19-june) for the list)
 
 ## 12 June
 * Announcements
-* PR proposal approvals (see [work for the week](https://github.com/w3c/wcag2ict/wiki/work-for-the-week) for the list)
+* PR proposal approvals (see [work for the week](https://github.com/w3c/wcag2ict/wiki/work-for-the-week#12-june) for the list)
 
 ## 5 June
 * Announcements
