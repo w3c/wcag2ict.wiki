@@ -1,6 +1,12 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 
 ## 2025
+### 24 July
+Do the review tasks for this week to finish items for the EN 301 549 work.
+|Issue|Description|PR #|Task|
+|-----|-----------|--|----|
+|[704](https://github.com/w3c/wcag2ict/issues/704)|1.4.4 Resize Text: EN 301 549 did not incorporate our updated notes|Needs discussion first|Read the issue so we can discuss and decide what should be done for this SC. Here's some history on the changes: [Google doc developing changes](https://docs.google.com/document/d/1p5EX9d5Q9L1CghcECjPMVqIBxg4UJUZ5U3A3EZhNxUQ/edit?tab=t.0#heading=h.gjdjsl6m9xn0) and [Issue 4 regarding text resizing on mobile](https://github.com/w3c/wcag2ict/issues/4#issuecomment-2183357940)|
+
 ### 17 July
 Do the review tasks for this week to finish items for the EN 301 549 work.
 |Issue|Description|PR #|Task|
