@@ -4,6 +4,9 @@ WCAG2ICT Task Force decisions on this page are recorded as indicated in the [AG 
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
 ## 2025
 
+* 17 July: [Adjust PR 723 to consolidate non-web software notes together for SCs 2.4.1, 2.4.5, 3.2.3, and 3.2.4 and merge into editor's draft](https://www.w3.org/2025/07/17-wcag2ict-minutes.html#09f4)
+* 17 July: [Update Proposal 1 in PR 714 as noted above, and add this new note to SC 3.1.2](https://www.w3.org/2025/07/17-wcag2ict-minutes.html#c0f4)
+* 17 July: [To incorporate Proposal 3 in PR 718 into SC 2.1.1 as-updated in the meeting.](https://www.w3.org/2025/07/17-wcag2ict-minutes.html#5d0f)
 * 10 July: [Merge editorial PRs 701 and 722 into the editor’s draft, as-is](https://www.w3.org/2025/07/10-wcag2ict-minutes.html#f19d)
 * 10 July: [For SC 4.1.2 - Make bolding changes noted above to PR 721 and then merge.](https://www.w3.org/2025/07/10-wcag2ict-minutes.html#a4c3)
 * 3 July: [Add the proposed Note 1 for non-web documents to SC 1.3.1, as-is](https://www.w3.org/2025/07/03-wcag2ict-minutes.html#50f9)
