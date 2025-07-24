@@ -4,6 +4,8 @@ WCAG2ICT Task Force decisions on this page are recorded as indicated in the [AG 
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
 ## 2025
 
+* 24 July: [Incorporate PR 734, making use of "underlying platform software" and "user agent or other platform software" consistent throughout](https://www.w3.org/2025/07/24-wcag2ict-minutes.html#8f57)
+* 24 July: [For 2.1.1 Keyboard, incorporate Proposal 4 into the editor's draft, as-is](https://www.w3.org/2025/07/24-wcag2ict-minutes.html#4c69)
 * 17 July: [Adjust PR 723 to consolidate non-web software notes together for SCs 2.4.1, 2.4.5, 3.2.3, and 3.2.4 and merge into editor's draft](https://www.w3.org/2025/07/17-wcag2ict-minutes.html#09f4)
 * 17 July: [Update Proposal 1 in PR 714 as noted above, and add this new note to SC 3.1.2](https://www.w3.org/2025/07/17-wcag2ict-minutes.html#c0f4)
 * 17 July: [To incorporate Proposal 3 in PR 718 into SC 2.1.1 as-updated in the meeting.](https://www.w3.org/2025/07/17-wcag2ict-minutes.html#5d0f)
