@@ -2,11 +2,11 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 
 ## 2025
 ### 24 July
-Do the review tasks for this week to finish items for the EN 301 549 work.
+Do the review tasks for this week to finish items for the EN 301 549 work. Please add comments to the PRs or issues so we have some of the discussion outside of the meeting to reach quicker resolutions.
 |Issue|Description|PR #|Task|
 |-----|-----------|--|----|
-|[704](https://github.com/w3c/wcag2ict/issues/704)|1.4.4 Resize Text: EN 301 549 did not incorporate our updated notes|Needs discussion first|Read the issue so we can discuss and decide what should be done for this SC. Here's some history on the changes: [Google doc developing changes](https://docs.google.com/document/d/1p5EX9d5Q9L1CghcECjPMVqIBxg4UJUZ5U3A3EZhNxUQ/edit?tab=t.0#heading=h.gjdjsl6m9xn0) and [Issue 4 regarding text resizing on mobile](https://github.com/w3c/wcag2ict/issues/4#issuecomment-2183357940) as well as [research in MATF issue 3](https://github.com/w3c/matf/issues/3#issuecomment-2490573410)|
-|[740](https://github.com/w3c/wcag2ict/issues/740)|2.1.1 Keyboard - Should we add a precondition scoping this SC?|[PR 744](https://github.com/w3c/wcag2ict/pull/744)|Review proposal(s) regarding adding a note that describes "device-independent keyboard input services".|
+|[704](https://github.com/w3c/wcag2ict/issues/704)|1.4.4 Resize Text: EN 301 549 did not incorporate our updated notes|Needs discussion |3 items for consideration: Read the issue so we can discuss and decide what should be done for this SC. Here's some history on the changes: [Google doc developing changes](https://docs.google.com/document/d/1p5EX9d5Q9L1CghcECjPMVqIBxg4UJUZ5U3A3EZhNxUQ/edit?tab=t.0#heading=h.gjdjsl6m9xn0) and [Issue 4 regarding text resizing on mobile](https://github.com/w3c/wcag2ict/issues/4#issuecomment-2183357940) as well as [research in MATF issue 3](https://github.com/w3c/matf/issues/3#issuecomment-2490573410)|
+|[740](https://github.com/w3c/wcag2ict/issues/740)|2.1.1 Keyboard - Should we add a precondition scoping this SC?|[PR 744](https://github.com/w3c/wcag2ict/pull/744)|Last meeting we started workin on a note that describes "device-independent keyboard input services". Review the proposal(s) in-context in [Applying SC 2.1.1 Keyboard to Non-Web Documents and Software](https://deploy-preview-744--wcag2ict.netlify.app/#applying-sc-2-1-1-keyboard-to-non-web-documents-and-software)in Notes 2-4.|
 |[736](https://github.com/w3c/wcag2ict/issues/736)|1.4.12 - Should software-only parts of Note 2 be split into a separate note?|No PR until decided|Read proposals in the issue and decide which you support.|
 
 ### 17 July
