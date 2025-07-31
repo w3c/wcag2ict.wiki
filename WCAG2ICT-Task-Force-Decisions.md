@@ -4,6 +4,14 @@ WCAG2ICT Task Force decisions on this page are recorded as indicated in the [AG 
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
 ## 2025
 
+* [Once all PRs have been incorporated, we agree to submit the WCAG2ICT editor's draft to the AG WG for review and approval to publish](https://www.w3.org/2025/07/31-wcag2ict-minutes.html#2087)
+* [For 1.4.12, incorporate proposal 2 from Issue 736 into the editor’s draft, as-is](https://www.w3.org/2025/07/31-wcag2ict-minutes.html#1e12)
+* [For 2.1.1, incorporate Proposal 2 as edited in PR 744 during the meeting](https://www.w3.org/2025/07/31-wcag2ict-minutes.html#47f2)
+* [For 1.4.4, incorporate Proposal 2, allowing for some text resized less than 200% when text resizing is provided by the platform](https://www.w3.org/2025/07/31-wcag2ict-minutes.html#d000)
+* [For 1.4.4, re-introduce Note 1, as edited in the Google doc proposal 3.](https://www.w3.org/2025/07/31-wcag2ict-minutes.html#ddb9)
+* [For 1.4.4, Keep Note 1 from the 2024 WCAG2ICT Proposal 2 from the Google doc, as-is](https://www.w3.org/2025/07/31-wcag2ict-minutes.html#e3e5)
+* [For 1.4.4, Keep the 2024 WCAG2ICT note 2 with changes noted in Proposal 2 from the Google doc](https://www.w3.org/2025/07/31-wcag2ict-minutes.html#0d83)
+* [Incorporate PR 737 into the editor's draft with Bruce's update from the meeting.](https://www.w3.org/2025/07/31-wcag2ict-minutes.html#273a)
 * 24 July: [Incorporate PR 734, making use of "underlying platform software" and "user agent or other platform software" consistent throughout](https://www.w3.org/2025/07/24-wcag2ict-minutes.html#8f57)
 * 24 July: [For 2.1.1 Keyboard, incorporate Proposal 4 into the editor's draft, as-is](https://www.w3.org/2025/07/24-wcag2ict-minutes.html#4c69)
 * 17 July: [Adjust PR 723 to consolidate non-web software notes together for SCs 2.4.1, 2.4.5, 3.2.3, and 3.2.4 and merge into editor's draft](https://www.w3.org/2025/07/17-wcag2ict-minutes.html#09f4)
