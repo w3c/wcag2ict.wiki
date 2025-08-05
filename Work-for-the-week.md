@@ -1,6 +1,13 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 
 ## 2025
+### 7 August
+|Issue|Description|Task|
+|-----|-----------|----|
+|[750](https://github.com/w3c/wcag2ict/issues/750)|AG WG Review: WCAG2ICT update to align with EN 301 549|Respond to comments from the AG WG, and add your thumbs-up in support or add your own comments|
+|[638](https://github.com/w3c/wcag2ict/issues/638)|WCAG2Mobile: Draft feedback - Use of key term View is problematic|Should our TF open a WCAG2Mobile issue, and what should it say? Add any relevant points that should be included.|
+|[640](https://github.com/w3c/wcag2ict/issues/640)|WCAG2Mobile: Draft feedback - 1.1.1 Non-text content|This has several different topics in it. Add thoughts if any of the stated topics need a WCAG2Mobile issue opened and what it might say.|
+
 ### 31 July
 Do the review tasks for this week to finish items for the EN 301 549 work. Please add comments to the PRs or issues so we have some of the discussion outside of the meeting to reach quicker resolutions.
 |Issue|Description|PR #|Task|
