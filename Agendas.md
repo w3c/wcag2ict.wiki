@@ -1,6 +1,15 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
 
 # 2025 Agendas
+* Announcements
+* AG WG comment: 1.4.4 Resize Text
+* TF review of the WCAG2Mobile document
+
+## 14 August
+* Announcements
+* Comments received from AG WG on the draft
+* TF review of the WCAG2Mobile document
+
 ## 7 August
 * Announcements
 * Triage for AG WG comments on the draft
