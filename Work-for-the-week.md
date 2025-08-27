@@ -1,6 +1,21 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 
 ## 2025
+### 28 August
+|Issue|Description|Task|
+|-----|-----------|----|
+|[772](https://github.com/w3c/wcag2ict/issues/772)|1.4.4 Resize Text: Potential changes based on AG WG review|Review proposals in the issue, suggest any edits, and be prepared to reach resolution during the meeting.|
+|[669](https://github.com/w3c/wcag2ict/issues/669)|WCAG2Mobile: Draft feedback - 2.4.6 Headings and Labels|The editor's draft has 2 new notes. Are these sufficient, and should these notes (or some form of them) be included in WCAG2ICT?|
+|[638](https://github.com/w3c/wcag2ict/issues/638)|WCAG2Mobile: Draft feedback - Use of key term View is problematic|Should our TF open a WCAG2Mobile issue, and what should it say? Add any relevant points that should be included.|
+
+### 21 August 
+**No meeting**
+
+### 14 August
+|[750](https://github.com/w3c/wcag2ict/issues/750)|AG WG Review: WCAG2ICT update to align with EN 301 549|Respond to comments from the AG WG, and add your thumbs-up in support or add your own comments|
+|[638](https://github.com/w3c/wcag2ict/issues/638)|WCAG2Mobile: Draft feedback - Use of key term View is problematic|Should our TF open a WCAG2Mobile issue, and what should it say? Add any relevant points that should be included.|
+|[640](https://github.com/w3c/wcag2ict/issues/640)|WCAG2Mobile: Draft feedback - 1.1.1 Non-text content|This has several different topics in it. Add thoughts if any of the stated topics need a WCAG2Mobile issue opened and what it might say.|
+
 ### 7 August
 |Issue|Description|Task|
 |-----|-----------|----|
