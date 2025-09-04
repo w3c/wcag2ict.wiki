@@ -2,10 +2,10 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 
 ## 2025
 ### 4 September
-(Same as last week)
+(Same topics as last week)
 |Issue|Description|Task|
 |-----|-----------|----|
-|[772](https://github.com/w3c/wcag2ict/issues/772)|1.4.4 Resize Text: Potential changes based on AG WG review|Review proposals in the issue, suggest any edits, and be prepared to reach resolution during the meeting.|
+|[772](https://github.com/w3c/wcag2ict/issues/772)|1.4.4 Resize Text: Potential changes based on AG WG review|Review comments in the issue, suggest any edits to the proposals in the [Google doc for 1.4.4](https://docs.google.com/document/d/17Ih8--GfBZEnuiKxIJJ95w4oI3x17ROLw_wuKzxtTws/edit?usp=sharing), and be prepared to reach resolution during the meeting.|
 |[669](https://github.com/w3c/wcag2ict/issues/669)|WCAG2Mobile: Draft feedback - 2.4.6 Headings and Labels|The editor's draft has 2 new notes. Are these sufficient, and should these notes (or some form of them) be included in WCAG2ICT?|
 |[638](https://github.com/w3c/wcag2ict/issues/638)|WCAG2Mobile: Draft feedback - Use of key term View is problematic|Should our TF open a WCAG2Mobile issue, and what should it say? Add any relevant points that should be included.|
 
