@@ -2,7 +2,6 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 
 ## 2025
 ### 4 September
-### 28 August
 (Same as last week)
 |Issue|Description|Task|
 |-----|-----------|----|
