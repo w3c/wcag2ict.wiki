@@ -2,6 +2,11 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 
 # 2025 Agendas
 
+## 11 September
+* Announcements
+* AG WG comment: 1.4.4 Resize Text
+* TF review of the WCAG2Mobile document
+
 ## 4 September
 * Announcements
 * AG WG comment: 1.4.4 Resize Text
