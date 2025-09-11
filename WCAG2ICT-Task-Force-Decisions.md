@@ -4,6 +4,8 @@ WCAG2ICT Task Force decisions on this page are recorded as indicated in the [AG 
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
 ## 2025
 
+* 11 September: [Update SC 2.4.4 Note 1 as stated above.](https://www.w3.org/2025/09/11-wcag2ict-minutes.html#6474)
+* 11 September: [For 1.4.4, Incorporate PR #776, as updated in today's meeting.](https://www.w3.org/2025/09/11-wcag2ict-minutes.html#945d)
 * 7 August: [Update 2.1.1 Keyboard as stated in IRC above to address issue 752](https://www.w3.org/2025/08/07-wcag2ict-minutes.html#96ca)
 * 7 August: [Add the EN 301 549 note and apply it to both non-web documents and software](https://www.w3.org/2025/08/07-wcag2ict-minutes.html#aba8)
 * 7 August: [SC Problematic for Closed - Change note for 1.4.11 to be what is found in 1.4.3](https://www.w3.org/2025/08/07-wcag2ict-minutes.html#fa56)
