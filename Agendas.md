@@ -1,6 +1,10 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
 
 # 2025 Agendas
+## 18 September
+* Announcements
+* 1.4.13 Content on Hover or Focus - Note 3 (Issue 773)
+* TF review of the WCAG2Mobile document
 
 ## 11 September
 * Announcements
