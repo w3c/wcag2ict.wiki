@@ -5,6 +5,7 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 |Issue|Description|Task|
 |-----|-----------|----|
 |[773](https://github.com/w3c/wcag2ict/issues/773)|1.4.13 - Note 3 has the term "page" that might need a replacement|Review the issue, and [PR 778](https://github.com/w3c/wcag2ict/pull/778). Suggest any edits in the PR or in the issue and be prepared to reach resolution during the meeting.|
+|[779](https://github.com/w3c/wcag2ict/issues/779)|1.3.4 Orientation - update note 1 to remove info about having a sensor|Review the issue, and [PR 780](https://github.com/w3c/wcag2ict/pull/780). Suggest any edits in the PR or in the issue and be prepared to reach resolution during the meeting.|
 |[638](https://github.com/w3c/wcag2ict/issues/638)|WCAG2Mobile: Draft feedback - Use of key term View is problematic|Should our TF open a WCAG2Mobile issue, and what should it say? Add any relevant points that should be included.|
 
 ### 11 September
