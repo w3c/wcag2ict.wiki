@@ -5,7 +5,8 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 * Announcements
 * 1.4.13 Content on Hover or Focus - Note 3 (Issue 773)
 * 1.3.4 Orientation - Note 1 (Issue 779)
-* TF review of the WCAG2Mobile document
+* 1.4.4 Resize Text - possible minor update to Note 
+* 2.4.2 Page Titled - application of SC to non-web docs?
 
 ## 11 September
 * Announcements
