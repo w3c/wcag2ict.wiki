@@ -4,7 +4,7 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 
 ## 24 September - Extra working session
 * 1.3.4 Orientation - Note 1 (Issue 779)
-* 1.4.4 Resize Text - possible minor update to Note and related notes in the EN (4.2.2, 5.1.4, 9. 10.1.4.4, and 11.1.4.4) 
+* 1.4.4 Resize Text and related notes in the EN (4.2.2, 5.1.4, 9. 10.1.4.4, and 11.1.4.4) - Note regarding minimum text size best practice 
 * 1.2.3 and 1.2.5 (new EN note being drafted) [Gitlab issue 595](https://labs.etsi.org/rep/HF/en301549/-/issues/595#note_26974)
 * 2.4.2 Page Titled - application of SC to non-web docs?
 
