@@ -1,6 +1,13 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
 
 # 2025 Agendas
+
+## 24 September - Extra working session
+* 1.3.4 Orientation - Note 1 (Issue 779)
+* 1.4.4 Resize Text - possible minor update to Note and related notes in the EN (4.2.2, 5.1.4, 9. 10.1.4.4, and 11.1.4.4) 
+* 1.2.3 and 1.2.5 (new EN note being drafted) [Gitlab issue 595](https://labs.etsi.org/rep/HF/en301549/-/issues/595#note_26974)
+* 2.4.2 Page Titled - application of SC to non-web docs?
+
 ## 23 September
 * Announcements
 * 1.4.13 Content on Hover or Focus - Note 3 (Issue 773)
