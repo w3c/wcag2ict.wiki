@@ -1,6 +1,14 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 
 ## 2025
+## 2 October
+|Issue|Description|Task|
+|-----|-----------|----|
+|[772](https://github.com/w3c/wcag2ict/issues/772)|1.4.4 Resize text - updates to resolve issue 772 and incorporate EN note|Previous consensed text (in [PR 776](https://github.com/w3c/wcag2ict/pull/776)). Initially pulling in what the EN 301 549 V19 draft has a different note for non-web docs from WCAG2ICT and the non-web software for default text is exactly what we currently have. The EN uses similar concepts/text for minimum text size in their V19 draft in clauses 4.2.2, 5.1.4, 9, 10, 10.1.4.4 and 11.1.4.4, so these must all be as consistent as possible.||[772](https://github.com/w3c/wcag2ict/issues/772)|1.4.4 Resize text - updates to resolve issue 772 and incorporate EN note|Previous consensed text (in [PR 776](https://github.com/w3c/wcag2ict/pull/776)). Initially pulling in what the EN 301 549 V19 draft has a different note for non-web docs from WCAG2ICT and the non-web software for default text is exactly what we currently have. The EN uses similar concepts/text for minimum text size in their V19 draft in clauses 4.2.2, 5.1.4, 9, 10, 10.1.4.4 and 11.1.4.4, so these must all be as consistent as possible.|
+|[779](https://github.com/w3c/wcag2ict/issues/779) and [787](https://github.com/w3c/wcag2ict/issues/787)|1.3.4 Orientation - update note 1 to remove info on sensor, avoid overreaching essential exception|Made updates to [PR 780](https://github.com/w3c/wcag2ict/pull/780) to split SC guidance between a non-web document and non-web software section and incorporate Gregg's latest proposal from his email on 28 September. This took agreed text from last week to use less imperative language.|
+|[779](https://github.com/w3c/wcag2ict/issues/779)|1.2.3 & 1.2.5 Audio description SCs - New EN 301 549 note |See also [GitLab issue 595](https://labs.etsi.org/rep/HF/en301549/-/issues/595#note_26974) and subsequent comment thread.|
+|[627](https://github.com/w3c/wcag2ict/issues/627)|2.4.2 Page Titled (RE: Error spotted in WCAG2ICT)|We previously reached consensus on how to address this SC for non-web software in [PR 633](https://github.com/w3c/wcag2ict/pull/633), but the PR hasn't been incorporated into the editor's draft quite yet because we were wanting to see what to say for non-web documents. EN 301 549 is using our suggested SC language change for non-web software. Should this SC be applied to non-web documents? Documents can be things like movies, audio recordings, pictures, or other items whose titles/names may not be "meaningful". Does the meaningful Title mean that the document's file name is meaningful, or that there is a programmatic title within the document provided the document format supports such a thing.|
+
 ## 26 September
 |Issue|Description|Task|
 |-----|-----------|----|
