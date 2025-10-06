@@ -4,6 +4,7 @@ WCAG2ICT Task Force decisions on this page are recorded as indicated in the [AG 
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
 ## 2025
 
+* 2 October: For 1.4.4 Resize Text, [WCAG2ICT not to add recommended x-height sizes](https://www.w3.org/2025/10/02-wcag2ict-minutes.html#03fc)
 * 25 September: [For SC 1.4.13 Note 3, and the word subtitution language, use "links or other UI controls that behave like links"](https://www.w3.org/2025/09/25-wcag2ict-minutes.html#f411)
 * 18 September: [For SC 1.4.13 Note 3, merge PR #778 into the editor’s draft as-is](https://www.w3.org/2025/09/18-wcag2ict-minutes.html#85a4)
 * 11 September: [Update SC 2.4.4 Note 1 as stated above.](https://www.w3.org/2025/09/11-wcag2ict-minutes.html#6474)
