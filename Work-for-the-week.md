@@ -6,7 +6,7 @@ Review all of the [open PRs](https://github.com/w3c/wcag2ict/pulls) to see if th
 * 1.2.3 and 1.2.5 (audio description SCs) - [PR 789](https://github.com/w3c/wcag2ict/pull/789)
 * 1.3.4 Orientation - [PR 780](https://github.com/w3c/wcag2ict/pull/780)
 * 1.4.4 Resize Text - [PR 792](https://github.com/w3c/wcag2ict/pull/792)
-* 2.4.2 Page Titles - [PR 793](https://github.com/w3c/wcag2ict/pull/793)
+* 2.4.2 Page Titled - [PR 793](https://github.com/w3c/wcag2ict/pull/793)
 * 2.3.1 Three Flashes or Below Threshold - [PR 794](https://github.com/w3c/wcag2ict/pull/794)
 
 We discussed most of these in the WCAG2ICT meeting last week, but didn't have a quorum to make resolutions. See the [2 October minutes](https://www.w3.org/2025/10/02-wcag2ict-minutes.html)
