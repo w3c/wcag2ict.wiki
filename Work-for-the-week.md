@@ -2,7 +2,7 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 
 ## 2025
 ### 9 October
-Review all of the [open PRs](https://github.com/w3c/wcag2ict/pulls) to see if they are ready to merge. This is the last batch of changes to try to harmonize with the EN 301 549 (assuming our latest batch of comments gets incorporated). 
+Review all of the open PRs to see if they are ready to merge. This is the last batch of changes to try to harmonize with the EN 301 549 (assuming our latest batch of comments gets incorporated). 
 * 1.2.3 and 1.2.5 (audio description SCs) - [PR 789](https://github.com/w3c/wcag2ict/pull/789)
 * 1.3.4 Orientation - [PR 780](https://github.com/w3c/wcag2ict/pull/780)
 * 1.4.4 Resize Text - [PR 792](https://github.com/w3c/wcag2ict/pull/792)
