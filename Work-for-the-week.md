@@ -1,13 +1,13 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 
 ## 2025
-### 19 October
+### 9 October
 Review all of the [open PRs](https://github.com/w3c/wcag2ict/pulls) to see if they are ready to merge. This is the last batch of changes to try to harmonize with the EN 301 549 (assuming our latest batch of comments gets incorporated). 
 
 We discussed most of these in the WCAG2ICT meeting last week, but didn't have a quorum to make resolutions. See the [2 October minutes](https://www.w3.org/2025/10/02-wcag2ict-minutes.html)
 
 
-### 02 October
+### 2 October
 Review the following to see if we can incorporate these additional WCAG2ICT changes into the editor's draft. Some of the changes were due to open issues, and others due to EN 301 549 changes. 
 * 1.2.3 and 1.2.5 - EN 301 549 has a new note that incorporates the first 2 notes of the guidance for these SC. See [PR # 789](https://github.com/w3c/wcag2ict/pull/789)
 * 2.4.4 and 1.4.13 - Should these use "UI controls" or "UI elements" in the word replacement? See [PR # 788](https://github.com/w3c/wcag2ict/pull/788). Related to [Issue 775](https://github.com/w3c/wcag2ict/issues/775).
