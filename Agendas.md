@@ -1,6 +1,18 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
 
 # 2025 Agendas
+* 1.2.3 and 1.2.5 (audio description SCs) - PR 789
+* 1.3.4 Orientation - PR 780
+* 1.4.4 Resize Text - PR 792
+* 2.4.2 Page Titled - PR 793
+* 2.3.1 Three Flashes or Below Threshold - PR 794
+
+## 2 October
+* EN clauses on audio descriptions (1.2.3, 1.2.5) 
+* 1.4.13 and 2.4.4 - "controls" or "elements"?  
+* 1.4.4 Resize Text - Are recommended x-height sizes needed in WCAG2ICT?
+* 1.3.4 Orientation - should we add the EN's examples?
+* 2.4.2 Page Titled - How to handle the SC for non-web docs
 
 ## 24 September - Extra working session
 * 1.3.4 Orientation - Note 1 (Issue 779)
