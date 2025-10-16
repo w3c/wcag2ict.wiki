@@ -1,6 +1,10 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 
 ## 2025
+### 23 October
+* 2.4.2 Page Titled - Review the [Google doc with 3 proposals](https://docs.google.com/document/d/1qFOc8cip3tKbH35XsxwYpZXxycLMhVgblbabg5V4UCY/edit?usp=sharing) and make comments on what might be the final language. 
+* 1.3.4 Orientation - [PR 780](https://github.com/w3c/wcag2ict/pull/780) or alternative proposal [PR 799](https://github.com/w3c/wcag2ict/pull/799) We will get a proposed update from Gregg on this to review.
+
 ### 16 October
 Review all of the open PRs to see if they are ready to merge. This is the last batch of changes to try to harmonize with the EN 301 549 (assuming our latest batch of comments gets incorporated). 
 * 2.3.1 Three Flashes or Below Threshold - [PR 794](https://github.com/w3c/wcag2ict/pull/794)
