@@ -4,6 +4,7 @@ WCAG2ICT Task Force decisions on this page are recorded as indicated in the [AG 
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
 ## 2025
 
+* 23 October: [For SC 1.3.4, incorporate proposal 3 as shown in the minutes above.](https://www.w3.org/2025/10/23-wcag2ict-minutes.html#27d1)
 * 16 October: [For 2.3.1, incorporate the two new notes and 1 new example in PR 784, with edits noted in the meeting minutes](https://www.w3.org/2025/10/16-wcag2ict-minutes.html#2471)
 * 9 October: [For SC 1.2.3 Remove notes 1 and 2, and for SCs 1.2.3 and 1.2.5 add the new note as-is.](https://www.w3.org/2025/10/09-wcag2ict-minutes.html#01de) (This is from [PR #789](https://github.com/w3c/wcag2ict/pull/789).)
 * 9 October: [For SC 1.3.4 merge PR #780 into the editor’s draft as-is](https://www.w3.org/2025/10/09-wcag2ict-minutes.html#43c0)
