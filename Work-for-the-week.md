@@ -1,6 +1,13 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 
 ## 2025
+### 24 October
+* 2.4.2 Page Titled - Review the [Google doc Proposal 3](https://docs.google.com/document/d/1qFOc8cip3tKbH35XsxwYpZXxycLMhVgblbabg5V4UCY/edit?tab=t.0#heading=h.t9e127qed266) 
+    * **Scope of non-web documents covered:** Can/should we limit to "page oriented" non-web documents to exclude images, movies, etc. that aren't text-based?
+    * **Settle on verbiage for non-web docs:** Review the currently drafted rationale, substitute requirement, and note proposed for non-web documents and make suggestions of any needed edits.
+    * **Application of this SC to non-web software:** Should this be applied using updated alternative requirement to what we've developed for non-web documents?
+
+
 ### 23 October
 * 2.4.2 Page Titled - Review the [Google doc with 3 proposals](https://docs.google.com/document/d/1qFOc8cip3tKbH35XsxwYpZXxycLMhVgblbabg5V4UCY/edit?usp=sharing) and make comments on what might be the final language. 
 * 1.3.4 Orientation - [PR 780](https://github.com/w3c/wcag2ict/pull/780) or alternative proposal [PR 799](https://github.com/w3c/wcag2ict/pull/799). You can view Gregg's proposal in the same google doc as Page Titled, or view all three proposals in a single [Google doc for 1.3.4 Orientation](https://docs.google.com/document/d/1BDPEaI93GIN3iqfWc2W1zH8Ott_3s80Fdq1W0q46u4s/edit?usp=sharing).
