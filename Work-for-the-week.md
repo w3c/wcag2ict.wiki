@@ -5,7 +5,7 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 * 2.4.2 Page Titled - Review the [Google doc Proposal 3](https://docs.google.com/document/d/1qFOc8cip3tKbH35XsxwYpZXxycLMhVgblbabg5V4UCY/edit?tab=t.0#heading=h.t9e127qed266) 
     * **Scope of non-web documents covered:** Can/should we limit to "page oriented" non-web documents to exclude images, movies, etc. that aren't text-based?
     * **Settle on verbiage for non-web docs:** Review the currently drafted rationale, substitute requirement, and note proposed for non-web documents and make suggestions of any needed edits.
-    * **Application of this SC to non-web software:** Should this be applied using updated alternative requirement to what we've developed for non-web documents?
+    * **Application of this SC to non-web software:** Should this be applied using updated alternative requirement similar to what we've developed for non-web documents?
 
 
 ### 23 October
