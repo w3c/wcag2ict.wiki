@@ -1,6 +1,8 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
 
 # 2025 Agendas
+## 24 October - Extra meeting
+* 2.4.2 Page Titled
 
 ## 23 October
 * Announcements
