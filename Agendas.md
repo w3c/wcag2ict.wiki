@@ -2,6 +2,10 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 
 # 2025 Agendas
 ## 24 October - Extra meeting
+* Announcements
+* Level AAA criteria 
+
+## 24 October - Extra meeting
 * 2.4.2 Page Titled
 
 ## 23 October
