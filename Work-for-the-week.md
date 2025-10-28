@@ -1,6 +1,10 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 
 ## 2025
+### 30 October 
+* Read through diff document to determine readiness to publish (coming once CfC is done on Tues.)
+* [Issue 791](https://github.com/w3c/wcag2ict/issues/791) Begin review of Level AAA criteria (SCs marked as "_Applies directly as written_")
+
 ### 24 October - Extra meeting to resolve Page Titled
 * 2.4.2 Page Titled - Review the [Google doc Proposal 3](https://docs.google.com/document/d/1qFOc8cip3tKbH35XsxwYpZXxycLMhVgblbabg5V4UCY/edit?tab=t.0#heading=h.t9e127qed266) 
     * **Scope of non-web documents covered:** Can/should we limit to "page oriented" non-web documents to exclude images, movies, etc. that aren't text-based?
