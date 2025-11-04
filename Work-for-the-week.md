@@ -2,7 +2,7 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 
 ## 2025
 ### 6 November
-* Read through diff document to determine readiness to publish (coming once CfC is done on Tues.)
+* Read through [diff WCAG2ICT document](https://services.w3.org/htmldiff?doc1=https%3A%2F%2Fwww.w3.org%2FTR%2Fwcag2ict-22%2F&doc2=https%3A%2F%2Fw3c.github.io%2Fwcag2ict%2F) to determine readiness to publish (coming once CfC is done on Tues.)
 * FYI (and review, if you wish) there is a small edit proposed in [PR 810](https://github.com/w3c/wcag2ict/pull/810): Note on 1.2.3 audio description (and 1.2.5 Note) is poor. This will be incorporated prior to sending WCAG2ICT to the AG WG for review and republish.
 * [Issue 791](https://github.com/w3c/wcag2ict/issues/791) Begin review of Level AAA criteria (SCs marked as "_Applies directly as written_") - try to get through the first 10 AAA SCs, as I think the majority will be to simply approve what is proposed.
 
