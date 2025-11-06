@@ -1,6 +1,13 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
 
 # 2025 Agendas
+## 20 November
+* Announcements
+* Level AAA criteria 
+
+## 13 November
+**NO MEETING** due to TPAC
+
 ## 6 November
 * Announcements
 * PR #810 - [Editorial] Note on 1.23 audio description is poor
