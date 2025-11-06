@@ -1,6 +1,15 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 
 ## 2025
+### 20 November 
+- Those who were assigned an issue to work on in the 6 Nov. meeting, please work on proposals. Others can catch up by reading the [6 Nov. minutes](http://www.w3.org/2025/11/06-wcag2ict-minutes.html) and if you have anything to add to SCs we discussed, add comments in the individual issues for those. 
+- Continue analysis of Level AAA SC listed in the [overview issue #791](https://github.com/w3c/wcag2ict/issues/791) starting with SC 1.4.6 Contrast (Enhanced)
+
+### 13 November **NO MEETING, TPAC**
+Though the meeting is cancelled, for those of the TF not attending can continue work on Level AAA criteria.
+- Those who were assigned an issue to work on in the 6 Nov. meeting, please work on proposals. Others can catch up by reading the [6 Nov. minutes](http://www.w3.org/2025/11/06-wcag2ict-minutes.html) and if you have anything to add to SCs we discussed, add comments in the individual issues for those. 
+- Continue analysis of Level AAA SC listed in the [overview issue #791](https://github.com/w3c/wcag2ict/issues/791) starting with SC 1.4.6 Contrast (Enhanced)
+
 ### 6 November
 * Read through [diff WCAG2ICT document](https://services.w3.org/htmldiff?doc1=https%3A%2F%2Fwww.w3.org%2FTR%2Fwcag2ict-22%2F&doc2=https%3A%2F%2Fw3c.github.io%2Fwcag2ict%2F) to determine readiness to publish (coming once CfC is done on Tues.)
 * FYI (and review, if you wish) there is a small edit proposed in [PR 810](https://github.com/w3c/wcag2ict/pull/810): Note on 1.2.3 audio description (and 1.2.5 Note) is poor. This will be incorporated prior to sending WCAG2ICT to the AG WG for review and republish.
