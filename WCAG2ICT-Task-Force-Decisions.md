@@ -4,7 +4,7 @@ WCAG2ICT Task Force decisions on this page are recorded as indicated in the [AG 
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
 ## 2025
 * 7 November: [CfC to ask AG WG to republish the WCAG2ICT Note](https://lists.w3.org/Archives/Public/public-wcag2ict-tf/2025Nov/0008.html) - approved
-* 6 November: [For 1.2.7, incorporate proposed text in the issue, replacing notes 1 and 2 with the note above](https://www.w3.org/2025/11/06-wcag2ict-minutes.html#db27)
+* 6 November: [For 1.2.7, incorporate proposed text in the issue, replacing notes 1 and 2 with the note above](https://www.w3.org/2025/11/06-wcag2ict-minutes.html#db27) - Level AAA criteria
 * 30 October: [For SC 2.4.2, remove "such as page-oriented publishing tools and word processing applications," from the introductory text, and merge PR 793 into the editor's draft](https://www.w3.org/2025/10/30-wcag2ict-minutes.html#3c5e)
 * 30 October: [For 2.4.4 change "non-web software" to "non-web documents or software" and remove the “for non-web software” notation from Note 1](https://www.w3.org/2025/10/30-wcag2ict-minutes.html#e521)
 * 30 October: [Answer issue 527 as drafted in the comment during our meeting](https://www.w3.org/2025/10/30-wcag2ict-minutes.html#4c74)
