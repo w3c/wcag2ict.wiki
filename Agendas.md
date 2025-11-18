@@ -3,7 +3,10 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 # 2025 Agendas
 ## 20 November
 * Announcements
-* Level AAA criteria 
+* AG WG WCAG2ICT review comments
+* 1.3.6 Identify Purpose (AAA)
+* 1.2.8 Media Alternative (AAA)
+* Other Level AAA criteria 
 
 ## 13 November
 **NO MEETING** due to TPAC
