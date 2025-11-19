@@ -2,7 +2,10 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 
 ## 2025
 ### 20 November 
-- Those who were assigned an issue to work on in the 6 Nov. meeting, please work on proposals. Others can catch up by reading the [6 Nov. minutes](http://www.w3.org/2025/11/06-wcag2ict-minutes.html) and if you have anything to add to SCs we discussed, add comments in the individual issues for those. 
+- AG WG WCAG2ICT review comments - Read comments from Andrew Kirkpatrick
+- 1.3.6 Identify Purpose (AAA) - Review [proposal for 1.3.6](https://github.com/w3c/wcag2ict/issues/538#issuecomment-3498868947)
+- 1.2.8 Media Alternative (AAA) - Review [proposal for 1.2.8](https://github.com/w3c/wcag2ict/issues/534#issuecomment-3502229256)
+- 1.2.9 Audio Only (Live) (AAA) - Review [proposal for 1.2.9](https://github.com/w3c/wcag2ict/issues/535#issuecomment-3549250363)
 - Continue analysis of Level AAA SC listed in the [overview issue #791](https://github.com/w3c/wcag2ict/issues/791) starting with SC 1.4.6 Contrast (Enhanced)
 
 ### 13 November **NO MEETING, TPAC**
