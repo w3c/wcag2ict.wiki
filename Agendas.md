@@ -6,6 +6,7 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 * AG WG WCAG2ICT review comments
 * 1.3.6 Identify Purpose (AAA)
 * 1.2.8 Media Alternative (AAA)
+* 1.2.9 Audio Only (Live) (AAA)
 * Other Level AAA criteria 
 
 ## 13 November
