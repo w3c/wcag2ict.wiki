@@ -3,6 +3,8 @@ WCAG2ICT Task Force decisions on this page are recorded as indicated in the [AG 
 
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
 ## 2025
+* 20 November: [To edit 1.2.3 and 1.2.5 [and 2.2.2] per Andrew's edits, and for 2.4.4, to leave Note 1 as it is in the editor's draft.](https://www.w3.org/2025/11/20-wcag2ict-minutes.html#ac7c) NOTE: the TF discussed and agreed on 2.2.2 changes, as shown in the minutes, but that SC# wasn't captured in the resolution text.
+* 20 November: [For 1.3.6, add the guidance and notes as proposed in issue 1.3.6 by Loic.](https://www.w3.org/2025/11/20-wcag2ict-minutes.html#03c9)
 * 7 November: [CfC to ask AG WG to republish the WCAG2ICT Note](https://lists.w3.org/Archives/Public/public-wcag2ict-tf/2025Nov/0008.html) - approved
 * 6 November: [For 1.2.7, incorporate proposed text in the issue, replacing notes 1 and 2 with the note above](https://www.w3.org/2025/11/06-wcag2ict-minutes.html#db27) - Level AAA criteria
 * 30 October: [For SC 2.4.2, remove "such as page-oriented publishing tools and word processing applications," from the introductory text, and merge PR 793 into the editor's draft](https://www.w3.org/2025/10/30-wcag2ict-minutes.html#3c5e)
