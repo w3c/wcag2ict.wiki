@@ -1,6 +1,15 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 
 ## 2025
+### 25 December
+NO MEETING
+
+### 18 December
+NO MEETING
+
+### 11 December
+- TBD
+
 ### 4 December
 - Read any new AG WG WCAG2ICT review comments (if any were made after 20 November). Be prepared to discuss solution and/or response to those comments. 
 - 1.3.6 Identify Purpose (AAA) - Definition of "region" has a note that is about HTML. What alternative note(s) should be included for this definition considering how this functionality is provided in non-web documents and software. Are there any alternative examples we could provide? See the comments in Issue 538 starting with [Mary Jo's comment](https://github.com/w3c/wcag2ict/issues/538#issuecomment-3560140606).
