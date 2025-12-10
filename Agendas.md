@@ -8,7 +8,10 @@ NO MEETING
 NO MEETING
 
 ## 11 December
-TBD
+* Announcements
+* 1.2.8 Media Alternative (AAA)
+* 1.2.9 Audio Only (Live) (AAA)
+* Other Level AAA criteria 
 
 ## 4 December
 * Announcements
