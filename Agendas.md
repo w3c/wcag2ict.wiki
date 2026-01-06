@@ -5,7 +5,6 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 * Announcements
 * Mock-up of section for adding all Level AAA SCs 
 * 1.2.8 Media Alternative (AAA)
-* 1.2.9 Audio Only (Live) (AAA)
 * Other Level AAA criteria 
 
 ## 25 December
