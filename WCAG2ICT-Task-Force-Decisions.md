@@ -2,7 +2,10 @@ WCAG2ICT Task Force decisions on this page are recorded as indicated in the [AG 
 
 
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
+## 2026
+
 ## 2025
+* 11 December: Public comment - [Answer issue #822, as proposed](https://www.w3.org/2025/12/11-wcag2ict-minutes.html#9960)
 * 20 November: [To edit 1.2.3 and 1.2.5 [and 2.2.2] per Andrew's edits, and for 2.4.4, to leave Note 1 as it is in the editor's draft.](https://www.w3.org/2025/11/20-wcag2ict-minutes.html#ac7c) NOTE: the TF discussed and agreed on 2.2.2 changes, as shown in the minutes, but that SC# wasn't captured in the resolution text.
 * 20 November: [For 1.3.6, add the guidance and notes as proposed in issue 1.3.6 by Loic.](https://www.w3.org/2025/11/20-wcag2ict-minutes.html#03c9)
 * 7 November: [CfC to ask AG WG to republish the WCAG2ICT Note](https://lists.w3.org/Archives/Public/public-wcag2ict-tf/2025Nov/0008.html) - approved
