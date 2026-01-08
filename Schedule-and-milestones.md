@@ -6,10 +6,11 @@ The WCAG2ICT update Phase 1 included new Level A and AA success criteria and def
 |Milestone|Date|Status|Description|
 |---------|----|------|-----------|
 |"Explainer" draft content|May 2025|**Done**|Contains first draft of all content explaining what WCAG2ICT does and does not include or solve.|
-|Published "Explainer" content|3Q 2025|In progress|WAI leadership approved and published.|
-|FPWD|4Q 2025|Planned|Contains changes due to WCAG 2.2 errata, additional guidance for specific technologies, suggested normative language changes when applied to non-web technologies, and any changes to introductory content needed. Publish with the explainer.|
-|2nd public draft|3Q 2026|Planned|Adds 16 Level AAA SCs and their associated definitions, and FPWD comment-driven updates.|
-|3rd public draft|3Q 2027|Planned|Adds remaining 15 WCAG 2.2 Level AAA criteria and their associated definitions and 2nd draft comment-driven updates.|
+|Published "Explainer" content|August 2025|**Done**|Published as part of an update to the [WCAG2ICT Overview](https://www.w3.org/WAI/standards-guidelines/wcag/non-web-ict/).|
+|First publication|August 2025|**Done**|Contains changes due to WCAG 2.2 errata, additional guidance for specific technologies, suggested normative language changes when applied to non-web technologies, and any changes to introductory content needed.|
+|Second publication|December 2025|**Done**|Contains changes to WCAG 2 Level A and AA guidance due to alignment with the in-progress EN 301 549 V4.1.1.|
+|1st public draft|3Q 2026|Planned|Adds 16 Level AAA SCs and their associated definitions, and FPWD comment-driven updates.|
+|2nd public draft|3Q 2027|Planned|Adds remaining 15 WCAG 2.2 Level AAA criteria and their associated definitions and 2nd draft comment-driven updates.|
 |Updated WCAG2ICT Note|4Q 2027|Planned|Addresses all issues raised in public reviews.|
 
 ## Phase 2 - More detailed plan and schedule
