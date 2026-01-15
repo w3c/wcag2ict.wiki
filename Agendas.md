@@ -1,11 +1,17 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
 
-# 2025 Agendas
-## 11 December
+# 2026 Agendas
+## 15 January
+* Announcements
+* Level AAA [survey results](https://www.w3.org/wbs/55145/LevelAAA-group1/results/)
+
+## 8 January
 * Announcements
 * Mock-up of section for adding all Level AAA SCs 
 * 1.2.8 Media Alternative (AAA)
 * Other Level AAA criteria 
+
+# 2025 Agendas
 
 ## 25 December
 NO MEETING
