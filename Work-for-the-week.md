@@ -1,9 +1,14 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 
 ## 2026
+### 22 January
+- Complete the [survey on Level AAA](https://www.w3.org/wbs/55145/LevelAAA-group1/). 
+NOTE: Answer question 7 instead of updating your answer to question 1 regarding adding Level AAA criteria. 
+
+Loïc and Bruce, please re-review and adjust your answers to question 5. I fixed the Google doc link for 1.3.6, and added more detail for Proposal 2 of changes to the note for the SC. The way the Google doc was originally structured, it was confusing as to what Proposal 2 content was plus it was missing a concrete proposal for changes to the 1.3.6 SC's note. These are corrected in the Google doc. 
+
 ### 15 January
 - Complete the [survey on Level AAA](https://www.w3.org/wbs/55145/LevelAAA-group1/)
-
 
 ### 8 January
 - Review [PR 813](https://github.com/w3c/wcag2ict/pull/813) to add Level AAA criteria with our first agreed SC content (from November) for [1.2.7 Extended Audio Description (Prerecorded)](https://deploy-preview-813--wcag2ict.netlify.app/#extended-audio-description-prerecorded). The TOC seems to look OK. Want to get agreement that we add all Level AAA criteria into this [Comments on Level AAA Success Criteria](https://deploy-preview-813--wcag2ict.netlify.app/#comments-on-level-aaa-success-criteria) section.
