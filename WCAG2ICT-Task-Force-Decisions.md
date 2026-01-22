@@ -3,6 +3,9 @@ WCAG2ICT Task Force decisions on this page are recorded as indicated in the [AG 
 
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
 ## 2026
+* 22 January: TF agreed to add Level AAA criteria in the WCAG2ICT Note as per [meeting minutes](https://www.w3.org/2026/01/22-wcag2ict-minutes.html). 
+
+
 
 ## 2025
 * 11 December: Public comment - [Answer issue #822, as proposed](https://www.w3.org/2025/12/11-wcag2ict-minutes.html#9960)
