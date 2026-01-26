@@ -6,7 +6,7 @@ WCAG2ICT Task Force decisions on this page are recorded as indicated in the [AG 
 * 22 January: TF agreed to add Level AAA criteria in the WCAG2ICT Note per the following decisions
     * For the main criteria guidance, [Implement proposal 3 as described above](https://www.w3.org/2026/01/22-wcag2ict-minutes.html#2f66) in the minutes
     * [Keep in single closed functionality section, but have 2 lists (first for A & AA, 2nd for AAA only). Also insert some preamble that explains that AAA are not mandatory.](https://www.w3.org/2026/01/22-wcag2ict-minutes.html#c7d0)
-    * For 1.2.8 Media Alternative (Prerecorded) - [Accept proposal 3 with edits to note 2 as documented above](https://www.w3.org/2026/01/22-wcag2ict-minutes.html#1756)
+* 22 January: For 1.2.8 Media Alternative (Prerecorded) - [Accept proposal 3 with edits to note 2 as documented above](https://www.w3.org/2026/01/22-wcag2ict-minutes.html#1756)
 
 ## 2025
 * 11 December: Public comment - [Answer issue #822, as proposed](https://www.w3.org/2025/12/11-wcag2ict-minutes.html#9960)
