@@ -2,7 +2,7 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 
 ## 2026
 ### 29 January
-- Ensure you've answered all questions in the [survey on Level AAA](https://www.w3.org/wbs/55145/LevelAAA-group1/). You should also read the [survey results(https://www.w3.org/wbs/55145/LevelAAA-group1/results) and Google docs to view other's comments so we can come up with a consensus.
+- Ensure you've answered all questions in the [survey on Level AAA](https://www.w3.org/wbs/55145/LevelAAA-group1/). You should also read the [survey results](https://www.w3.org/wbs/55145/LevelAAA-group1/results) and Google docs to view other's comments so we can come up with a consensus.
 
 
 ### 22 January
