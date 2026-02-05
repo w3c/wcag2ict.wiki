@@ -3,6 +3,8 @@ WCAG2ICT Task Force decisions on this page are recorded as indicated in the [AG 
 
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
 ## 2026
+* 5 February: SC problematic for closed adding AAA bullets in a separate list: [Merge PR 828 as-is, with the understanding we will survey the introductory content for next week’s meeting](https://www.w3.org/2026/02/05-wcag2ict-minutes.html#b2a5)
+* 5 February: [For 1.3.6, incorporate proposed text in proposal 2 as edited in the Google doc by Loïc into the editor’s draft](https://www.w3.org/2026/02/05-wcag2ict-minutes.html#d04f)
 * 22 January: TF agreed to add Level AAA criteria in the WCAG2ICT Note per the following decisions
     * For the main criteria guidance, [Implement proposal 3 as described above](https://www.w3.org/2026/01/22-wcag2ict-minutes.html#2f66) in the minutes
     * [Keep in single closed functionality section, but have 2 lists (first for A & AA, 2nd for AAA only). Also insert some preamble that explains that AAA are not mandatory.](https://www.w3.org/2026/01/22-wcag2ict-minutes.html#c7d0)
