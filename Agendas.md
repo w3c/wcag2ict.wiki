@@ -4,7 +4,7 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 
 ## 12 February
 * Announcements
-* Survey results for [12 February's survey](https://www.w3.org/wbs/55145/AAA-take-two/results)
+* [Survey results](https://www.w3.org/wbs/55145/AAA-take-two/results) for 12 February's survey
 
 
 ## 5 February
