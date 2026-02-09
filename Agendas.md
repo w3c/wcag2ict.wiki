@@ -2,6 +2,11 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 
 # 2026 Agendas
 
+## 12 February
+* Announcements
+* Success Criteria Problematic for Closed Functionality - introductory paragraphs for A/AA & AAA (now in separate sections).
+
+
 ## 5 February
 * Announcements
 * Level AAA [survey results](https://www.w3.org/wbs/55145/LevelAAA-group1/results). 
