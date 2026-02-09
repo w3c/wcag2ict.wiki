@@ -4,7 +4,7 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 
 ## 12 February
 * Announcements
-* Success Criteria Problematic for Closed Functionality - introductory paragraphs for A/AA & AAA (now in separate sections).
+* Survey results for [12 February's survey](https://www.w3.org/wbs/55145/AAA-take-two/results).
 
 
 ## 5 February
