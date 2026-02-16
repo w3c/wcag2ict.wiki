@@ -1,6 +1,9 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 
 ## 2026
+### 19 February
+- Complete the [extended survey on Level AAA](https://www.w3.org/wbs/55145/AAA-take-two/). We already reached consensus on questions 1 & 3, but will start discussions at q2, 4 and onwards. 
+
 ### 12 February
 - Complete the [12 February survey on Level AAA](https://www.w3.org/wbs/55145/AAA-take-two/)
 
