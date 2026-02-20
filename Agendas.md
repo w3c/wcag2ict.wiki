@@ -5,7 +5,8 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 
 ## 19 February
 * Announcements
-* [Survey results](https://www.w3.org/wbs/55145/AAA-take-two/results) for 12 February's survey; question 2 (adding level AAA into the introduction section of WCAG2ICT Group Note)
+* [Survey results](https://www.w3.org/wbs/55145/AAA-take-two/results) for 12 February's survey
+* * question 2 (adding level AAA into the introduction section of WCAG2ICT Group Note)
 
 ## 12 February
 * Announcements
