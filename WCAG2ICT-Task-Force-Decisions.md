@@ -2,6 +2,7 @@ WCAG2ICT Task Force decisions on this page are recorded as indicated in the [AG 
 
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
 ## 2026
+* 26 February: [Use "non-web documents and non-web software" consistently throughout to avoid ambiguity](https://www.w3.org/2026/02/26-wcag2ict-minutes.html#2451)
 * 19 February: [Incorporate the edited introductory text into the introduction of the editor's draft](https://www.w3.org/2026/02/19-wcag2ict-minutes.html#1008)
 * 19 February: [Incorporate the remainder of edits in PR 238 as discussed above](https://www.w3.org/2026/02/19-wcag2ict-minutes.html#1adc)
 * 12 February: [Incorporate the edited introductory text for the Level AAA section of the SC Problematic for Closed Functionality into the editor's draft, as shown above.](https://www.w3.org/2026/02/12-wcag2ict-minutes.html#ec69)
