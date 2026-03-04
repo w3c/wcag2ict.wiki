@@ -2,6 +2,19 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 
 # 2026 Agendas
 
+## 5 March
+* Announcements
+* Editorial – non-web documents and non-web software
+* Question 4 - 1.2.6 Sign Language (Prerecorded)
+* Question 5 -  (Part 1 of 2) 1.3.6 Identify Purpose
+* Question 6 - (Part 2 of 2) 1.3.6 Identify Purpose
+
+## 26 February
+* Announcements
+* [Survey results](https://www.w3.org/wbs/55145/AAA-take-two/results/#xq4)
+* Question 4 - 1.2.6 Sign Language (Prerecorded)
+* Question 5 -  (Part 1 of 2) 1.3.6 Identify Purpose
+* Question 6 - (Part 2 of 2) 1.3.6 Identify Purpose
 
 ## 19 February
 * Announcements
