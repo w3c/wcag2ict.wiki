@@ -2,6 +2,9 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 
 ## 2026
 
+### 5 March
+- Review discussion from [last week](https://www.w3.org/2026/02/26-wcag2ict-minutes.html) on 1.2.6 and 1.3.6 so you are ready to reach consensus
+
 ### 26 February
 - Review results from survey & different proposals for questions 4-6 so you are ready for the discussion
 [https://www.w3.org/wbs/55145/AAA-take-two/results/#xq4](https://www.w3.org/wbs/55145/AAA-take-two/results/#xq4)
