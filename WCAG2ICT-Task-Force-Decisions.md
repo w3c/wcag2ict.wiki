@@ -2,6 +2,8 @@ WCAG2ICT Task Force decisions on this page are recorded as indicated in the [AG 
 
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
 ## 2026
+* 5 March: [For 1.2.6 Sign Language (Prerecorded), accept edited proposal 3 above, with editors to make further editorial improvements as they see fit](https://www.w3.org/2026/03/05-wcag2ict-minutes.html#e44f)
+* 5 March: [For 1.3.6 Identify Purpose, use edited version of proposal 4 above with new NOTE 1](https://www.w3.org/2026/03/05-wcag2ict-minutes.html#55b9)
 * 26 February: [Use "non-web documents and non-web software" consistently throughout to avoid ambiguity](https://www.w3.org/2026/02/26-wcag2ict-minutes.html#2451)
 * 19 February: [Incorporate the edited introductory text into the introduction of the editor's draft](https://www.w3.org/2026/02/19-wcag2ict-minutes.html#1008)
 * 19 February: [Incorporate the remainder of edits in PR 238 as discussed above](https://www.w3.org/2026/02/19-wcag2ict-minutes.html#1adc)
