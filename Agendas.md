@@ -2,7 +2,7 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 
 # 2026 Agendas
 
-### 19 March
+## 19 March
 * Announcements
 * Editorial – non-web documents and non-web software
 * 1.2.9 Audio-only (Live) (Level AAA)
