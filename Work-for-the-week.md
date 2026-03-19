@@ -5,7 +5,6 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 ### 19 March
 Review proposed content for the next few AAA SCs:
 - Issue [535](https://github.com/w3c/wcag2ict/issues/535), 1.2.9 Audio-only (Live)
-- Issue [538](https://github.com/w3c/wcag2ict/issues/538), 1.3.6 Identify Purpose
 - Issue [539](https://github.com/w3c/wcag2ict/issues/539), 1.4.6 Contrast (Enhanced)
 - Issue [540](https://github.com/w3c/wcag2ict/issues/540), 1.4.7 Low or No Background Audio
 
