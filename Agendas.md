@@ -6,7 +6,6 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 * Announcements
 * Editorial – non-web documents and non-web software
 * 1.2.9 Audio-only (Live) (Level AAA)
-* 1.3.6 Identify Purpose
 * 1.4.6 Contrast (Enhanced)
 * 1.4.7 Low or No Background Audio (Level AAA)
 
