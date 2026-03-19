@@ -11,7 +11,7 @@ This page is to track progress of developing guidance for Level AAA criteria wit
 |1.4.6 Contrast (Enhanced)|Phil|Initial draft created for discussion in future TF meeting|[Issue 539](https://github.com/w3c/wcag2ict/issues/539), PRs [850](https://github.com/w3c/wcag2ict/pull/850) and [851](https://github.com/w3c/wcag2ict/pull/851)|--------|
 |1.4.7 Low or No Background Audio|Phil|Initial draft created for discussion in future TF meeting|Issue [540](https://github.com/w3c/wcag2ict/issues/540)|--------|
 |1.4.8 Visual Presentation|Phil|Initial draft created for discussion in future TF meeting|Issue [541](https://github.com/w3c/wcag2ict/issues/541)|--------|
-|1.4.9 Images of Text (No Exception)|Phil|Initial draft created for discussion in future TF meeting|[542](https://github.com/w3c/wcag2ict/issues/542)|--------|
+|1.4.9 Images of Text (No Exception)|Phil|Initial draft created for discussion in future TF meeting|Issue [542](https://github.com/w3c/wcag2ict/issues/542)|--------|
 |2.1.3 Keyboard (No Exception)|--------|------|-----|--------|
 |2.2.3 No Timing|--------|------|-----|--------|
 |2.2.4 Interruptions|--------|------|-----|--------|
