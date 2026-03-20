@@ -2,8 +2,9 @@ WCAG2ICT Task Force decisions on this page are recorded as indicated in the [AG 
 
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
 ## 2026
-* 19 March: [For SC 1.2.9 Audio-Only, incorporate Proposal into the editor’s draft, with edits shown in the meeting minutes above, including removing notes 1 & 3 on non-web documents on lines 71, 74 to 76, keep 73, and adding new note](https://www.w3.org/2026/03/19-wcag2ict-minutes.html#8443)
-* 19 March: 
+* 19 March: [For SC 1.2.9 Audio-Only (Live), incorporate Proposal into the editor’s draft, with edits shown in the meeting minutes above, including removing notes 1 & 3 on non-web documents on lines 71, 74 to 76, keep 73, and adding new note](https://www.w3.org/2026/03/19-wcag2ict-minutes.html#8443)
+* 19 March: [For 1.4.6 Contrast (Enhanced), incorporate Proposal into the editor’s draft, with edits shown in the meeting minutes above, and additional note on emissive / reflective](https://www.w3.org/2026/03/19-wcag2ict-minutes.html#10000)
+* 19 March: [For 1.4.7 Low or No Background Audio, incorporate Proposal into the editor’s draft, as-is](https://www.w3.org/2026/03/19-wcag2ict-minutes.html#f65b)
 * 5 March: [For 1.2.6 Sign Language (Prerecorded), accept edited proposal 3 above, with editors to make further editorial improvements as they see fit](https://www.w3.org/2026/03/05-wcag2ict-minutes.html#e44f)
 * 5 March: [For 1.3.6 Identify Purpose, use edited version of proposal 4 above with new NOTE 1](https://www.w3.org/2026/03/05-wcag2ict-minutes.html#55b9)
 * 26 February: [Use "non-web documents and non-web software" consistently throughout to avoid ambiguity](https://www.w3.org/2026/02/26-wcag2ict-minutes.html#2451)
