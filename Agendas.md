@@ -2,6 +2,14 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 
 # 2026 Agendas
 
+## 26 March
+* Announcements
+* Editorial – non-web documents and non-web software
+* Issue 852: non-web document definition - Mitch
+* 1.4.9 Images of Text (No Exception) (Level AAA)
+* 1.4.8 Visual Presentation (Level AAA)
+
+
 ## 19 March
 * Announcements
 * Editorial – non-web documents and non-web software
