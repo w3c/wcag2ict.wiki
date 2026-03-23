@@ -2,6 +2,9 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 
 ## 2026
 
+### 26 March
+- Complete the [26 March survey on the next few AAA SCs](https://www.w3.org/wbs/55145/AAA-148-149/). 
+
 ### 19 March
 Review proposed content for the next few AAA SCs:
 - Issue [535](https://github.com/w3c/wcag2ict/issues/535), 1.2.9 Audio-only (Live)
