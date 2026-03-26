@@ -2,6 +2,10 @@ WCAG2ICT Task Force decisions on this page are recorded as indicated in the [AG 
 
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
 ## 2026
+
+* 26 March: [Add note for SC problematic for closed to 1.4.9 as per 1.4.5](https://www.w3.org/2026/03/26-wcag2ict-minutes.html#7164)
+* 26 March: [For 1.4.8 Visual Presentation, incorporate Proposal into the editor’s draft, as-is](https://www.w3.org/2026/03/26-wcag2ict-minutes.html#4f46)
+* 26 March: [Leave the definition of non-web documents as is. No further action required.](https://www.w3.org/2026/03/26-wcag2ict-minutes.html#81ce)
 * 19 March: [For SC 1.2.9 Audio-Only (Live), incorporate Proposal into the editor’s draft, with edits shown in the meeting minutes above, including removing notes 1 & 3 on non-web documents on lines 71, 74 to 76, keep 73, and adding new note](https://www.w3.org/2026/03/19-wcag2ict-minutes.html#8443)
 * 19 March: [For 1.4.6 Contrast (Enhanced), incorporate Proposal into the editor’s draft, with edits shown in the meeting minutes above, and additional note on emissive / reflective](https://www.w3.org/2026/03/19-wcag2ict-minutes.html#10000)
 * 19 March: [For 1.4.7 Low or No Background Audio, incorporate Proposal into the editor’s draft, as-is](https://www.w3.org/2026/03/19-wcag2ict-minutes.html#f65b)
