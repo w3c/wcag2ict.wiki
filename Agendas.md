@@ -4,11 +4,11 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 
 ## 26 March
 * Announcements
-* Editorial – non-web documents and non-web software
-* 1.4.9 Images of Text (No Exception) (Level AAA)
-* 1.4.8 Visual Presentation (Level AAA)
+* 2.1.3 Keyboard (No Exception)
+* 2.2.3 No Timing
+* 2.2.4 Interruptions
+* 2.2.5 Re-authenticating
 * Issue 852: non-web document definition
-
 
 ## 19 March
 * Announcements
