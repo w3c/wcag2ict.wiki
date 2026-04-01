@@ -8,7 +8,6 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 * 2.2.3 No Timing
 * 2.2.4 Interruptions
 * 2.2.5 Re-authenticating
-* Issue 852: non-web document definition
 
 ## 19 March
 * Announcements
