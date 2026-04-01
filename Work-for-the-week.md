@@ -2,6 +2,9 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 
 ## 2026
 
+### 2 April
+- Complete the [02 April survey on the next few AAA SCs 2.1.3 to 2.2.5](https://www.w3.org/wbs/55145/AAA-213-to-225/). 
+
 ### 26 March
 - Complete the [26 March survey on the next few AAA SCs](https://www.w3.org/wbs/55145/AAA-148-149/). 
 
