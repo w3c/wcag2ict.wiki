@@ -4,6 +4,13 @@ WCAG2ICT Task Force decisions on this page are recorded as indicated in the [AG 
 ## 2026
 
 * 2 April: [For 2.1.3 Keyboard (No Exception), incorporate proposal into the editor’s draft, with edits shown in the meeting minutes (split up documents and software) above](https://www.w3.org/2026/04/02-wcag2ict-minutes.html#8c77)
+* 2 April: [For 2.2.3 No Timing, incorporate proposal into the editor’s draft, as-is](https://www.w3.org/2026/04/02-wcag2ict-minutes.html#63d7)
+* 2 April: [For 2.2.4 Interruptions, incorporate proposal into the editor’s draft, as-is](https://www.w3.org/2026/04/02-wcag2ict-minutes.html#344c)
+* 2 April: [For 2.2.5 Re-authenticating, incorporate proposal into the editor’s draft, as-is](https://www.w3.org/2026/04/02-wcag2ict-minutes.html#c6eb)
+* 2 April: [For 1.2.6 Sign Language (Prerecorded), incorporate proposal into the editor's draft, with edits shown in the meeting minutes above](https://www.w3.org/2026/04/02-wcag2ict-minutes.html#f3f9)[For 2.2.3 No Timing, incorporate proposal into the editor’s draft, as-is](https://www.w3.org/2026/04/02-wcag2ict-minutes.html#63d7)
+* 2 April: [For 2.2.4 Interruptions, incorporate proposal into the editor’s draft, as-is](https://www.w3.org/2026/04/02-wcag2ict-minutes.html#344c)
+* 2 April: [For 2.2.5 Re-authenticating, incorporate proposal into the editor’s draft, as-is](https://www.w3.org/2026/04/02-wcag2ict-minutes.html#c6eb)
+* 2 April: [For 1.2.6 Sign Language (Prerecorded), incorporate proposal into the editor's draft, with edits shown in the meeting minutes above](https://www.w3.org/2026/04/02-wcag2ict-minutes.html#f3f9)
 
 * 26 March: [Add note for SC problematic for closed to 1.4.9 as per 1.4.5](https://www.w3.org/2026/03/26-wcag2ict-minutes.html#7164)
 * 26 March: [For 1.4.8 Visual Presentation, incorporate Proposal into the editor’s draft, as-is](https://www.w3.org/2026/03/26-wcag2ict-minutes.html#4f46)
