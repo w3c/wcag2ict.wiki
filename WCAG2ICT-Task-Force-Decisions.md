@@ -3,6 +3,8 @@ WCAG2ICT Task Force decisions on this page are recorded as indicated in the [AG 
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
 ## 2026
 
+* 2 April: [For 2.1.3 Keyboard (No Exception), incorporate proposal into the editor’s draft, with edits shown in the meeting minutes (split up documents and software) above](https://www.w3.org/2026/04/02-wcag2ict-minutes.html#8c77)
+
 * 26 March: [Add note for SC problematic for closed to 1.4.9 as per 1.4.5](https://www.w3.org/2026/03/26-wcag2ict-minutes.html#7164)
 * 26 March: [For 1.4.8 Visual Presentation, incorporate Proposal into the editor’s draft, as-is](https://www.w3.org/2026/03/26-wcag2ict-minutes.html#4f46)
 * 26 March: [Leave the definition of non-web documents as is. No further action required.](https://www.w3.org/2026/03/26-wcag2ict-minutes.html#81ce)
