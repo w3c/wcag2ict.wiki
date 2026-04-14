@@ -16,7 +16,7 @@ This page is to track progress of developing guidance for Level AAA criteria wit
 |2.2.3 No Timing|Phil|Ready for AG WG review|Issue [544](https://github.com/w3c/wcag2ict/issues/544)|Content agreed and merged|
 |2.2.4 Interruptions|Ready for AG WG review|Phil|Issue [545](https://github.com/w3c/wcag2ict/issues/545)|Content agreed and merged|
 |2.2.5 Re-authenticating|Ready for AG WG review|Phil|Issue [546](https://github.com/w3c/wcag2ict/issues/546)|Content agreed and merged|
-|2.2.6 Timeouts|Phil|Initial draft created for TF review|-----|--------|
+|2.2.6 Timeouts|Phil|Initial draft created for TF review|Issue [547](https://github.com/w3c/wcag2ict/issues/547)|--------|
 |2.3.3 Animation from Interactions|--------|------|-----|--------|
 |2.4.9 Link Purpose (Link Only)|--------|------|-----|--------|
 |2.4.10 Section Headings|--------|------|-----|--------|
