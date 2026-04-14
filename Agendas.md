@@ -1,13 +1,13 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
 
 # 2026 Agendas
-### 16 April
+## 16 April
 * Announcements
 * 2.2.6 Timeout
 * Update to introduction to address Mitch’s input
 * Begin discussing content for new SCs from SC 2.3.2 onwards
 
-### 02 April
+## 02 April
 * Announcements
 * 2.1.3 Keyboard (No Exception)
 * 2.2.3 No Timing
