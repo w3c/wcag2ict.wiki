@@ -2,6 +2,20 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 
 # 2026 Agendas
 
+### 16 April
+* Announcements
+* 2.2.6 Timeout
+* Update to introduction to address Mitch’s input
+* Begin discussing content for new SCs from SC 2.3.2 onwards
+
+### 02 April
+* Announcements
+* 2.1.3 Keyboard (No Exception)
+* 2.2.3 No Timing
+* 2.2.4 Interruptions
+* 2.2.5 Re-authenticating
+
+
 ## 26 March
 * Announcements
 * 2.1.3 Keyboard (No Exception)
