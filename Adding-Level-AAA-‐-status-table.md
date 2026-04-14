@@ -13,7 +13,7 @@ This page is to track progress of developing guidance for Level AAA criteria wit
 |1.4.8 Visual Presentation|Phil|Ready for AG WG review|Issue [541](https://github.com/w3c/wcag2ict/issues/541)|Content agreed and merged|
 |1.4.9 Images of Text (No Exception)|Phil|Ready for AG WG review|Issue [542](https://github.com/w3c/wcag2ict/issues/542)|Content agreed and merged|
 |2.1.3 Keyboard (No Exception)|Phil|Ready for AG WG review|Issue [543](https://github.com/w3c/wcag2ict/issues/543)|Content agreed and merged|
-|2.2.3 No Timing|Phil|Ready for AG WG review|Phil|Issue [544](https://github.com/w3c/wcag2ict/issues/544)|Content agreed and merged|
+|2.2.3 No Timing|Phil|Ready for AG WG review|Issue [544](https://github.com/w3c/wcag2ict/issues/544)|Content agreed and merged|
 |2.2.4 Interruptions|Ready for AG WG review|Phil|Issue [545](https://github.com/w3c/wcag2ict/issues/545)|Content agreed and merged|
 |2.2.5 Re-authenticating|Ready for AG WG review|Phil|Issue [546](https://github.com/w3c/wcag2ict/issues/546)|Content agreed and merged|
 |2.2.6 Timeouts|Phil|Initial draft created for TF review|-----|--------|
