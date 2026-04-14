@@ -8,15 +8,15 @@ This page is to track progress of developing guidance for Level AAA criteria wit
 |1.2.8 Media Alternative (Prerecorded)|Phil|Ready for AG WG review|[1.2.8 Google Doc](https://docs.google.com/document/d/11I2vN031MDrgC_iR4R8Nbh7bV--wyyoYQuW4jfGatnM/edit?usp=sharing), [Issue 534](https://github.com/w3c/wcag2ict/issues/534)|Language agreed on 29 January. [PR 834](https://github.com/w3c/wcag2ict/pull/834) merged.|
 |1.2.9 Audio-only (Live)|Mary Jo|Ready for TF to survey|[PR 835](https://github.com/w3c/wcag2ict/pull/835), [Issue 535](https://github.com/w3c/wcag2ict/issues/535)|[Discussion from 11 December](https://www.w3.org/2025/12/11-wcag2ict-minutes.html#6697) indicated some refinement was needed. PR created, and is ready for the TF to survey.|
 |1.3.6 Identify Purpose|Loïc|Ready for AG WG review|[1.3.6 Google doc](https://docs.google.com/document/d/1nfStYHN0GnFa1_dpsM1Ot7lbe46QkFAg5Qqu9U0KQ7U/edit?usp=sharing), [PR 817](https://github.com/w3c/wcag2ict/pull/817), [Issue 538](https://github.com/w3c/wcag2ict/issues/538)|Text initially agreed on 20 November 2025, but additional items found while implementing which were discussed on 5 February. Guidance was further refined, which is being surveyed for 12 Feb. discussion. Discussion continued in 19 Feb TF meeting. Consensus was reached on 5 March. Now merged|
-|1.4.6 Contrast (Enhanced)|Phil|Ready for TF to review|[Issue 539](https://github.com/w3c/wcag2ict/issues/539), PRs [850](https://github.com/w3c/wcag2ict/pull/850) and [851](https://github.com/w3c/wcag2ict/pull/851)|--------|
-|1.4.7 Low or No Background Audio|Phil|Ready for TF to review|Issue [540](https://github.com/w3c/wcag2ict/issues/540)|--------|
-|1.4.8 Visual Presentation|Phil|Initial draft created for discussion in future TF meeting|Issue [541](https://github.com/w3c/wcag2ict/issues/541)|--------|
-|1.4.9 Images of Text (No Exception)|Phil|Initial draft created for discussion in future TF meeting|Issue [542](https://github.com/w3c/wcag2ict/issues/542)|--------|
-|2.1.3 Keyboard (No Exception)|--------|------|-----|--------|
+|1.4.6 Contrast (Enhanced)|Phil|Ready for AG WG review|[Issue 539](https://github.com/w3c/wcag2ict/issues/539), PRs [850](https://github.com/w3c/wcag2ict/pull/850) and [851](https://github.com/w3c/wcag2ict/pull/851)|Now merged|
+|1.4.7 Low or No Background Audio|Phil|Ready for AG WG review|Issue [540](https://github.com/w3c/wcag2ict/issues/540)|Content agreed and merged|
+|1.4.8 Visual Presentation|Phil|Ready for AG WG review|Issue [541](https://github.com/w3c/wcag2ict/issues/541)|Content agreed and merged|
+|1.4.9 Images of Text (No Exception)|Phil|Ready for AG WG review|Issue [542](https://github.com/w3c/wcag2ict/issues/542)|Content agreed and merged|
+|2.1.3 Keyboard (No Exception)|Phil|Ready for AG WG review|Issue [543](https://github.com/w3c/wcag2ict/issues/543)|Content agreed and merged|
 |2.2.3 No Timing|--------|------|-----|--------|
 |2.2.4 Interruptions|--------|------|-----|--------|
 |2.2.5 Re-authenticating|--------|------|-----|--------|
-|2.2.6 Timeouts|--------|------|-----|--------|
+|2.2.6 Timeouts|Phil|Initial draft created for TF review|-----|--------|
 |2.3.3 Animation from Interactions|--------|------|-----|--------|
 |2.4.9 Link Purpose (Link Only)|--------|------|-----|--------|
 |2.4.10 Section Headings|--------|------|-----|--------|
