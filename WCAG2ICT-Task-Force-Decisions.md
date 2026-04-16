@@ -2,6 +2,11 @@ WCAG2ICT Task Force decisions on this page are recorded as indicated in the [AG 
 
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
 ## 2026
+* 16 April: [For 2.2.6 Timeouts, incorporate proposal into the editor’s draft, with edits shown in the meeting minutes (remove the note) above](https://www.w3.org/2026/04/16-wcag2ict-minutes.html#2b01)
+* 16 April: [Add definition for non-web documents to key terms: non-web document: document that is not a web page, not embedded in web pages nor used in the rendering or functioning of the page (as per EN 301 549, v3.2.1)](https://www.w3.org/2026/04/16-wcag2ict-minutes.html#166d)
+* 16 April: [Remove last sentence of Bruce's new note in PR w3c/wcag2ict#883](https://www.w3.org/2026/04/16-wcag2ict-minutes.html#10000)
+* 16 April: [Add note to the definition of non-web document: "Note: For clarity, if a document that is viewable on the web is downloaded from the web and distributed off the web it becomes a non-web document."](https://www.w3.org/2026/04/16-wcag2ict-minutes.html#34a0)
+
 * 2 April: [For 2.1.3 Keyboard (No Exception), incorporate proposal into the editor’s draft, with edits shown in the meeting minutes (split up documents and software) above](https://www.w3.org/2026/04/02-wcag2ict-minutes.html#8c77)
 * 2 April: [For 2.2.3 No Timing, incorporate proposal into the editor’s draft, as-is](https://www.w3.org/2026/04/02-wcag2ict-minutes.html#63d7)
 * 2 April: [For 2.2.4 Interruptions, incorporate proposal into the editor’s draft, as-is](https://www.w3.org/2026/04/02-wcag2ict-minutes.html#344c)
