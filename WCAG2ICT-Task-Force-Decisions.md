@@ -2,6 +2,10 @@ WCAG2ICT Task Force decisions on this page are recorded as indicated in the [AG 
 
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
 ## 2026
+* 23 April: [For the section “Interpretation of web terminology in a non-web context”, incorporate proposal from PR 883 into the editor’s draft, as is](https://www.w3.org/2026/04/23-wcag2ict-minutes.html#0230)
+* 23 April: [For 2.3.2 Three Flashes, incorporate proposal 3 into the editor's draft, as is](https://www.w3.org/2026/04/23-wcag2ict-minutes.html#cb36)
+* 23 April: [For 2.3.3 Animation from Interactions,incorporate proposal into the editor’s draft, as is](https://www.w3.org/2026/04/23-wcag2ict-minutes.html#e3b1)
+* 23 April: [For 3.3.6 Error Prevention (All) incorporate proposal into the editor’s draft, with edits shown (removing notes) in the meeting minutes above](https://www.w3.org/2026/04/23-wcag2ict-minutes.html#b840)
 * 16 April: [For 2.2.6 Timeouts, incorporate proposal into the editor’s draft, with edits shown in the meeting minutes (remove the note) above](https://www.w3.org/2026/04/16-wcag2ict-minutes.html#2b01)
 * 16 April: [Add definition for non-web documents to key terms: non-web document: document that is not a web page, not embedded in web pages nor used in the rendering or functioning of the page (as per EN 301 549, v3.2.1)](https://www.w3.org/2026/04/16-wcag2ict-minutes.html#166d)
 * 16 April: [Remove last sentence of Bruce's new note in PR w3c/wcag2ict#883](https://www.w3.org/2026/04/16-wcag2ict-minutes.html#10000)
