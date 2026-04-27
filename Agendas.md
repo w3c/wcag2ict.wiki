@@ -2,6 +2,7 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 
 # 2026 Agendas
 ## 30 April
+* Announcements
 * 3.3.9 Accessible Authentication (Enhanced) - update
 * 2.4.8 Location
 * 2.4.9 Link Purpose (Link Only)
