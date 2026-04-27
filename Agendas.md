@@ -1,6 +1,14 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
 
 # 2026 Agendas
+## 30 April
+* 3.3.9 Accessible Authentication (Enhanced) - update
+* 2.4.8 Location
+* 2.4.9 Link Purpose (Link Only)
+* 2.4.10 Section Headings
+* 2.4.12 Focus Not Obscured (Enhanced)
+* Discuss content for SCs without proposals (Level AAA)
+
 ## 23 April
 * Announcements
 * Update to introduction to address Mitch’s input
@@ -23,7 +31,6 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 * 2.2.3 No Timing
 * 2.2.4 Interruptions
 * 2.2.5 Re-authenticating
-
 
 ## 26 March
 * Announcements
@@ -62,11 +69,9 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 * Announcements
 * [Survey results](https://www.w3.org/wbs/55145/AAA-take-two/results) for 12 February's survey
 
-
 ## 5 February
 * Announcements
 * Level AAA [survey results](https://www.w3.org/wbs/55145/LevelAAA-group1/results). 
-
 
 ## 29 January
 * Announcements
