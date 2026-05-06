@@ -25,7 +25,7 @@ This page is to track progress of developing guidance for Level AAA criteria wit
 |3.1.4 Abbreviations|--------|------|-----|--------|
 |3.1.5 Reading Level|--------|------|-----|--------|
 |3.1.6 Pronunciation|--------|------|-----|--------|
-|3.2.5 Help|--------|------|-----|--------|
+|3.2.4 Change on Request|Bruce|started|[Issue 562](https://github.com/w3c/wcag2ict/issues/562)|self assigned 6 May|
 |3.3.5 Help|--------|------|-----|--------|
 |3.3.9 Accessible Authentication|--------|------|-----|--------|
 |2.4.13 Focus Appearance|--------|------|-----|--------|
