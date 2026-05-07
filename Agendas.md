@@ -5,7 +5,7 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 * Announcements
 * 3.3.6 Error Prevention (All)
 * [3.3.9 Accessible Authentication (Enhanced)](https://github.com/w3c/wcag2ict/issues/565) – update
-* [2.4.12 Focus Not Obscured (Enhanced)](https://github.com/w3c/wcag2ict/issues/563)
+* [2.4.12 Focus Not Obscured (Enhanced)](https://github.com/w3c/wcag2ict/issues/553)
 * Structure for AAA – placeholders in A/AA, or just a separate section
 * [Does SC 4.1.1 need a new note 3 added](https://github.com/w3c/wcag2ict/issues/905) - Gregg
 * [Edits to improve consistency – word substitution](https://github.com/w3c/wcag2ict/issues/907) – Gregg
