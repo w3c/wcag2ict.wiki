@@ -3,6 +3,7 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 # 2026 Agendas
 ## 07 May
 * Announcements
+* 3.3.6 Error Prevention (All)
 * [3.3.9 Accessible Authentication (Enhanced)](https://github.com/w3c/wcag2ict/issues/565) – update
 * [2.4.12 Focus Not Obscured (Enhanced)](https://github.com/w3c/wcag2ict/issues/563)
 * Structure for AAA – placeholders in A/AA, or just a separate section
