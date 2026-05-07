@@ -3,12 +3,12 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 # 2026 Agendas
 ## 07 May
 * Announcements
-* 3.3.9 Accessible Authentication (Enhanced) – update
-* 2.4.12 Focus Not Obscured (Enhanced)
+* [3.3.9 Accessible Authentication (Enhanced)](https://github.com/w3c/wcag2ict/issues/565) – update
+* [2.4.12 Focus Not Obscured (Enhanced)](https://github.com/w3c/wcag2ict/issues/563)
 * Structure for AAA – placeholders in A/AA, or just a separate section
-* Does SC 4.1.1 need a new note 3 added - Gregg
-* Edits to improve consistency – word substitution – Gregg
-* References to web – Gregg
+* [Does SC 4.1.1 need a new note 3 added](https://github.com/w3c/wcag2ict/issues/905) - Gregg
+* [Edits to improve consistency – word substitution](https://github.com/w3c/wcag2ict/issues/907) – Gregg
+* [References to web](https://github.com/w3c/wcag2ict/issues/908) – Gregg
 * Discuss content for SCs without proposals (Level AAA)
 
 ## 30 April
