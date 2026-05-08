@@ -2,9 +2,9 @@ WCAG2ICT Task Force decisions on this page are recorded as indicated in the [AG 
 
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
 ## 2026
-07 May: [For 3.3.6 Error Prevention (All) incorporate proposal into the editor’s draft, with edits shown in the meeting minutes above (delete SC problematic comments, add note in applying for non-web software to say PIN/password entry is not a problem - use same approach for all)](https://www.w3.org/2026/05/07-wcag2ict-minutes.html#7657)
-07 May: [For 2.4.12 Focus Not Obscured (Enhanced) incorporate proposal into the editor’s draft, with edits shown in the meeting minutes above (changes by Daniel)](https://www.w3.org/2026/05/07-wcag2ict-minutes.html#a881)
-07 May: [For Structure for AAA, incorporate proposal into the editor’s draft, with edits shown in the meeting minutes above (separate section for AAA, no reference links in A/AA)](https://www.w3.org/2026/05/07-wcag2ict-minutes.html#cd89)
+* 07 May: [For 3.3.6 Error Prevention (All) incorporate proposal into the editor’s draft, with edits shown in the meeting minutes above (delete SC problematic comments, add note in applying for non-web software to say PIN/password entry is not a problem - use same approach for all)](https://www.w3.org/2026/05/07-wcag2ict-minutes.html#7657)
+* 07 May: [For 2.4.12 Focus Not Obscured (Enhanced) incorporate proposal into the editor’s draft, with edits shown in the meeting minutes above (changes by Daniel)](https://www.w3.org/2026/05/07-wcag2ict-minutes.html#a881)
+* 07 May: [For Structure for AAA, incorporate proposal into the editor’s draft, with edits shown in the meeting minutes above (separate section for AAA, no reference links in A/AA)](https://www.w3.org/2026/05/07-wcag2ict-minutes.html#cd89)
 * 30 April: [For 2.4.9 Link Purpose (Link Only) incorporate proposal into the editor’s draft, as is](https://www.w3.org/2026/04/30-wcag2ict-minutes.html#f075)
 * 23 April: [For the section “Interpretation of web terminology in a non-web context”, incorporate proposal from PR 883 into the editor’s draft, as is](https://www.w3.org/2026/04/23-wcag2ict-minutes.html#0230)
 * 23 April: [For 2.3.2 Three Flashes, incorporate proposal 3 into the editor's draft, as is](https://www.w3.org/2026/04/23-wcag2ict-minutes.html#cb36)
