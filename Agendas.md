@@ -1,6 +1,17 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
 
 # 2026 Agendas
+## 14 May
+* Announcements
+* Does SC 4.1.1 need a new note 3 added?
+* References to web - cleanup
+* Edits to improve consistency – word substitution
+* 3.2.3 – Consistent navigation: possible rewording
+* 3.2.6 – Consistent help: removal of note 2?
+* 3.2.5 Change on Request
+* 2.4.13 Focus Appearance
+* Discuss content for SCs without proposals (Level AAA)
+
 ## 07 May
 * Announcements
 * 3.3.6 Error Prevention (All)
