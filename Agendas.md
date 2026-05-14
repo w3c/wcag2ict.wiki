@@ -3,9 +3,9 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 # 2026 Agendas
 ## 14 May
 * Announcements
-* Does SC 4.1.1 need a new note 3 added?
-* References to web - cleanup
-* Edits to improve consistency – word substitution
+* [Does SC 4.1.1 need a new note 3 added](https://github.com/w3c/wcag2ict/issues/905) - Gregg
+* [References to web](https://github.com/w3c/wcag2ict/issues/908) – Gregg
+* [Edits to improve consistency – word substitution](https://github.com/w3c/wcag2ict/issues/907) – Gregg
 * 3.2.3 – Consistent navigation: possible rewording
 * 3.2.6 – Consistent help: removal of note 2?
 * 3.2.5 Change on Request
