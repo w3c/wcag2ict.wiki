@@ -2,6 +2,10 @@ WCAG2ICT Task Force decisions on this page are recorded as indicated in the [AG 
 
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
 ## 2026
+* 14 May: [For 3.2.6 and 3.3.8 incorporate proposal into the editor’s draft, as is](https://www.w3.org/2026/05/14-wcag2ict-minutes.html#eb9c)
+* 14 May: [For 3.2.3, incorporate proposal 4 into the editor’s draft (separate applying for documents and software, with notes split up between them), with edits shown in the meeting minutes above](https://www.w3.org/2026/05/14-wcag2ict-minutes.html#73cc)
+* 14 May: [For 3.2.6, leave NOTE 2 in](https://www.w3.org/2026/05/14-wcag2ict-minutes.html#40e5)
+* 14 May: [For 3.2.5 incorporate proposal into the editor’s draft, as is](https://www.w3.org/2026/05/14-wcag2ict-minutes.html#4ba8)
 * 07 May: [For 3.3.6 Error Prevention (All) incorporate proposal into the editor’s draft, with edits shown in the meeting minutes above (delete SC problematic comments, add note in applying for non-web software to say PIN/password entry is not a problem - use same approach for all)](https://www.w3.org/2026/05/07-wcag2ict-minutes.html#7657)
 * 07 May: [For 2.4.12 Focus Not Obscured (Enhanced) incorporate proposal into the editor’s draft, with edits shown in the meeting minutes above (changes by Daniel)](https://www.w3.org/2026/05/07-wcag2ict-minutes.html#a881)
 * 07 May: [For Structure for AAA, incorporate proposal into the editor’s draft, with edits shown in the meeting minutes above (separate section for AAA, no reference links in A/AA)](https://www.w3.org/2026/05/07-wcag2ict-minutes.html#cd89)
