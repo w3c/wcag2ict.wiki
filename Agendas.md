@@ -1,6 +1,15 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
 
 # 2026 Agendas
+## 21 May
+* Announcements
+* Does SC 4.1.1 need a new note 3 added - update
+* 2.4.13 Focus Appearance
+* 2.5.5 Target Size (Enhanced)
+* 2.5.6 Concurrent Input Mechanisms
+* 3.1.3 Unusual Words
+* Discuss content for SCs without proposals (Level AAA)
+
 ## 14 May
 * Announcements
 * [Does SC 4.1.1 need a new note 3 added](https://github.com/w3c/wcag2ict/issues/905) - Gregg
