@@ -1,6 +1,9 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 
 ## 2026
+### 21 May
+- Pick up level AAA issues that currently have no proposed content, assign yourself, and propose some content that can then be reviewed at the next TF meeting. Issues can be seen on [project board view](https://github.com/orgs/w3c/projects/13), or in the [level AAA status table on wiki](https://github.com/w3c/wcag2ict/wiki/Adding-Level-AAA-%E2%80%90-status-table), or search [open issues for “success criteria” labeled AAA with no assignee](https://github.com/w3c/wcag2ict/issues?q=is%3Aissue%20state%3Aopen%20label%3AAAA%20sort%3Acreated-asc%20no%3Aassignee%20%22success%20criterion%22).
+
 ### 14 May
 - Pick up level AAA issues that currently have no proposed content, assign yourself, and propose some content that can then be reviewed at the next TF meeting. Issues can be seen on [project board view](https://github.com/orgs/w3c/projects/13), or in the [level AAA status table on wiki](https://github.com/w3c/wcag2ict/wiki/Adding-Level-AAA-%E2%80%90-status-table), or search [open issues for “success criteria” labeled AAA with no assignee](https://github.com/w3c/wcag2ict/issues?q=is%3Aissue%20state%3Aopen%20label%3AAAA%20sort%3Acreated-asc%20no%3Aassignee%20%22success%20criterion%22).
 
