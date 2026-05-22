@@ -2,6 +2,10 @@ WCAG2ICT Task Force decisions on this page are recorded as indicated in the [AG 
 
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
 ## 2026
+* 21 May: [For 2.4.13 Focus Appearance incorporate proposal into the editor’s draft, as is](https://www.w3.org/2026/05/21-wcag2ict-minutes.html#ea4d)
+* 21 May: [For 2.5.5 Target Size (Enhanced) incorporate proposal into the editor’s draft, as is](https://www.w3.org/2026/05/21-wcag2ict-minutes.html#1f44)
+* 21 May: [For 2.5.6 Concurrent Input Mechanisms incorporate proposal into the editor’s draft, as is](https://www.w3.org/2026/05/21-wcag2ict-minutes.html#274f)
+* 21 May: [For 3.1.3 Unusual Words incorporate proposal into the editor’s draft, as is](https://www.w3.org/2026/05/21-wcag2ict-minutes.html#551e)
 * 14 May: [For 3.2.6 and 3.3.8 incorporate proposal into the editor’s draft, as is](https://www.w3.org/2026/05/14-wcag2ict-minutes.html#eb9c)
 * 14 May: [For 3.2.3, incorporate proposal 4 into the editor’s draft (separate applying for documents and software, with notes split up between them), with edits shown in the meeting minutes above](https://www.w3.org/2026/05/14-wcag2ict-minutes.html#73cc)
 * 14 May: [For 3.2.6, leave NOTE 2 in](https://www.w3.org/2026/05/14-wcag2ict-minutes.html#40e5)
