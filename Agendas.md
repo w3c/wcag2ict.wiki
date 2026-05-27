@@ -1,6 +1,14 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
 
 # 2026 Agendas
+## 27 May
+* Announcements
+* 3.1.4 [Abbreviations](https://github.com/w3c/wcag2ict/issues/559) - Proposed content to review
+* 3.1.5 [Reading Level](https://github.com/w3c/wcag2ict/issues/560) - Proposed content to review
+* 3.1.6 [Pronunciation](https://github.com/w3c/wcag2ict/issues/561) - Discussion, Laura
+* 3.3.5 [Help](https://github.com/w3c/wcag2ict/issues/563) - Discussion, Bruce
+* Update on adding note to 4.1.1 - Request feedback from Mitch [Input on Issue](https://github.com/w3c/wcag2ict/issues/905) - Laura
+
 ## 21 May
 * Announcements
 * Does SC 4.1.1 need a new note 3 added - update
