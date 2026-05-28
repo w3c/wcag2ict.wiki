@@ -2,6 +2,9 @@ WCAG2ICT Task Force decisions on this page are recorded as indicated in the [AG 
 
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
 ## 2026
+* 28 May: [For 3.1.5 Reading Level, apply to non-web documents and non-web software directly as written, with a note on software, help can be a mechanism for providing supplemental content.](https://www.w3.org/2026/05/28-WCAG2ICT-minutes.html)
+* 28 May: [For 3.1.3 Unusual Words, make non-web software consistent with 3.1.4](https://www.w3.org/2026/05/28-WCAG2ICT-minutes.html) 
+* 28 May: [For 3.1.4 Abbreviations to non-web software applies as written, add note](https://www.w3.org/2026/05/28-WCAG2ICT-minutes.html)
 * 21 May: [For 2.4.13 Focus Appearance incorporate proposal into the editor’s draft, as is](https://www.w3.org/2026/05/21-wcag2ict-minutes.html#ea4d)
 * 21 May: [For 2.5.5 Target Size (Enhanced) incorporate proposal into the editor’s draft, as is](https://www.w3.org/2026/05/21-wcag2ict-minutes.html#1f44)
 * 21 May: [For 2.5.6 Concurrent Input Mechanisms incorporate proposal into the editor’s draft, as is](https://www.w3.org/2026/05/21-wcag2ict-minutes.html#274f)
