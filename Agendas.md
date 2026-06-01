@@ -6,7 +6,7 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 * 3.1.6 [Pronunciation](https://github.com/w3c/wcag2ict/issues/561) - Proposed content to review
 * Structure questions: [closed functionality](https://github.com/w3c/wcag2ict/issues/938)
 * Review of intro to [Comments on Level AA](https://w3c.github.io/wcag2ict/#comments-on-level-aaa-success-criteria)
-* What should we add to [background and intro to mention level AAA](https://github.com/w3c/wcag2ict/issues/566)?
+* Edits to [background and intro to cover level AAA](https://github.com/w3c/wcag2ict/issues/566)?
 
 ## 27 May
 * Announcements
