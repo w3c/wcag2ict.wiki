@@ -1,6 +1,13 @@
 These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and other materials we'll be reviewing or discussing, go to the [Work for the week](https://github.com/w3c/wcag2ict/wiki/Work-for-the-week) page of this Wiki.
 
 # 2026 Agendas
+## 04 June
+* Announcements
+* 3.1.6 [Pronunciation](https://github.com/w3c/wcag2ict/issues/561) - Proposed content to review
+* Structure questions: [closed functionality](https://github.com/w3c/wcag2ict/issues/938)
+* Review of intro to [Comments on Level AA](https://w3c.github.io/wcag2ict/#comments-on-level-aaa-success-criteria)
+* What should we add to background and intro as we now include [level AAA](https://github.com/w3c/wcag2ict/issues/566)?
+
 ## 27 May
 * Announcements
 * 3.1.4 [Abbreviations](https://github.com/w3c/wcag2ict/issues/559) - Proposed content to review
