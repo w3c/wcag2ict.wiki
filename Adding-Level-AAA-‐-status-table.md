@@ -29,8 +29,8 @@ This page is to track progress of developing guidance for Level AAA criteria wit
 |3.1.3 Unusual Words|Phil|Ready for AG WG review|Issue [558](https://github.com/w3c/wcag2ict/issues/558)|Content agreed and merged|
 |3.1.4 Abbreviations|Phil|Ready for AG WG review|Issue [559](https://github.com/w3c/wcag2ict/issues/559)|Content agreed and merged|
 |3.1.5 Reading Level|Phil|Ready for AG WG review|Issue [560](https://github.com/w3c/wcag2ict/issues/560)|Content agreed and merged|
-|3.1.6 Pronunciation|--------|------|-----|--------|
-|3.2.4 Change on Request|Bruce|started|[Issue 562](https://github.com/w3c/wcag2ict/issues/562)|self assigned 6 May|
-|3.3.5 Help|--------|------|-----|--------|
+|3.1.6 Pronunciation|Laura|------|Issue [561](https://github.com/w3c/wcag2ict/issues/561)|--------|
+|3.2.5 Change on Request|Bruce|Ready for AG WG review|[Issue 562](https://github.com/w3c/wcag2ict/issues/562)|Content agreed and merged|
+|3.3.5 Help|Bruce|------|Issue [563](https://github.com/w3c/wcag2ict/issues/563)|--------|
 |3.3.6 Error Prevention|Laura|Ready for AG WG review|Issue [564](https://github.com/w3c/wcag2ict/issues/564)|Content agreed and merged|
 |3.3.9 Accessible Authentication|Laura|Ready for AG WG review|Issue [565](https://github.com/w3c/wcag2ict/issues/565)|Content agreed and merged|
