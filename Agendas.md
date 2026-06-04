@@ -9,6 +9,7 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 * Editorial: [Appendix A could use ID](https://github.com/w3c/wcag2ict/issues/869)
 * [Do we need separate definitions for document and non-web document?](https://github.com/w3c/wcag2ict/issues/936) 
 * Edits to [background and intro to cover level AAA](https://github.com/w3c/wcag2ict/issues/566)
+* 1.3.4 Orientation – [editorial on the word “precondition”](https://github.com/w3c/wcag2ict/issues/824)
 
 ## 27 May
 * Announcements
