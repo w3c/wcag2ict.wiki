@@ -2,6 +2,12 @@ WCAG2ICT Task Force decisions on this page are recorded as indicated in the [AG 
 
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
 ## 2026
+* 11 Jun: [For 3.1.6 Pronunciation incorporate proposal into the editor’s draft, with edits (remove SC problematic note) as shown in the meeting minutes above](https://www.w3.org/2026/06/11-wcag2ict-minutes.html#c8d1)
+* 11 Jun: [For 3.1.4 incorporate proposal into the editor’s draft, with edits (remove SC problematic note) as shown in the meeting minutes above to make it consistent with 3.1.3 and 3.1.6](https://www.w3.org/2026/06/11-wcag2ict-minutes.html#bdb4)
+* 11 Jun: [For Comments on closed functionality, incorporate proposal 1 into the editor’s draft (add 2nd specific link to heading within appendix A), with edits shown in the meeting minutes above](https://www.w3.org/2026/06/11-wcag2ict-minutes.html#80f2)
+* 11 Jun: [For Comments on Level AAA, incorporate proposal into the editor’s draft, as is](https://www.w3.org/2026/06/11-wcag2ict-minutes.html#83d8)
+* 11 Jun: [For Edits to background and intro to cover level AAA proposal into the editor’s draft, with edits shown (combine glossary items, remove latest) as shown in meeting minutes above](https://www.w3.org/2026/06/11-wcag2ict-minutes.html#84d3)
+* 11 Jun: [For 1.3.4 Orientation, incorporate the proposal into the editor’s draft, as is](https://www.w3.org/2026/06/11-wcag2ict-minutes.html#fb47)
 * 28 May: [For 3.1.5 Reading Level, apply to non-web documents and non-web software directly as written, with a note on software, help can be a mechanism for providing supplemental content.](https://www.w3.org/2026/05/28-WCAG2ICT-minutes.html)
 * 28 May: [For 3.1.3 Unusual Words, make non-web software consistent with 3.1.4](https://www.w3.org/2026/05/28-WCAG2ICT-minutes.html) 
 * 28 May: [For 3.1.4 Abbreviations to non-web software applies as written, add note](https://www.w3.org/2026/05/28-WCAG2ICT-minutes.html)
