@@ -5,7 +5,7 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 ## 16 June
 * Announcements
 * [Note 3 for SC 4.1.1](https://github.com/w3c/wcag2ict/issues/905)
-* [Consistency with WCAG2ICT style](https://github.com/w3c/wcag2ict/issues/880) in "Where ICT [...]' 
+* [Consistency with WCAG2ICT style](https://github.com/w3c/wcag2ict/issues/880) in "Where ICT..."
 * ['Problematic for Closed'](https://github.com/w3c/wcag2ict/issues/947) suggests ways of meeting SC 2.1.1 Keyboard that don't align with the SC. 
 * [1.4.11 Non-text Contrast](https://github.com/w3c/wcag2ict/issues/946) 'Problematic for Closed' needs improvement. 
 * [Editorial "Document(s)" vs "Non-web documents"](https://github.com/w3c/wcag2ict/issues/949) - check document for any instances of "document(s)" instead of "non-web document(s)"
