@@ -2,6 +2,8 @@ WCAG2ICT Task Force decisions on this page are recorded as indicated in the [AG 
 
 * Day Month: Decision description (**link to resolution in meeting minutes or CfC email**)
 ## 2026
+* 18 Jun: [For 4.1.1 Parsing remove note 3 as shown in the meeting minutes](https://www.w3.org/2026/06/18-wcag2ict-minutes.html#509d)
+* 18 Jun: [For 1.2.9 Audio-only remove exception as shown in the meeting minutes](https://www.w3.org/2026/06/18-wcag2ict-minutes.html#1966)
 * 11 Jun: [For 3.1.6 Pronunciation incorporate proposal into the editor’s draft, with edits (remove SC problematic note) as shown in the meeting minutes above](https://www.w3.org/2026/06/11-wcag2ict-minutes.html#c8d1)
 * 11 Jun: [For 3.1.4 incorporate proposal into the editor’s draft, with edits (remove SC problematic note) as shown in the meeting minutes above to make it consistent with 3.1.3 and 3.1.6](https://www.w3.org/2026/06/11-wcag2ict-minutes.html#bdb4)
 * 11 Jun: [For Comments on closed functionality, incorporate proposal 1 into the editor’s draft (add 2nd specific link to heading within appendix A), with edits shown in the meeting minutes above](https://www.w3.org/2026/06/11-wcag2ict-minutes.html#80f2)
