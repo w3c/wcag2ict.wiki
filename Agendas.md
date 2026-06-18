@@ -2,7 +2,7 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 
 # 2026 Agendas
 
-## 16 June
+## 18 June
 * Announcements
 * Note 3 [SC 4.1.1](https://github.com/w3c/wcag2ict/issues/905)
 * Consistency with [WCAG2ICT style](https://github.com/w3c/wcag2ict/issues/880) in "Where ICT..."
