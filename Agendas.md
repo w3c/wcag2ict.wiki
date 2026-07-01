@@ -2,7 +2,7 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 
 # 2026 Agendas
 
-## 25 June
+## 02 July
 * Announcements
 * SC 2.1.1 ['Problematic for Closed'](https://github.com/w3c/wcag2ict/issues/947) suggests ways of meeting SC 2.1.1 Keyboard that don't align with the SC. 
 * SC 1.4.11 [Non-text Contrast](https://github.com/w3c/wcag2ict/issues/946) 'Problematic for Closed' needs improvement. 
