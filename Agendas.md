@@ -2,6 +2,10 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 
 # 2026 Agendas
 
+## 30 July
+* Announcements
+* Review issues raised during review of first half of document
+* SC problematic for closed - review [proposed change in structure in PR 973](https://github.com/w3c/wcag2ict/pull/973)
 
 ## 09 July
 * Announcements
