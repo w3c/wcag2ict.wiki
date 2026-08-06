@@ -2,6 +2,11 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 
 # 2026 Agendas
 
+## 06 August
+* Announcements
+* Review issues raised during TF review of document
+* AG WG review prep
+
 ## 30 July
 * Announcements
 * Review issues raised during review of first half of document
