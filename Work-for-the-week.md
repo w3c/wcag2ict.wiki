@@ -2,6 +2,9 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 
 ## 2026
 
+### 17 September
+- Review [issues](https://github.com/w3c/wcag2ict/issues) created as part of AG WG review. 
+
 ### 09 July
 - Review latest [editor's draft](https://w3c.github.io/wcag2ict/); specifically [Comments on level AAA](https://w3c.github.io/wcag2ict/#comments-on-level-aaa-success-criteria), [Background](https://w3c.github.io/wcag2ict/#background), and [Guidance in this document](https://w3c.github.io/wcag2ict/#guidance-in-this-document) sections 
 
