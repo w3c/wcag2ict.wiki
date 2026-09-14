@@ -4,7 +4,7 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 
 ## 17 September
 * Announcements
-* AG WG review of document: Issues #988, #989, and #990
+* AG WG review of document: Issues [#988](https://github.com/w3c/wcag2ict/issues/988), [#989](https://github.com/w3c/wcag2ict/issues/989), and [#990](https://github.com/w3c/wcag2ict/issues/990)
 * AG WG review of document: any other issues
 
 ## 06 August
