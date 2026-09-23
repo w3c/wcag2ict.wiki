@@ -2,6 +2,9 @@ This page lists work items for members of the WCAG2ICT TF to do in preparation f
 
 ## 2026
 
+### 24 September
+- Review [issues](https://github.com/w3c/wcag2ict/issues) created as part of AG WG review. 
+
 ### 17 September
 - Review [issues](https://github.com/w3c/wcag2ict/issues) created as part of AG WG review. 
 
