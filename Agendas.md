@@ -8,7 +8,7 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 * AG WG review: Review PRs arising from last week
 * [AG WG review: SC 1.2.6](https://github.com/w3c/wcag2ict/issues/990)
 * [AG WG review: SC 1.2.7](https://github.com/w3c/wcag2ict/issues/889)
-* [AG WG review: SC 1.3.6](https://github.com/w3c/wcag2ict/issues/1000)
+* [AG WG review: SC 1.3.6](https://github.com/w3c/wcag2ict/issues/903)
 * AG WG review: SC 1.4.6
 * [AG WG review: SC 1.4.8](https://github.com/w3c/wcag2ict/issues/894)
 * [AG WG review: SC 2.1.3](https://github.com/w3c/wcag2ict/issues/896)
