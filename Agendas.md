@@ -4,7 +4,6 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 
 ## 08 October
 * Announcements
-* [AG WG review: SC 2.1.3](https://github.com/w3c/wcag2ict/issues/896)
 * [AG WG review: SC 2.2.5](https://github.com/w3c/wcag2ict/issues/899)
 * [AG WG review: SC 2.2.6](https://github.com/w3c/wcag2ict/issues/909)
 * [AG WG review: SC 2.4.8](https://github.com/w3c/wcag2ict/issues/915)
