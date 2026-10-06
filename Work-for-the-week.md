@@ -1,6 +1,8 @@
 This page lists work items for members of the WCAG2ICT TF to do in preparation for the weekly meeting.
 
 ## 2026
+### 08 October
+- Review minutes from [last week](https://www.w3.org/2026/02/26-wcag2ict-minutes.html) and [issues](https://github.com/w3c/wcag2ict/issues) created as part of AG WG and Mary Jo review. 
 
 ### 24 September
 - Review [issues](https://github.com/w3c/wcag2ict/issues) created as part of AG WG review. 
