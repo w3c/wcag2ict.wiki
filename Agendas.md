@@ -2,6 +2,23 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 
 # 2026 Agendas
 
+## 08 October
+* Announcements
+* [AG WG review: SC 2.1.3](https://github.com/w3c/wcag2ict/issues/896)
+* [AG WG review: SC 2.2.5](https://github.com/w3c/wcag2ict/issues/899)
+* [AG WG review: SC 2.2.6](https://github.com/w3c/wcag2ict/issues/909)
+* [AG WG review: SC 2.4.8](https://github.com/w3c/wcag2ict/issues/915)
+* [AG WG review: SC 2.4.10](https://github.com/w3c/wcag2ict/issues/917)
+* [AG WG review: SC 2.4.12](https://github.com/w3c/wcag2ict/issues/927)
+* [AG WG review: SC 2.4.13](https://github.com/w3c/wcag2ict/issues/978)
+* [AG WG review: SC 2.5.5](https://github.com/w3c/wcag2ict/issues/951)
+* [AG WG review: SC 3.1.5](https://github.com/w3c/wcag2ict/issues/944)
+* [AG WG review: SC 3.1.6](https://github.com/w3c/wcag2ict/issues/1000)
+* [AG WG review: SC 3.3.5](https://github.com/w3c/wcag2ict/issues/953)
+* [AG WG review: SC 3.3.6](https://github.com/w3c/wcag2ict/issues/929)
+* [AG WG review: Editorial - SCs in level AAA, link to include SC number as well as short name](https://github.com/w3c/wcag2ict/issues/900)
+* AG WG review: any other issues
+
 ## 01 October
 * Announcements
 * [AG WG review: SC 1.3.6](https://github.com/w3c/wcag2ict/issues/903)
