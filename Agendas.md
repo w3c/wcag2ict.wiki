@@ -2,6 +2,14 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 
 # 2026 Agendas
 
+## 22 October
+* Announcements
+* [AG WG review: SC 3.1.6](https://github.com/w3c/wcag2ict/issues/1000)
+* [AG WG review: SC 3.3.5](https://github.com/w3c/wcag2ict/issues/953)
+* [AG WG review: SC 3.3.6](https://github.com/w3c/wcag2ict/issues/929)
+* [AG WG review: Editorial - SCs in level AAA, link to include SC number as well as short name](https://github.com/w3c/wcag2ict/issues/900)
+* AG WG review: any other issues
+
 ## 15 October
 * Announcements
 * [AG WG review: SC 2.4.13](https://github.com/w3c/wcag2ict/issues/978)
