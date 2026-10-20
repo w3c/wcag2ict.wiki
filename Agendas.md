@@ -8,6 +8,7 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 * [AG WG review: SC 3.3.5](https://github.com/w3c/wcag2ict/issues/953)
 * [AG WG review: SC 3.3.6](https://github.com/w3c/wcag2ict/issues/929)
 * [AG WG review: Editorial - SCs in level AAA, link to include SC number as well as short name](https://github.com/w3c/wcag2ict/issues/900)
+* AG WG review: review any items that had decisions with Action Items to determine if they can be committed
 * AG WG review: any other issues
 
 ## 15 October
