@@ -3,8 +3,9 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 # 2026 Agendas
 
 ## 07 November
+* Announcements
 * [AG WG review] 1.2.6 Sign Language (Prerecorded): (https://github.com/w3c/wcag2ict/issues/1003) and Note 1 (https://github.com/w3c/wcag2ict/issues/990)
-* Across various issues - "Non web documents and non web software" vs "non web documents or non web software"  (https://github.com/w3c/wcag2ict/issues/1005) and (https://github.com/w3c/wcag2ict/issues/1004) 
+* [AG WG review] Editorial: "Non web documents and non web software" vs "non web documents or non web software"  (https://github.com/w3c/wcag2ict/issues/1005) and (https://github.com/w3c/wcag2ict/issues/1004) 
 * [AG WG review] SC 2.4.10 Section Headings (https://github.com/w3c/wcag2ict/issues/917)
 * [AG WG review] SC 2.2.5 Re-authenticating (https://github.com/w3c/wcag2ict/issues/899)
 * [AG WG review] SC 3.1.5 Reading Level (https://github.com/w3c/wcag2ict/issues/944)
