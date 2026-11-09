@@ -10,6 +10,12 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 * [AG WG review: SC 3.3.5 Help (Level AAA) WCAG2ICT Guidance](https://github.com/w3c/wcag2ict/issues/953)
 * AG WG review: Any other issues
 
+## 5 November
+* Announcements
+* AG WG review: 1.2.6 Sign Language (Prerecorded) and Note 1
+* AG WG review: Editorial "Non web documents and non web software" vs "Non web documents or non web software" and Additional linked issue
+* AG WG review SC 2.4.10 Section Headings
+
 ## 22 October
 * Announcements
 * [AG WG review: SC 3.1.6](https://github.com/w3c/wcag2ict/issues/1000)
