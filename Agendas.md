@@ -5,7 +5,7 @@ These are the agendas for the WCAG2ICT weekly meeting. For links to surveys and 
 ## 12 November
 * Announcements
 * [AG WG review: SC 2.4.10 Section Headings](https://github.com/w3c/wcag2ict/issues/917), original NOTE 2, remove or keep
-* [AG WG review: SC 2.2.5 Re-authenticating](https://github.com/w3c/wcag2ict/issues/899)
+* [AG WG review: SC 2.2.6 Timeouts](https://github.com/w3c/wcag2ict/issues/909)
 * [AG WG review: SC 3.1.5 Reading Level](https://github.com/w3c/wcag2ict/issues/944)
 * [AG WG review: SC 3.3.5 Help (Level AAA) WCAG2ICT Guidance](https://github.com/w3c/wcag2ict/issues/953)
 * AG WG review: Any other issues
